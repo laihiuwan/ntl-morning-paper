@@ -1,0 +1,2 @@
+Notification recorded at 2026-12-04T00:52:15+08:00:
+Please check the OpenAlex terms of use at https://help.openalex.org/ and always check the license of individual papers retrieved by literature-search-openalex for any restrictions.

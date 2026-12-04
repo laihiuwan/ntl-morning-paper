@@ -1,0 +1,88 @@
+name: NTL & Urban-RS Morning Paper
+
+on:
+  schedule:
+    # Primary off-peak slot: 23:23 UTC = 07:23 Asia/Shanghai (avoids :00/:55 UTC midnight congestion drops)
+    - cron: "23 23 * * *"
+    # Automatic failover slot: 00:13 UTC = 08:13 Asia/Shanghai (skips in 2s if 07:23 already succeeded)
+    - cron: "13 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ntl-morning-paper
+  cancel-in-progress: false
+
+jobs:
+  deliver-morning-paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check if today's scheduled issue was already delivered
+        id: guard
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          if [ "${GITHUB_EVENT_NAME}" = "schedule" ] && [ -f "archive/${TODAY}.json" ]; then
+            echo "Already delivered ${TODAY}; skipping backup schedule run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Python
+        if: steps.guard.outputs.skip != 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install lightweight dependencies
+        if: steps.guard.outputs.skip != 'true'
+        run: pip install --quiet requests python-dotenv "google-genai>=3.5.0"
+
+      - name: Fetch recent unseen papers (38 flagship journals + full-DB NTL)
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          CONTACT_EMAIL: ${{ secrets.GMAIL_USER }}
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          if [ -f "archive/${TODAY}.json" ]; then
+            echo "Snapshot archive/${TODAY}.json exists; reusing curated issue for re-render."
+          else
+            python fetch_papers.py --days 4
+            TOTAL=$(python -c "import json; d=json.load(open('latest_candidates.json')); print(sum(d['counts'].values()))")
+            echo "Candidates (4d): $TOTAL"
+            if [ "$TOTAL" -lt 6 ]; then
+              echo "Fewer than 6 unseen papers in 4d window; expanding lookback to 7d..."
+              python fetch_papers.py --days 7
+            fi
+          fi
+
+      - name: Synthesize Chinese plain-language issue & send Gmail
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_TO: ${{ secrets.GMAIL_TO }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          PAPER_PAGES_URL: ${{ vars.PAPER_PAGES_URL }}
+          PAPER_TITLE: ${{ vars.PAPER_TITLE }}
+        run: python cloud_morning_paper.py
+
+      - name: Commit archive & updated seen_papers.json
+        if: steps.guard.outputs.skip != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen_papers.json archive/ docs/
+          if ! git diff --cached --quiet; then
+            ISSUE_DATE=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+            git commit -m "chore(issue): archive morning paper ${ISSUE_DATE}"
+            git pull --rebase origin main
+            git push origin main
+          fi

@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-04",
+  "papers": [
+    {
+      "id": "10.1016/j.compenvurbsys.2026.102563",
+      "doi": "10.1016/j.compenvurbsys.2026.102563",
+      "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102563",
+      "title": "WalkGeoAI: Open-source software for estimating street-level relative pedestrian activity using global geospatial data",
+      "journal": "Computers, Environment and Urban Systems (CEUS)",
+      "track": "urban_social",
+      "created_date": "2026-12-03",
+      "published_date": "2027-04",
+      "authors": [
+        "Yitao Yang",
+        "Dongsheng He",
+        "Youlong Gu",
+        "He Haitao",
+        "Weiming Huang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.ufug.2026.129800",
+      "doi": "10.1016/j.ufug.2026.129800",
+      "url": "https://doi.org/10.1016/j.ufug.2026.129800",
+      "title": "From cooling ecosystem services to cumulative disadvantage: environmental justice and urban heatscapes in South African school environments",
+      "journal": "Urban Forestry & Urban Greening",
+      "track": "urban_social",
+      "created_date": "2026-12-01",
+      "published_date": "2026-12-01",
+      "authors": [
+        "Celina Aznarez",
+        "Zander Samuel Venter",
+        "Sudeshna Kumar",
+        "Maya Pasgaard"
+      ],
+      "abstract": "Urban heat and unequal access to urban green infrastructure (UGI) can compound environmental risks for school-going populations, particularly in cities shaped by historically unequal urban development. Yet evidence on urban heat and green inequalities remains geographically skewed towards the Global North. This study examines environmental inequalities in UGI, cooling ecosystem services and surface thermal conditions across 766 schools in Tshwane, South Africa. Using 300 m buffers, we combined NDVI, tree canopy cover, UGI extent, a temperature-regulating ecosystem service (TRES) index, land surface temperature (LST), and socioeconomic and racial characteristics. Schools in higher socioeconomic and predominantly White groups had substantially more favourable environmental conditions, with LST and canopy cover showing marked differences across groups. Canopy cover and TRES also showed the strongest between-group differentiation, with effect sizes of ε² = 0.37 and 0.39 across socioeconomic groups, and 0.41 and 0.43 across racial groups, respectively. Multivariate clustering further identified a relatively higher-income, predominantly Black African-majority cluster (n = 99) with mean TRES of 0.03 and mean LST of 38.0°C, contrasting with a White-majority cluster with substantially higher TRES and lower LST. These patterns indicate that environmental advantage does not map directly onto contemporary income and are consistent with historically produced socio-spatial inequalities in the distribution of cooling-service potential. The findings highlight the importance of considering vegetation structure and cooling-service potential, rather than greenness alone, when assessing environmental inequalities in school environments. In particular, this study shows that historical patterns of spatial segregation continue to shape contemporary cooling and heatscapes. Addressing heat inequities requires targeted, reparative planning approaches that prioritise the equitable distribution of high-quality, climate-adaptive UGI, ensuring that vulnerable school communities are not left behind as urban heat risks intensify.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1177/23998083261512819",
+      "doi": "10.1177/23998083261512819",
+      "url": "https://doi.org/10.1177/23998083261512819",
+      "title": "A gradient-based index for urban expansion: Bridging continuous and discrete spatial representations",
+      "journal": "Environment and Planning B: Urban Analytics and City Science (EPB)",
+      "track": "urban_social",
+      "created_date": "2026-11-30",
+      "published_date": "2026-11-30",
+      "authors": [
+        "Tendra Istanabi",
+        "Josaphat Tetuko Sri Sumantyo",
+        "Arifian Dwi Wijayanto",
+        "Kalingga Titon Nur Ihsan",
+        "Muhammad Hamka Ibrahim"
+      ],
+      "abstract": "Accurately quantifying urban expansion patterns is essential for managing land conversion, evaluating peri-urban sustainability, and guiding evidence-based spatial planning. While urban expansion generates new growth patches with diverse spatial configurations, existing landscape indices measure spatial proximity indirectly through externally defined buffer schemes, introducing parameter-dependent boundary distortions and failing to continuously capture inter-patch distances. To overcome these limitations, this study proposes the Gradient Expansion Index (GEI), a composite metric integrating three intrinsic geometric dimensions of each growth patch: contiguity (the proportion of shared boundary relative to total perimeter), proximity (edge-to-edge distance to the nearest existing built-up area), and integration (spatial connectedness within the local patch neighborhood). GEI was applied to the Yogyakarta Urban Area using multi-temporal Sentinel-1 SAR data (2015–2025) classified via a Random Forest algorithm. Benchmarked across 82,687 newly developed patches, GEI demonstrates high baseline concordance with the Landscape Expansion Index (85.59%, κ = 0.7581 ) and the Patch Expansion Index (78.90%, κ = 0.6390 ), while resolving fundamental geometric distortions in the disagreement zones. Crucially, reclassification analyses reveal that GEI deterministically eliminates buffer-induced false adjacency across physically detached patches and uncovers that nearly 80% of patches conventionally labeled as distant leapfrog are actually embedded within dense local clusters ( I > 0.92 ), effectively separating emerging secondary growth nodes from truly isolated sprawl. Furthermore, GEI supports dual operational workflows—macro-scale continuous gradient mapping via kernel density estimation and an adaptive discrete classification that refines operational boundaries between complete and partial infill. By preserving fine-grained geometric variation without buffer parameters, GEI provides planners with an accurate, parcel-scale analytical framework for growth management and targeted infrastructure phasing.",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108172",
+      "doi": "10.1016/j.scs.2026.108172",
+      "url": "https://doi.org/10.1016/j.scs.2026.108172",
+      "title": "Pedestrian-scale thermal comfort mapping using an autonomous ground vehicle with sky view factor-based mean radiant temperature estimation",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-11-30",
+      "published_date": "2026-12",
+      "authors": [
+        "Fahad Iqbal",
+        "Shayan Mirzabeigi"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115642",
+      "doi": "10.1016/j.buildenv.2026.115642",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115642",
+      "title": "Any coordinate, any time: city-wide prediction of street-level air temperature across Seoul",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-11-30",
+      "published_date": "2027-02",
+      "authors": [
+        "Sae-Won Chang",
+        "Sungmin Yoon"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation"
+    },
+    {
+      "id": "arxiv:2611.36058",
+      "doi": "",
+      "url": "http://arxiv.org/abs/2611.36058v1",
+      "title": "GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains",
+      "journal": "arXiv Preprint",
+      "track": "top_rs",
+      "created_date": "2026-11-26",
+      "published_date": "2026-11-26",
+      "authors": [
+        "Shufan Cheng",
+        "Huatao Shang",
+        "Liang Yin",
+        "Jiaxuan Fang",
+        "Zequan Wang"
+      ],
+      "abstract": "Optical imagery and digital surface models (DSMs) provide complementary appearance and geometric cues for remote sensing semantic segmentation. In practice, pixel-wise labels are costly and cover only a few regions, so segmentation trained on labeled regions has to be accurate both on these regions and on new regions without labels. However, existing multimodal segmentation methods, including recent foundation-model-based ones, focus mainly on in-domain accuracy and pay less attention to generalization across domains, whereas domain generalization (DG) methods target cross-domain generalization but are designed mainly for single-modal optical imagery. To this end, we propose GeoDINO, a unified geometry-aware and parameter-efficient framework that learns from a single labeled source domain and remains accurate both in-domain and on unseen target domains. GeoDINO uses DSM geometry to guide a frozen DINOv3 encoder: GeoPrior derives pairwise structural relations from the DSM, and geometry-aware low-rank adaptation (GeoLoRA) injects them as an attention bias into the optical branch during parameter-efficient fine-tuning (PEFT). A deformable sparse cross-attention (DeSCA) module then selects which cross-modal interactions are fused, and a multimodal masked image modeling (mmMIM) objective with random single-modality masking trains the model under incomplete observations. On five in-domain tasks on ISPRS Vaihingen, ISPRS Potsdam, and MMHunan, GeoDINO improves mean intersection over union (mIoU) by 1.20% on average over existing single-modal and multimodal segmentation methods. On eight cross-domain tasks covering region shift, spectral shift, and their combination, it improves mIoU by 1.23% on average over source-only domain-adaptation architectures, single-modal remote sensing DG models, and same-framework PEFT variants.",
+      "source_db": "arXiv"
+    },
+    {
+      "id": "arxiv:2611.35644",
+      "doi": "",
+      "url": "http://arxiv.org/abs/2611.35644v1",
+      "title": "Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing",
+      "journal": "arXiv Preprint",
+      "track": "top_rs",
+      "created_date": "2026-11-26",
+      "published_date": "2026-11-26",
+      "authors": [
+        "Adam Ren",
+        "Yuxuan Li",
+        "Jinhan Li",
+        "Huanzhang Qiu",
+        "Zhisheng Chen"
+      ],
+      "abstract": "Multimodal lunar observations provide complementary information about surface morphology, composition, and physical properties, yet their coverage and effective spatial resolutions remain heterogeneous after spatial alignment. We propose Luniris, a lunar remote sensing foundation model that addresses both challenges through cross-modal masked pretraining. Evidence handles incomplete coverage by explicitly modeling hierarchical observation support to distinguish valid measurements from missing data and condition encoding, attention, and reconstruction target selection. Resolution-Supported Reconstruction (RSR) addresses resolution mismatch by adapting auxiliary supervision to the effective resolutions of targets and colocated valid visible observations, introducing coarser reconstruction constraints when the visible observations are coarser than the target. Evaluation on the Moonstone Benchmark and SomBench spans ten tasks covering classification, regression, segmentation, and detection. Luniris achieves the best performance among the evaluated models on multiple tasks and remains competitive across both benchmarks. Matched-data comparisons and component ablations further support the benefits of its pretraining design.",
+      "source_db": "arXiv"
+    },
+    {
+      "id": "10.1109/mgrs.2026.3749069",
+      "doi": "10.1109/mgrs.2026.3749069",
+      "url": "https://doi.org/10.1109/mgrs.2026.3749069",
+      "title": "Penetrating Earth Observation: The next generation of remote sensing technology with multiphysics coupling",
+      "journal": "IEEE Geoscience and Remote Sensing Magazine",
+      "track": "top_rs",
+      "created_date": "2026-12-02",
+      "published_date": "2026",
+      "authors": [
+        "Ruyi Feng",
+        "Yunlong Wu",
+        "Sheng Wang",
+        "Boxin Zuo",
+        "Xianmin Wang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Geophysical Methods and Applications"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.041",
+      "doi": "10.1016/j.isprsjprs.2026.11.041",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.041",
+      "title": "Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-03",
+      "published_date": "2027-02",
+      "authors": [
+        "Jiawei Chen",
+        "Italo Moletto-Lobos",
+        "Belen Franch",
+        "Stefano Mariani",
+        "Chiara Corbari"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105710",
+      "doi": "10.1016/j.jag.2026.105710",
+      "url": "https://doi.org/10.1016/j.jag.2026.105710",
+      "title": "A hybrid spatiotemporal model for estimating daily NO2 concentrations across Israel",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12",
+      "authors": [
+        "Mike Z. He",
+        "Junchen Xiong",
+        "Ellen Ren",
+        "Michael Dorman",
+        "Tamar Wainstock"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    }
+  ],
+  "synth": {
+    "headline_summary": "今日早报呈现出两大鲜明趋势：一是以街道尺度微气候与城市环境公平为核心的研究持续升温，涵盖全球南方校园热环境不平等实证以及首尔全域气温、无人车热舒适度等精细化制图探索；二是遥感模型正加速突破跨域泛化与多模态融合瓶颈，从结合高程几何的跨区域地物分割到无目标国标签的跨国作物估产，技术迁移能力不断增强。",
+    "lead_index": 1,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本研究发表于城市信息学权威期刊 CEUS，切入点是利用全球地理空间数据研发开源软件 WalkGeoAI，用于估算街道尺度的相对行人活动水平。该研究旨在为缺乏精细实地人流统计的区域提供可扩展的步行活跃度评估工具，目前原文摘要待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】做城市活力、夜光经济或街道健康研究常苦于拿不到街区级人流数据；这个开源工具如果落地，相当于给社科和规划学者提供了一套低成本估算全球各地“街头有多热闹”的替代方案。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "本文聚焦全球南方校园热环境公平性，以南非茨瓦内 766 所学校为样本，在 300 米缓冲区内结合 NDVI、树冠覆盖率、城市绿色基础设施（UGI）范围、温度调节生态系统服务指数（TRES）及地表温度（LST）与社会经济和种族特征展开分析。结果显示，较高社会经济地位及以白人为主群体的学校拥有明显更优的环境条件，在 LST 和树冠覆盖率上呈现显著组间差异。",
+        "plain_tech": "【非硬核白话拆解】把卫星反演的地表温度和绿地指标套进学校周边 300 米生活圈，直接对照社区经济与人口结构，就能定量揭示“热浪和缺绿地总找弱势群体”的累积不公，非常适合用于城市健康与社会公平实证。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "针对传统景观指数依赖外部设定缓冲区、易引入参数边界扭曲且难以连续刻画斑块间距的局限，本文在 EPB 提出了梯度扩张指数（GEI）。该复合指标融合了每个城市新增扩张斑块的三项内在几何维度：连通性（共享边界占总周长比例）、邻近度（到最近已有建成区的边缘距离）及局部整合度，用以桥接连续与离散的空间表达。",
+        "plain_tech": "【非硬核白话拆解】以前测城市摊大饼扩张得手动划缓冲圈，圈大圈小结果差很多；新指标直接用斑块自身的“贴边率”和“距老城最近距离”来算，能帮做城镇化与夜光扩张研究的学者更客观地对比不同城市的生长形态。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "本研究发表于 Sustainable Cities and Society，聚焦行人尺度的城市热舒适度精细制图，切入点是利用地面无人车（AGV）搭载设备，并结合基于天空开阔度（SVF）的平均辐射温度估算方法开展监测。这代表了移动传感与街区微气候评估的交叉尝试，目前原文摘要待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】卫星看城市温度往往被高楼和树荫遮挡，看不清行人头顶真正有多晒；用无人车贴地跑并算上头顶“能看见多少天空”，能帮城市健康和慢行规划学者摸清街道真实的热暴露风险。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "本研究刊载于 Building and Environment，旨在实现首尔全市范围内街道尺度气温的“任意坐标、任意时刻”预测。从标题与期刊定位来看，该工作关注高时空分辨率的城市微气候建模与空间插值挑战，具体模型架构与数据细节待出版商同步摘要后进一步确认。",
+        "plain_tech": "【非硬核白话拆解】气象站间隔太远且温度随街道建筑变化剧烈，如果能实现全城任意街角、任意时刻的气温推算，流行病学和环境健康学者就能更精准地评估市民日常通勤时的热暴露风险。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "针对现有遥感语义分割中多模态方法偏重域内精度、而域泛化（DG）方法多局限于单模态光学影像的痛点，本文提出统一且参数高效的几何感知框架 GeoDINO。该框架仅在单一有标注源域上训练光学影像与数字表面模型（DSM）数据，利用 DSM 提供的几何线索引导模型在源域及未见目标域上均保持高精度表现。",
+        "plain_tech": "【非硬核白话拆解】不同城市的房子长相和色调差异很大，在 A 城训好的建筑识别模型去 B 城常常失灵；把地形高度（DSM）这种各地通用的几何规律教给模型，就能大幅减少在新城市重新人工画标签的苦力。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "针对多模态月球遥感观测在空间配准后仍存在覆盖残缺与有效分辨率异质的问题，本文提出条件支持多模态基础模型 Luniris。该模型通过跨模态掩码预训练显式建模观测支持层级以区分有效测量与缺失数据，并提出分辨率支持重建（RSR）机制来适配目标与可见观测之间的分辨率差异，目前已在相关月球基准上完成评估。",
+        "plain_tech": "【非硬核白话拆解】多颗卫星拼在一起时经常“东缺一块、西边模糊”，模型硬去拟合容易学偏；这套给“清晰度”和“缺失区”打标记的预训练思路，对城市研究里融合粗糙夜光影像和高分辨率光学影像很有启发。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "本文发表于综述性期刊 IEEE Geoscience and Remote Sensing Magazine，聚焦“穿透式地球观测（Penetrating Earth Observation）”这一前沿方向，探讨结合多物理场耦合（multiphysics coupling）的下一代遥感技术。鉴于期刊定位，该文预计侧重学科前沿综述与技术路线展望，原文摘要待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】常规卫星主要看地球表面，而把雷达、重力、电磁等多种物理场联合起来的“穿透式遥感”，有望帮生态和城市地下空间学者看清植被内部结构、土壤深处甚至地表以下的隐蔽变化。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "本研究发表于 ISPRS 摄影测量与遥感期刊，切入点是在缺乏目标国家实测产量数据的前提下，利用 Sentinel-2 影像实现跨国家田块尺度产量的相对排序，并系统考察观测时间窗口、光谱指数与模型复杂度的影响。该思路直指农业遥感迁移中的样本稀缺难题，目前原文摘要待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】很多欠发达国家压根没有可靠的田块级农作物产量统计数据；如果能用免费哨兵二号影像直接把不同国家的粮食长势排个先后，对研究全球粮食安全与区域经济波动的社科学者非常实用。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "本研究发表于 JAG（Int. J. Applied Earth Observation and Geoinformation），切入点是构建混合时空模型，用于估算以色列全国范围内的日尺度二氧化氮（NO2）浓度。该工作围绕遥感与地面监测融合的大气污染精细制图展开，具体输入变量与模型精度待出版商同步摘要。",
+        "plain_tech": "【非硬核白话拆解】空气质量监测站分布稀疏，很难直接匹配每个居民区每天的呼吸暴露；利用时空混合模型把卫星柱浓度和地面站点数据结合，能为健康与环境经济研究生成更精细的每日污染暴露地图。"
+      }
+    ]
+  }
+}
