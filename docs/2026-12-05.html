@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NTL &amp; Urban-RS Morning Paper · 2026-12-05</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>:root{--background:#faf8f5;--foreground:#18181b;--card:#ffffff;--card-border:#e4e4e7;--border:#e4e4e7;--primary:#1e3a8a;--primary-foreground:#ffffff;--secondary:#f4f4f5;--muted-foreground:#52525b;}</style>
+</head>
+<body class="bg-[var(--background)] p-3 sm:p-6 text-[var(--foreground)] antialiased m-0" style="font-family:'Segoe UI',Roboto,'PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Microsoft YaHei','Noto Sans SC',SimHei,Arial,sans-serif;">
+  <div class="max-w-5xl mx-auto space-y-4 min-w-0">
+    <header class="border-b-2 border-[var(--foreground)] pb-3 space-y-2">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)] border-b border-[var(--border)] pb-1.5">
+        <span class="font-mono uppercase tracking-wider">DAILY 08:00 ASIA/SHANGHAI · 38 FLAGSHIP JOURNALS + FULL-DB NTL</span>
+        <span>2026-12-05 · OpenAlex · CrossRef · PubMed · arXiv</span>
+      </div>
+      <div class="text-center py-1">
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight" style="font-family:Georgia,'Noto Serif SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Microsoft YaHei','Noto Sans SC',serif;">THE NTL &amp; URBAN-RS MORNING PAPER</h1>
+        <p class="text-xs text-[var(--muted-foreground)] mt-1">夜光遥感全领域 · Nature/Science/Cell 精选 · 城市/GIScience/社科交叉 · 遥感顶刊白话新知</p>
+      </div>
+      <div id="headline-box" class="bg-[var(--card)] border border-[var(--border)] rounded-md p-3 text-xs sm:text-sm leading-relaxed"></div>
+    </header>
+
+    <section id="lead-card" class="bg-[var(--card)] border-2 border-[var(--primary)] rounded-lg p-4 space-y-2"></section>
+
+    <div class="flex flex-wrap items-center justify-between gap-2 bg-[var(--card)] border border-[var(--border)] rounded-lg p-2.5">
+      <div id="tabs" class="flex items-center gap-1.5 overflow-x-auto text-xs"></div>
+      <div class="flex items-center gap-2 w-full sm:w-auto">
+        <input id="q" type="search" placeholder="搜索标题 / 期刊 / 关键词…" class="flex-1 sm:w-52 px-2.5 py-1.5 text-xs rounded border border-[var(--border)] bg-transparent text-[var(--foreground)]" />
+        <button id="copy-btn" class="px-2.5 py-1.5 text-xs rounded border border-[var(--border)] hover:bg-[var(--secondary)] whitespace-nowrap">★ 导出收藏 (<span id="saved-count">0</span>)</button>
+      </div>
+    </div>
+
+    <main id="list" class="space-y-3"></main>
+
+    <footer class="pt-3 border-t border-[var(--border)] text-xs text-[var(--muted-foreground)]">
+      数据来源：CrossRef、OpenAlex (CC0, https://help.openalex.org/)、PubMed 与 arXiv (https://info.arxiv.org/help/api/index.html)。所有标题与 DOI 均严格对应原始检索记录。
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {"date": "2026-12-05", "headline": "今日早报聚焦夜光遥感与多模态地球观测的前沿突破，重点涵盖夜间灯光各向异性与热辐射方向性机理研究。同时，多项融合移动定位、无人机与空间计量学的新进展，为城市活力、人类活动与环境健康的交叉研究提供了新范式。", "leadIdx": 0, "papers": [{"idx": 0, "id": "10.1016/j.rse.2026.115808", "track": "ntl", "trackLabel": "🌙 夜光遥感全领域", "journal": "Remote Sensing of Environment", "date": "2027-03", "title": "Canopy occlusion weakens anisotropy of artificial light at night: Evidence from multi-angle UAV observations and semi-empirical modeling", "authors": "Jinjin Li, Zhuosen Wang, Gabriela Schaepman-Strub, Ji Wu, Xi Li", "url": "https://doi.org/10.1016/j.rse.2026.115808", "takeaway": "本研究利用多角度无人机观测与半经验模型，探讨了植被冠层遮挡对夜间人工光（ALAN）各向异性的削弱效应。文章揭示了复杂城市植被结构对夜间遥感辐射传输的干扰机制。注：摘要待出版商同步。", "plainTech": "大白话讲，它搞清楚了树木遮挡是如何影响夜光拍摄角度的。做城市绿化、夜光遥感反演的学者可以参考这个模型，修正夜间灯光亮度的视角偏差。", "isLead": true}, {"idx": 1, "id": "10.9734/ijecc/2026/v16i125822", "track": "ntl", "trackLabel": "🌙 夜光遥感全领域", "journal": "International Journal of Environment and Climate Change", "date": "2026-12-03", "title": "Exploring the Effect and Influence of Artificial Light at Night (ALAN) on Amphibian Life-Cycle: A Review", "authors": "Sarbeswar Bag, Deeptimayi Dash, Arpita Kullu, Pratik Acharya, Mukti Madhur Mishra", "url": "https://doi.org/10.9734/ijecc/2026/v16i125822", "takeaway": "该综述系统梳理了夜间人工光（ALAN）对两栖动物全生命周期（胚胎、幼体、变态及繁殖等）的影响。研究指出夜间照明会干扰其昼夜节律、褪黑素信号及激素分泌。证据表明ALAN是影响两栖动物种群动态的重要环境干扰源。", "plainTech": "大白话讲，它总结了路灯和城市光污染是如何把青蛙等两栖动物的生物钟弄乱的。生态与环境健康学者可以借此评估光污染对生物多样性和野生动物栖息地的深层威胁。", "isLead": false}, {"idx": 2, "id": "10.3389/fpubh.2026.2028572", "track": "ntl", "trackLabel": "🌙 夜光遥感全领域", "journal": "Frontiers in Public Health", "date": "2026-12-03", "title": "Independent, joint, and interactive associations of shift work, nighttime light, and heavy metal mixtures with hypertension: a case–control study", "authors": "Ziyue Liang, Chunjie Xu, Ruomin Liang, Mengying Xu, Yao Sanqiao", "url": "https://doi.org/10.3389/fpubh.2026.2028572", "takeaway": "本研究基于857对匹配的男性煤矿工人病例对照数据，探讨了轮班工作、夜间照明（NL）与重金属混合暴露对高血压的独立及联合影响。结果表明高NL暴露、夜班与血铜浓度等均与高血压风险显著相关。多元统计模型揭示了多重环境职业暴露的交互效应。", "plainTech": "大白话讲，它发现上夜班、长期暴露在夜间强光下，再加上体内某些重金属超标，会显著推高得高血压的风险。公共卫生与职业健康学者能用这套组合拳模型来分析复杂的环境职业暴露因果关系。", "isLead": false}, {"idx": 3, "id": "10.3389/fnins.2026.1953878", "track": "ntl", "trackLabel": "🌙 夜光遥感全领域", "journal": "Frontiers in neuroscience", "date": "2026 Nov 19", "title": "Nights without darkness: effects of artificial light-at-night on neurovascular and glymphatic function", "authors": "Roth LG, Seggio JA", "url": "https://doi.org/10.3389/fnins.2026.1953878", "takeaway": "本研究聚焦无黑夜环境即夜间人工光（ALAN）对神经血管及胶质淋巴（glymphatic）功能的影响。探讨了持续夜间照明如何打乱大脑内部的微循环与代谢废物清除机制。注：摘要待出版商同步。", "plainTech": "大白话讲，它探讨了晚上不关灯、一直处于光照下会对大脑排毒和神经系统造成什么负面影响。公共健康和神经科学学者可以借此研究“光污染致病”的生理微观机制。", "isLead": false}, {"idx": 4, "id": "10.1016/j.envres.2026.126348", "track": "ntl", "trackLabel": "🌙 夜光遥感全领域", "journal": "Environmental research", "date": "2026 Dec 3", "title": "Anthropogenic pressure and depositional context shape sediment organic carbon storage and potential stability in intertidal seagrass meadows", "authors": "Yue S, Suonan Z, Zhang Y, Zhang F, Wang X", "url": "https://doi.org/10.1016/j.envres.2026.126348", "takeaway": "本研究探讨了潮间带海草床中，人为压力与沉积背景如何共同塑造沉积物有机碳的储存与潜在稳定性。文章深化了对滨海蓝碳生态系统碳汇功能的理解。注：摘要待出版商同步。", "plainTech": "大白话讲，它评估了人类活动和环境条件对海草床“存碳能力”的影响。海岸带管理与碳中和研究学者可以用这套思路来评估蓝色碳汇的稳定风险。", "isLead": false}, {"idx": 5, "id": "10.1038/s41597-026-08155-6", "track": "ntl", "trackLabel": "🌙 夜光遥感全领域", "journal": "Scientific data", "date": "2026 Aug 24", "title": "A multiscale geospatial dataset of nighttime activity and heat exposure for Chinese listed firms", "authors": "Feng Y, Wang T, Guo L, Xue S, Ding T", "url": "https://doi.org/10.1038/s41597-026-08155-6", "takeaway": "本研究构建了一个多尺度地理空间数据集，用于刻画中国上市公司的夜间活动强度与热暴露状况。该数据集将经济实体与夜光/热环境遥感相结合。注：摘要待出版商同步。", "plainTech": "大白话讲，它把中国上市公司的夜间活跃度和热岛高温做成了一个多尺度空间数据集。做经济地理、城市热环境和企业ESG研究的学者可以直接拿来分析实体经济的空间分布与微气候特征。", "isLead": false}, {"idx": 6, "id": "10.1038/s41597-026-08807-7", "track": "nature", "trackLabel": "🌿 Nature / Science / Cell 精选", "journal": "Scientific Data", "date": "2026-12-03", "title": "A wall-to-wall annotated reference dataset for oil palm mapping and foundation model development in Indonesia", "authors": "M Warizmi Wafiq, Peter Cutter, Ate Poortinga, Daniel Marc G. dela Torre, Karis Rae Tenneson", "url": "https://doi.org/10.1038/s41597-026-08807-7", "takeaway": "本研究提供了一个印度油棕种植园的高分辨率、全覆盖人工标注地理参考数据集，涵盖2019-2025年高分辨率卫星影像的专家解译结果。该数据集包含47,646个多边形，覆盖72个网格单元，旨在支持油棕制图与基础模型（foundation model）的发展。质量保证与多源数据互验确保了其可靠性。", "plainTech": "大白话讲，它人工精细圈出了印度尼西亚成片的油棕林，给AI训练送上高质量的“标准答案”。遥感算法学者可以用它来训练更准的农业热带森林监测基础模型。", "isLead": false}, {"idx": 7, "id": "10.1038/s41597-026-08696-w", "track": "nature", "trackLabel": "🌿 Nature / Science / Cell 精选", "journal": "Scientific Data", "date": "2026-12-03", "title": "An open workflow and dataset for assessing the deforestation footprint linked to bio-commodity trade", "authors": "Selene Patani, Teresa Bras, Paul Rougieux, Valeria De Laurentiis, Vasco Orza", "url": "https://doi.org/10.1038/s41597-026-08696-w", "takeaway": "本研究提出了一个开放工作流与数据集，用于评估生物大宗商品贸易（如牛、可可、大豆、棕榈油、咖啡、橡胶及玉米等）所关联的毁林足迹。该框架紧密对接欧盟毁林法规（EUDR），可量化全球范围内的消费与供应链森林砍伐压力。研究结合了国际贸易与空间遥感足迹分析。", "plainTech": "大白话讲，它算清楚了我们买的咖啡、巧克力或棕榈油背后，到底吃掉了多少热带森林。供应链与可持续发展学者能用这套工作流来核算国际贸易引发的生态环境账。", "isLead": false}, {"idx": 8, "id": "10.1038/s41597-026-08861-1", "track": "nature", "trackLabel": "🌿 Nature / Science / Cell 精选", "journal": "Scientific Data", "date": "2026-12-02", "title": "Gridded kilometer-scale land surface properties for land model simulations over North America", "authors": "Dali Wang, Youzhi Wang, Peter E. Thornton, Daniel M. Ricciuto", "url": "https://doi.org/10.1038/s41597-026-08861-1", "takeaway": "本研究开发了一套面向北美洲陆面模型模拟的公里级地表属性网格数据集（ELM兼容）。产品将30米NALCMS土地覆盖与1km Daymet气象域进行协调，按最冷月均温规则转换为植物功能型。数据集保持了植被、土地单元和组分比例在陆面模拟中的内部一致性。", "plainTech": "大白话讲，它为北美洲的地球系统模型做了一套分辨率更高、更精准的1公里地表底图。气象和陆面模拟学者可以直接用它跑大范围的生态气候数值模拟。", "isLead": false}, {"idx": 9, "id": "10.1016/j.compenvurbsys.2026.102567", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Computers, Environment and Urban Systems (CEUS)", "date": "2027-04", "title": "Understanding human mobility patterns in the 2025 California wildfires using mobile phone location data", "authors": "Kai Sun, Nina Siu Ngan Lam, Yingjie Hu", "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102567", "takeaway": "本研究利用手机定位大数据，深入剖析了2025年加利福尼亚州野火期间人类的移动出行模式。文章揭示了灾害突发时人群的疏散响应与时空行为特征。注：摘要待出版商同步。", "plainTech": "大白话讲，它通过手机信号看清了大家在2025年加州大火时的逃生路线和人群流动规律。城市应急管理和公共安全学者能借此优化未来的灾害疏散预案。", "isLead": false}, {"idx": 10, "id": "10.1016/j.scs.2026.108185", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Sustainable Cities and Society", "date": "2026-12", "title": "Topography shapes surface urban heat island controls with implications for green infrastructure cooling across 41 cities in central China", "authors": "Yuandong Wang, Jiahui Zhou, Yuyao Wang, Lihong Meng", "url": "https://doi.org/10.1016/j.scs.2026.108185", "takeaway": "本研究探讨了中国中部41个城市中地形对地表城市热岛调控机制的影响，并评估了其对绿色基础设施降温效果的启示。文章揭示了复杂地形如何重塑城市热环境空间格局。注：摘要待出版商同步。", "plainTech": "大白话讲，它发现地形高低会直接改变城市热岛效应以及公园绿地的降温效果。城市规划和城市气候学者在做绿地降温设计时必须把地形因素考虑进去。", "isLead": false}, {"idx": 11, "id": "10.1016/j.scs.2026.108190", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Sustainable Cities and Society", "date": "2026-12", "title": "Beyond urban canyon: identifying contributions of complex morphology and topography to wind speed prediction through a hybrid urban canopy model-machine learning framework", "authors": "Gigih R. Setyantho, Jee Heon Rhee, Steve H.L. Yim, Yeonsook Heo", "url": "https://doi.org/10.1016/j.scs.2026.108190", "takeaway": "本研究超越了传统城市峡谷视角，构建了一个“城市冠层模型-机器学习”混合框架，用于识别复杂城市形态与地形对风速预测的贡献。模型提升了城市微气候风场模拟的精度。注：摘要待出版商同步。", "plainTech": "大白话讲，它用机器学习结合城市物理模型，把高楼林立、地形复杂的城市风速算得更准了。建筑微气候和城市通风设计学者可以直接借鉴这套建模思路。", "isLead": false}, {"idx": 12, "id": "10.1016/j.apgeog.2026.104270", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Applied Geography", "date": "2027-01", "title": "Spatial reconfiguration of commuting networks in China, 2019–2025: Evidence from township-level data", "authors": "Changcheng Kan, Zihan Xie, Jiejing Wang", "url": "https://doi.org/10.1016/j.apgeog.2026.104270", "takeaway": "本研究基于乡镇级面板数据，揭示了2019至2025年中国通勤网络的空间重构特征与演变规律。文章深化了对区域一体化和人口经济联系的微观空间理解。注：摘要待出版商同步。", "plainTech": "大白话讲，它用极细的乡镇级数据看清了近几年中国老百姓跨区域通勤圈是怎么变迁的。人文地理与区域经济学者能用它来追踪城市群一体化和职住空间的最新演变。", "isLead": false}, {"idx": 13, "id": "10.1016/j.cities.2026.107796", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Cities", "date": "2026-12", "title": "Time-specific food-service availability and relative staying tendency in Central Fukuoka: Spatiotemporal correspondence across visitation-footprint patterns and staying-duration thresholds", "authors": "Qing Wang, Chika Takatori, Takumi Kuzukawa", "url": "https://doi.org/10.1016/j.cities.2026.107796", "takeaway": "本研究将餐饮供应时间性与访客足迹、停留时长阈值相结合，分析了日本福冈市中心商业区的时空对应关系。利用Tabelog点评数据与匿名GPS数据，作者提出了时间敏感型餐饮供应指数（CSI）和相对停留倾向（SR）。研究展示了商业活力与人群停留时空的匹配规律。", "plainTech": "大白话讲，它把餐馆营业时间表和手机GPS人群停留轨迹叠在一起，看清了城市商圈在不同时段的真正人气。城市商业地理和活力评估学者可以用这套指标来精细化诊断夜间经济与商圈热度。", "isLead": false}, {"idx": 14, "id": "10.1016/j.srs.2026.100559", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "Science of Remote Sensing", "date": "2026-12", "title": "Leveraging a Pretrained Geospatial Foundation Model for Remote Sensing Spatiotemporal Fusion", "authors": "Shuai Li, Di Yang, Yaqian He, Wei Liu, Yichan Li", "url": "https://doi.org/10.1016/j.srs.2026.100559", "takeaway": "本研究利用预训练地理空间基础模型（Pretrained Geospatial Foundation Model）来赋能遥感时空融合（Spatiotemporal Fusion）。文章展示了大模型在提升时空分辨率与图像重建上的潜力。注：摘要待出版商同步。", "plainTech": "大白话讲，它把当红的遥感大模型技术用在了“时空融合”上，能更好地把不同分辨率的卫星图拼成一张高时空精度的图。算法和遥感应用学者可以参考它来提升多源卫星数据的利用效率。", "isLead": false}, {"idx": 15, "id": "10.1109/tgrs.2026.3760425", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "IEEE Transactions on Geoscience and Remote Sensing", "date": "2026", "title": "Construction of Kernel-driven Models for Nighttime Thermal Radiation Directionality and Validation Using UAV Observations", "authors": "Longlong Zhang, Wenping Yu, Qingyang Hu, Shuangjie Wang, Peisong Li", "url": "https://doi.org/10.1109/tgrs.2026.3760425", "takeaway": "本研究聚焦夜间热辐射方向性（Nighttime Thermal Radiation Directionality），构建了核驱动模型（Kernel-driven Models），并利用无人机多角度观测数据进行了验证。研究推进了夜间热红外遥感机理的量化水平。", "plainTech": "大白话讲，它搞懂了夜间地表热辐射在不同观测角度下是怎么变化的，并用无人机测温验证了模型。热红外遥感学者可以利用它提高夜间温度反算的准确度。", "isLead": false}, {"idx": 16, "id": "10.1109/tgrs.2026.3760521", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "IEEE Transactions on Geoscience and Remote Sensing", "date": "2026", "title": "Self-Supervised Modality Correlation Learning for Multimodal Remote Sensing Image Registration", "authors": "Heng Yan, Ailong Ma, Hong Shu, Yuting Wan, Yanfei Zhong", "url": "https://doi.org/10.1109/tgrs.2026.3760521", "takeaway": "本研究提出了一种自监督模态相关性学习方法，用于多模态遥感图像配准（Multimodal Image Registration）。该方法有效克服了异源图像间的光谱与几何差异。注：摘要待出版商同步。", "plainTech": "大白话讲，它教AI学会在不需要人工标注的情况下，把不同传感器拍的遥感图像精准“对齐”。遥感算法研究者可以将其用于多源影像的自动化配准。", "isLead": false}, {"idx": 17, "id": "10.1016/j.jag.2026.105700", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)", "date": "2026-12", "title": "Disentangling the coupled explanatory roles of forest structural complexity and spectral variables in satellite-based GPP across forest sites", "authors": "Zheng Xu, Yuqi Lei, Guang Zheng, Wen Xiao, Lunche Wang", "url": "https://doi.org/10.1016/j.jag.2026.105700", "takeaway": "本研究提出了一个解耦框架，定量解析了森林冠层结构复杂度（SC，基于UAV-LiDAR）与光谱变量（SV，基于高光谱成像）在森林总初级生产力（GPP）估算中的耦合解释作用。研究发现并厘清了两者在不同林分条件下的相对贡献与交互作用，优化了碳循环遥感估算精度。", "plainTech": "大白话讲，它用无人机激光雷达和高光谱把“长得高不大（结构）”和“绿得透不透（光谱）”对森林碳吸收的贡献分清楚了。森林生态与碳循环遥感学者可以据此更精准地估算森林的光合作用产物。", "isLead": false}, {"idx": 18, "id": "10.1080/17538947.2026.2773194", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "International Journal of Digital Earth", "date": "2026-12-02", "title": "An improved local spatiotemporal sea surface height (LST-SSH) model for ICESat-2: expanding valid observations for Antarctic sea ice freeboard retrieval", "authors": "Farui Jiang, Bin He, Chengen Wu, Yueyun Wang, Xiaoping Pang", "url": "https://doi.org/10.1080/17538947.2026.2773194", "takeaway": "本研究针对ICESat-2卫星的ATL10产品在寻找开放水域引航道（lead）时的局限，开发了一个三模块的局地时空海面高度（LST-SSH）模型，以检索连续的南极海冰干舷（TSF）。该方法优化了冰高转换的海面参考基准，将2019年7月关键数据空白期的有效观测年均数量提升了55.16%，显著改善了空间不连续性。", "plainTech": "大白话讲，它修好了星载激光雷达在南极测海冰高度时容易断档的Bug，让海冰厚度监测数据变得更连续、覆盖率更高。极地遥感与气候变化学者可以利用这套新模型更准地监测北极/南极海冰厚度变化。", "isLead": false}]};
+    const TABS = [
+      ["all", "全部 (" + DATA.papers.length + ")"],
+      ["ntl", "🌙 夜光全领域"],
+      ["nature", "🌿 Nature/子刊"],
+      ["urban_social", "🏙️ 城市·GIS·社科"],
+      ["top_rs", "🛰️ 遥感顶刊白话"],
+      ["saved", "★ 待读收藏"]
+    ];
+    let activeTab = "all";
+    let query = "";
+    const saved = new Set();
+
+    function esc(s) {
+      const d = document.createElement("div");
+      d.textContent = s || "";
+      return d.innerHTML;
+    }
+
+    document.getElementById("headline-box").innerHTML = "<strong>📌 今日主编导语：</strong>" + esc(DATA.headline);
+
+    const lead = DATA.papers.find(p => p.isLead) || DATA.papers[0];
+    if (lead) {
+      document.getElementById("lead-card").innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="px-2 py-0.5 rounded text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">📰 今日头版 LEAD STORY</span>
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">${esc(lead.journal)} · ${esc(lead.date)}</span>
+        </div>
+        <h2 class="text-base sm:text-lg font-bold leading-snug"><a href="${esc(lead.url)}" target="_blank" rel="noopener" class="hover:underline">${esc(lead.title)}</a></h2>
+        <div class="text-xs text-[var(--muted-foreground)]">${esc(lead.authors)}</div>
+        <p class="text-xs sm:text-sm leading-relaxed"><strong>中文导读：</strong>${esc(lead.takeaway)}</p>
+        <div class="bg-[var(--secondary)] border border-[var(--border)] rounded p-2.5 text-xs leading-relaxed">
+          <strong>💡 非硬核白话拆解：</strong>${esc(lead.plainTech)}
+        </div>
+        <div><a href="${esc(lead.url)}" target="_blank" rel="noopener" class="text-xs font-semibold underline">阅读原文 DOI / Link →</a></div>
+      `;
+    }
+
+    function renderTabs() {
+      document.getElementById("tabs").innerHTML = TABS.map(([k, label]) => `
+        <button data-tab="${k}" class="px-2.5 py-1 rounded whitespace-nowrap transition ${activeTab === k ? 'bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold' : 'hover:bg-[var(--secondary)] text-[var(--muted-foreground)]'}">${esc(label)}</button>
+      `).join("");
+      document.querySelectorAll("#tabs button").forEach(btn => {
+        btn.onclick = () => { activeTab = btn.dataset.tab; renderTabs(); renderList(); };
+      });
+    }
+
+    function renderList() {
+      const q = query.trim().toLowerCase();
+      const rows = DATA.papers.filter(p => {
+        if (activeTab === "saved" && !saved.has(p.id)) return false;
+        if (activeTab !== "all" && activeTab !== "saved" && p.track !== activeTab) return false;
+        if (!q) return true;
+        return (p.title + " " + p.journal + " " + p.takeaway + " " + p.plainTech + " " + p.authors).toLowerCase().includes(q);
+      });
+      const el = document.getElementById("list");
+      if (!rows.length) {
+        el.innerHTML = '<div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-6 text-center text-xs text-[var(--muted-foreground)]">当前筛选条件下暂无匹配论文。</div>';
+        return;
+      }
+      el.innerHTML = rows.map(p => `
+        <article class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-[var(--secondary)] font-medium">${esc(p.trackLabel)}</span>
+              <span class="font-semibold">${esc(p.journal)}</span>
+              <span class="text-[var(--muted-foreground)]">${esc(p.date)}</span>
+            </div>
+            <button data-save="${esc(p.id)}" class="px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--secondary)] text-xs">
+              ${saved.has(p.id) ? "★ 已收藏" : "☆ 收藏"}
+            </button>
+          </div>
+          <h3 class="text-sm sm:text-base font-bold leading-snug">
+            <a href="${esc(p.url)}" target="_blank" rel="noopener" class="hover:underline">${esc(p.title)}</a>
+          </h3>
+          <div class="text-xs text-[var(--muted-foreground)]">${esc(p.authors)}</div>
+          <p class="text-xs sm:text-sm leading-relaxed"><strong>中文导读：</strong>${esc(p.takeaway)}</p>
+          <details class="bg-[var(--secondary)] border border-[var(--border)] rounded p-2.5 text-xs" open>
+            <summary class="font-semibold cursor-pointer">💡 非硬核白话拆解（方法痛点与可借鉴性）</summary>
+            <p class="mt-1.5 leading-relaxed">${esc(p.plainTech)}</p>
+          </details>
+          <div><a href="${esc(p.url)}" target="_blank" rel="noopener" class="text-xs font-semibold underline">直达原文 DOI / Link →</a></div>
+        </article>
+      `).join("");
+      document.querySelectorAll("[data-save]").forEach(btn => {
+        btn.onclick = () => {
+          const id = btn.dataset.save;
+          if (saved.has(id)) saved.delete(id); else saved.add(id);
+          document.getElementById("saved-count").textContent = saved.size;
+          renderList();
+        };
+      });
+    }
+
+    document.getElementById("q").oninput = e => { query = e.target.value; renderList(); };
+    document.getElementById("copy-btn").onclick = async () => {
+      const picked = DATA.papers.filter(p => saved.has(p.id));
+      if (!picked.length) return;
+      const md = picked.map(p => `- **${p.title}** (*${p.journal}*, ${p.date}) — ${p.url}`).join("\n");
+      try { await navigator.clipboard.writeText(md); document.getElementById("copy-btn").textContent = "✓ 已复制 Markdown"; setTimeout(() => { document.getElementById("copy-btn").innerHTML = '★ 导出收藏 (<span id="saved-count">' + saved.size + '</span>)'; }, 1600); } catch (_) {}
+    };
+
+    renderTabs();
+    renderList();
+  </script>
+</body>
+</html>

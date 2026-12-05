@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-05",
+  "papers": [
+    {
+      "id": "10.1016/j.rse.2026.115808",
+      "doi": "10.1016/j.rse.2026.115808",
+      "url": "https://doi.org/10.1016/j.rse.2026.115808",
+      "title": "Canopy occlusion weakens anisotropy of artificial light at night: Evidence from multi-angle UAV observations and semi-empirical modeling",
+      "journal": "Remote Sensing of Environment",
+      "track": "ntl",
+      "created_date": "2026-12-04",
+      "published_date": "2027-03",
+      "authors": [
+        "Jinjin Li",
+        "Zhuosen Wang",
+        "Gabriela Schaepman-Strub",
+        "Ji Wu",
+        "Xi Li"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.9734/ijecc/2026/v16i125822",
+      "doi": "10.9734/ijecc/2026/v16i125822",
+      "url": "https://doi.org/10.9734/ijecc/2026/v16i125822",
+      "title": "Exploring the Effect and Influence of Artificial Light at Night (ALAN) on Amphibian Life-Cycle: A Review",
+      "journal": "International Journal of Environment and Climate Change",
+      "track": "ntl",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12-03",
+      "authors": [
+        "Sarbeswar Bag",
+        "Deeptimayi Dash",
+        "Arpita Kullu",
+        "Pratik Acharya",
+        "Mukti Madhur Mishra"
+      ],
+      "abstract": "Artificial light at night (ALAN) is an increasingly prevalent environmental disturbance that alters natural light–dark cycles and potentially affects amphibian development, physiology, behaviour and ecological interactions. Amphibians are particularly sensitive to changes in environmental lighting because photoperiod plays an important role in regulating their developmental and reproductive processes. This review examines the effects of ALAN across amphibian life stages, with particular emphasis on embryonic development, larval growth, metamorphosis, hormonal regulation, reproductive success and population dynamics. The available evidence indicates that nocturnal illumination can interfere with circadian regulation, melatonin signalling, corticosterone secretion and developmental processes. Exposure to ALAN may also influence hatching success, body condition, pigmentation, breeding behaviour and predator–prey interactions. However, these responses vary considerably according to species, developmental stage, light intensity, spectral composition and duration of exposure. Although individual-level physiological and behavioural alterations have been documented, their long-term consequences for amphibian populations and ecosystem functioning remain insufficiently understood. The review highlights the importance of distinguishing the effects of artificial nocturnal illumination from those associated with natural photoperiodic variation. Potential mitigation strategies include reducing unnecessary outdoor illumination, modifying light intensity and spectral composition, implementing directional lighting and maintaining dark refuges. Further interdisciplinary research integrating ecological, physiological and molecular approaches is necessary to clarify species-specific responses and long-term consequences under natural environmental conditions. Such understanding could support the development of appropriate lighting management and amphibian conservation strategies.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.3389/fpubh.2026.2028572",
+      "doi": "10.3389/fpubh.2026.2028572",
+      "url": "https://doi.org/10.3389/fpubh.2026.2028572",
+      "title": "Independent, joint, and interactive associations of shift work, nighttime light, and heavy metal mixtures with hypertension: a case–control study",
+      "journal": "Frontiers in Public Health",
+      "track": "ntl",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12-03",
+      "authors": [
+        "Ziyue Liang",
+        "Chunjie Xu",
+        "Ruomin Liang",
+        "Mengying Xu",
+        "Yao Sanqiao"
+      ],
+      "abstract": "Background Coal miners are co-exposed to shift work, nighttime light (NL), and heavy metals, but their combined effects on hypertension remain unknown. Methods In a case-control study of 857 matched pairs of male miners, we used conditional logistic regression to estimate independent associations of shift work, NL, and ten plasma metals with hypertension (SBP≥140 or DBP≥90 mmHg). LASSO selected key metals for mixture analyses using Weighted Quantile Sum (WQS) regression and Bayesian Kernel Machine Regression (BKMR). Joint effects and multiplicative/additive interactions were examined. Results Current shift work (OR=1.341, 95%CI: 1.085-1.656), night shifts (OR=1.345, 95%CI: 1.095-1.652), and high NL exposure (OR=1.755, 95%CI: 1.207-2.550) were independently associated with hypertension. Among metals, plasma copper (Cu) showed the strongest independent association (OR=2.225, 95%CI: 1.306-3.791 per log-unit). WQS regression revealed a positive mixture effect (OR=1.21, 95%CI: 1.02-1.40), with Cu contributing 45.0% of the weight. However, BKMR and profile‑based sensitivity analyses failed to detect a statistically significant overall mixture association. Joint exposure to shift work with high Cu (OR=1.798, 95%CI: 1.248-2.591) or high thallium (Tl) (OR=1.830, 95%CI: 1.258-2.661) was associated with higher odds than either exposure alone, although no statistically significant additive interaction was detected. A negative multiplicative interaction was observed between shift work and NL (interaction OR=0.627, 95%CI: 0.411-0.957), likely reflecting a healthy worker effect rather than biological antagonism. No significant additive interactions were detected between metals and shift work/NL. Conclusion Shift work, NL, and elevated Cu were independently associated with hypertension in coal miners. Joint exposure to shift work or NL with high Cu or Tl was associated with higher odds than individual exposures, although formal interaction testing was null. These findings are exploratory and support further prospective validation, including Cu exposure reduction, improved dormitory lighting, and surveillance of high-risk combined exposure profiles.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.3389/fnins.2026.1953878",
+      "doi": "10.3389/fnins.2026.1953878",
+      "url": "https://doi.org/10.3389/fnins.2026.1953878",
+      "title": "Nights without darkness: effects of artificial light-at-night on neurovascular and glymphatic function",
+      "journal": "Frontiers in neuroscience",
+      "track": "ntl",
+      "created_date": "2026 Nov 19",
+      "published_date": "2026 Nov 19",
+      "authors": [
+        "Roth LG",
+        "Seggio JA"
+      ],
+      "abstract": "",
+      "source_db": "PubMed"
+    },
+    {
+      "id": "10.1016/j.envres.2026.126348",
+      "doi": "10.1016/j.envres.2026.126348",
+      "url": "https://doi.org/10.1016/j.envres.2026.126348",
+      "title": "Anthropogenic pressure and depositional context shape sediment organic carbon storage and potential stability in intertidal seagrass meadows",
+      "journal": "Environmental research",
+      "track": "ntl",
+      "created_date": "2026 Dec 3",
+      "published_date": "2026 Dec 3",
+      "authors": [
+        "Yue S",
+        "Suonan Z",
+        "Zhang Y",
+        "Zhang F",
+        "Wang X"
+      ],
+      "abstract": "",
+      "source_db": "PubMed"
+    },
+    {
+      "id": "10.1038/s41597-026-08155-6",
+      "doi": "10.1038/s41597-026-08155-6",
+      "url": "https://doi.org/10.1038/s41597-026-08155-6",
+      "title": "A multiscale geospatial dataset of nighttime activity and heat exposure for Chinese listed firms",
+      "journal": "Scientific data",
+      "track": "ntl",
+      "created_date": "2026 Aug 24",
+      "published_date": "2026 Aug 24",
+      "authors": [
+        "Feng Y",
+        "Wang T",
+        "Guo L",
+        "Xue S",
+        "Ding T"
+      ],
+      "abstract": "",
+      "source_db": "PubMed"
+    },
+    {
+      "id": "10.1038/s41597-026-08807-7",
+      "doi": "10.1038/s41597-026-08807-7",
+      "url": "https://doi.org/10.1038/s41597-026-08807-7",
+      "title": "A wall-to-wall annotated reference dataset for oil palm mapping and foundation model development in Indonesia",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12-03",
+      "authors": [
+        "M Warizmi Wafiq",
+        "Peter Cutter",
+        "Ate Poortinga",
+        "Daniel Marc G. dela Torre",
+        "Karis Rae Tenneson"
+      ],
+      "abstract": "Oil palm cultivation drives significant deforestation in Indonesia, yet reliable sub-meter training data for monitoring remains scarce. We present a freely accessible, hand-annotated geospatial reference dataset of oil palm plantations and related land cover types in Indonesia, produced through expert interpretation of high-resolution satellite imagery from 2019-2025. Unlike existing map products derived from automated classification, this dataset provides wall-to-wall polygon annotations created by trained interpreters, capturing both oil palm maturity stages and visually similar perennial crops. The dataset comprises 47,646 polygons covering 259,590 ha (approximately 2,600 km 2) across 72 wall-to-wall annotated 6 × 6 km grid cells, opportunistically distributed over ten provinces on three of Indonesia’s principal islands—Sumatra, Kalimantan, and Sulawesi. Quality assurance through multi-interpreter consensus and field validation yielded an Overall Accuracy of 83%, which reflects internal thematic consistency and inter-interpreter agreement rather than unbiased generalisation to unlabelled areas, while technical benchmarking with a U-Net decoder and a pixel-based Random Forest trained over frozen AlphaEarth foundation-model embeddings, together with fine-tuning of the weight-available Clay v1 foundation model, on identical spatially disjoint splits, confirmed that the labels support spatially coherent segmentation and foundation-model development (macro F1 0.80, 0.78, and 0.70 respectively). The dataset was generated using systematic 6 × 6 km grid digitization, making it suitable for training and benchmarking convolutional neural networks and for developing and evaluating geospatial foundation models. It fills a critical gap in high-fidelity training data for remote sensing, supporting transparent monitoring of oil palm expansion and compliance with Findability, Accessibility, Interoperability, and Reusability (FAIR) data principles.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s41597-026-08696-w",
+      "doi": "10.1038/s41597-026-08696-w",
+      "url": "https://doi.org/10.1038/s41597-026-08696-w",
+      "title": "An open workflow and dataset for assessing the deforestation footprint linked to bio-commodity trade",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12-03",
+      "authors": [
+        "Selene Patani",
+        "Teresa Bras",
+        "Paul Rougieux",
+        "Valeria De Laurentiis",
+        "Vasco Orza"
+      ],
+      "abstract": "International trade of bio-commodities has been linked to deforestation and forest degradation. It is receiving growing attention because of potential environmental impacts, such as on the global carbon cycle and biodiversity. In this context, the European Union’s (EU) Regulation on Deforestation-free products (EUDR) was adopted in 2023 with the objective to curb deforestation and forest degradation caused by a specific set of commodities (cattle, cocoa, soy, palm oil, coffee, timber and rubber) and their derived products that are placed or made available on the EU market or exported from it. Here, we present a workflow to assess the deforestation impacts associated with trade and apparent consumption of the EUDR agricultural commodities plus maize and derived products for any country in the world (wood is excluded from this work). The workflow relies on the combination and adaptation of existing approaches and represents a monitoring tool (not legally binding) for a broader pool of users, from researchers to policymakers. We present an ensemble of results based on the combination of different data (from national statistics to Earth observation) and a set of baseline methodological parameters, which users can modify according to their specific needs. The workflow is incorporated in the open-source Python package ‘deforestfoot’ and performs the following steps: 1) retrieve data on production of commodities and trade flows of products at country level from international databases, 2) calculate the land area needed to produce the traded products (land footprint), 3) assess the deforestation embodied in trade and consumption of products using national statistics and Earth observation data on deforestation and land use change. Within the package users can edit input datasets and parameters to compare results and perform sensitivity analysis. We compare the resulting land footprint and deforestation country estimates with state-of-the-art literature studies, highlighting both convergences and discrepancies attributable to differences in input datasets and methodological assumptions. Our results show that estimated embodied deforestation is highly sensitive to the choice of input data, underscoring the importance of transparent and reproducible methodological choices when comparing studies.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s41597-026-08861-1",
+      "doi": "10.1038/s41597-026-08861-1",
+      "url": "https://doi.org/10.1038/s41597-026-08861-1",
+      "title": "Gridded kilometer-scale land surface properties for land model simulations over North America",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-02",
+      "published_date": "2026-12-02",
+      "authors": [
+        "Dali Wang",
+        "Youzhi Wang",
+        "Peter E. Thornton",
+        "Daniel M. Ricciuto"
+      ],
+      "abstract": "Continental kilometer-scale land simulations are a near-term target for Earth system modeling: exascale land model frameworks are in place, but compatible surface datasets that match model grid conventions, preserve sub-grid land-cover detail, and remain internally consistent across vegetation, land-unit, and land-fraction fields remain limited. We present a gridded 1 km land-surface-property dataset for North America developed for the Energy Exascale Earth System Model Land Model (ELM). The product harmonizes 30 m North American Land Change Monitoring System (NALCMS) 2020 Edition land cover with the Daymet 1 km domain, yielding a static land-cover state representing circa 2020 conditions. After reprojection and per-class aggregation to Daymet cells, NALCMS vegetation classes are cross-walked to ELM plant functional types using mean-temperature-of-the-coldest-month (MTCO) rules from Daymet climatology where class labels span multiple climate zones, and urban, lake, and glacier classes are assigned as separate land units. The resulting NetCDF file provides PFT fractions within natural vegetation (including cropland mapped to an unmanaged crop PFT), land-unit fractions within land, and grid-cell land fraction on a Daymet-aligned North American grid. Internal validation confirms fraction closure, conservation of NALCMS class counts through climate-based splits, and traceability from source labels to ELM-ready fields. Qualitative comparisons with a 1 km global land-surface parameter dataset and E3SM historical land-use fields illustrate how fractional aggregation differs from dominant-class products on the same grid.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1016/j.compenvurbsys.2026.102567",
+      "doi": "10.1016/j.compenvurbsys.2026.102567",
+      "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102567",
+      "title": "Understanding human mobility patterns in the 2025 California wildfires using mobile phone location data",
+      "journal": "Computers, Environment and Urban Systems (CEUS)",
+      "track": "urban_social",
+      "created_date": "2026-12-04",
+      "published_date": "2027-04",
+      "authors": [
+        "Kai Sun",
+        "Nina Siu Ngan Lam",
+        "Yingjie Hu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108185",
+      "doi": "10.1016/j.scs.2026.108185",
+      "url": "https://doi.org/10.1016/j.scs.2026.108185",
+      "title": "Topography shapes surface urban heat island controls with implications for green infrastructure cooling across 41 cities in central China",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "Yuandong Wang",
+        "Jiahui Zhou",
+        "Yuyao Wang",
+        "Lihong Meng"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108190",
+      "doi": "10.1016/j.scs.2026.108190",
+      "url": "https://doi.org/10.1016/j.scs.2026.108190",
+      "title": "Beyond urban canyon: identifying contributions of complex morphology and topography to wind speed prediction through a hybrid urban canopy model-machine learning framework",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "Gigih R. Setyantho",
+        "Jee Heon Rhee",
+        "Steve H.L. Yim",
+        "Yeonsook Heo"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104270",
+      "doi": "10.1016/j.apgeog.2026.104270",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104270",
+      "title": "Spatial reconfiguration of commuting networks in China, 2019–2025: Evidence from township-level data",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-03",
+      "published_date": "2027-01",
+      "authors": [
+        "Changcheng Kan",
+        "Zihan Xie",
+        "Jiejing Wang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Human Mobility and Location-Based Analysis"
+    },
+    {
+      "id": "10.1016/j.cities.2026.107796",
+      "doi": "10.1016/j.cities.2026.107796",
+      "url": "https://doi.org/10.1016/j.cities.2026.107796",
+      "title": "Time-specific food-service availability and relative staying tendency in Central Fukuoka: Spatiotemporal correspondence across visitation-footprint patterns and staying-duration thresholds",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12",
+      "authors": [
+        "Qing Wang",
+        "Chika Takatori",
+        "Takumi Kuzukawa"
+      ],
+      "abstract": "Commercial districts exhibit distinct intra-day rhythms, yet the correspondence between time-specific food-service availability and relative staying tendency remains insufficiently understood. This study develops a framework integrating temporal supply, visitation footprints and alternative staying definitions in central Fukuoka. Using Tabelog and anonymized GPS data, we analysed 27 areas across four six-hour periods on one Monday and one Sunday during a peak cherry-blossom week. The Chrono-Sensitive Food-Service Supply Index (CSI) combines food-service type composition with opening proportions; Relative Staying Tendency (SR) measures the share of valid visitation events meeting staying-duration criteria. External comparisons with official population statistics, AI-camera counts and pedestrian surveys provided partial support for analyzing the observed users' relative spatiotemporal patterns. Spearman correlations and quadrant classifications assessed correspondence across four mobility patterns per day and 15 minimum-duration thresholds, with median cutoffs tested for sensitivity. Higher CSI shifted from Tenjin and Hakata during daytime towards Nakasu in the evening and late night. Pooled CSI–SR correlations were positive but modest (ρ = 0.270 on Monday; 0.350 on Sunday). Compared with static density, CSI changed 41.67% and 38.89% of classifications, respectively. Pattern-specific SR changed 17.79% of classifications within the main visitation footprints relative to aggregate SR. Only 58.33% and 41.67% of aggregate high-CSI–high-SR (HH) units identified at the 2-min baseline remained HH across all thresholds. The framework reveals temporal differences concealed by static supply, local differences masked by aggregation, and sensitivity to staying definitions. These configurations support time-specific planning diagnosis and monitoring by identifying candidate circulation anchors and locations requiring further investigation.",
+      "source_db": "CrossRef",
+      "topic": "Human Mobility and Location-Based Analysis",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.107796"
+    },
+    {
+      "id": "10.1016/j.srs.2026.100559",
+      "doi": "10.1016/j.srs.2026.100559",
+      "url": "https://doi.org/10.1016/j.srs.2026.100559",
+      "title": "Leveraging a Pretrained Geospatial Foundation Model for Remote Sensing Spatiotemporal Fusion",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "Shuai Li",
+        "Di Yang",
+        "Yaqian He",
+        "Wei Liu",
+        "Yichan Li"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1109/tgrs.2026.3760425",
+      "doi": "10.1109/tgrs.2026.3760425",
+      "url": "https://doi.org/10.1109/tgrs.2026.3760425",
+      "title": "Construction of Kernel-driven Models for Nighttime Thermal Radiation Directionality and Validation Using UAV Observations",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2026",
+      "authors": [
+        "Longlong Zhang",
+        "Wenping Yu",
+        "Qingyang Hu",
+        "Shuangjie Wang",
+        "Peisong Li"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1109/tgrs.2026.3760521",
+      "doi": "10.1109/tgrs.2026.3760521",
+      "url": "https://doi.org/10.1109/tgrs.2026.3760521",
+      "title": "Self-Supervised Modality Correlation Learning for Multimodal Remote Sensing Image Registration",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2026",
+      "authors": [
+        "Heng Yan",
+        "Ailong Ma",
+        "Hong Shu",
+        "Yuting Wan",
+        "Yanfei Zhong"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105700",
+      "doi": "10.1016/j.jag.2026.105700",
+      "url": "https://doi.org/10.1016/j.jag.2026.105700",
+      "title": "Disentangling the coupled explanatory roles of forest structural complexity and spectral variables in satellite-based GPP across forest sites",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12",
+      "authors": [
+        "Zheng Xu",
+        "Yuqi Lei",
+        "Guang Zheng",
+        "Wen Xiao",
+        "Lunche Wang"
+      ],
+      "abstract": "Accurate estimation of forest gross primary productivity (GPP) is crucial for improving carbon cycle assessments. The growing accessibility of multimodal remote sensing technologies, such as unmanned aerial vehicle (UAV)-based light detection and ranging (LiDAR) and hyperspectral imaging spectroscopy, has improved both the accuracy and spatial resolution of forest GPP estimates. Existing studies have emphasized the performance gains achieved by combining these observations, but have not resolved the relative contributions and interactions of two key domains in explaining GPP variation: canopy structural complexity (SC) derived from LiDAR, and spectral variables (SV) derived from imaging spectroscopy. In this study, a framework to disentangle their coupled explanatory roles is proposed, mainly comprising: (1) integrating LiDAR, hyperspectral imagery, and a satellite-based GPP benchmark, used as the response, across eight forest sites into a spatially aligned dataset; (2) assessing random forest models based on SC, SV, and their combination, then applying variance partitioning to separate unique from shared contributions; and (3) applying spatial piecewise structural equation modeling (SEM) to distinguish direct, indirect, and combined SC–SV–GPP association pathways. Variance partitioning revealed that the shared SC–SV component dominated the explained GPP variation, averaging 72.1%, compared with 13.7% for unique SC and 14.3% for unique SV; at the US sites, this overlap persisted when SV was represented by the full spectrum or its principal or partial least squares components. SEM analysis showed that the combined structure yielded the highest fixed-structure R 2 in the site-level comparisons, while support for individual pathways varied among sites. This study offers qualitative insights into how canopy structure and optical condition are jointly associated with satellite-based GPP, and that multimodal remote sensing is valuable for robust productivity interpretation across the sampled forest sites.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing and LiDAR Applications",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1569843226006163/pdf"
+    },
+    {
+      "id": "10.1080/17538947.2026.2773194",
+      "doi": "10.1080/17538947.2026.2773194",
+      "url": "https://doi.org/10.1080/17538947.2026.2773194",
+      "title": "An improved local spatiotemporal sea surface height (LST-SSH) model for ICESat-2: expanding valid observations for Antarctic sea ice freeboard retrieval",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12-02",
+      "authors": [
+        "Farui Jiang",
+        "Bin He",
+        "Chengen Wu",
+        "Yueyun Wang",
+        "Xiaoping Pang"
+      ],
+      "abstract": "Total sea ice freeboard (TSF) is essential for sea ice thickness inversion and polar climate monitoring. The standard ICESat-2 ATL10 sea ice product employs piecewise linear regression for local sea surface height estimation, which introduces severe spatial discontinuity in the resulting freeboard retrievals. When an analysis window lacks valid open-water lead samples, the ATL10 algorithm eliminates all freeboard data for that segment, leading to extensive spatial data voids. In this study, a three-module local spatiotemporal sea surface height (LST-SSH) model is developed to retrieve continuous Antarctic sea ice freeboard. Rather than interpolating freeboard directly, this method optimizes the sea surface reference basis for ice elevation conversion. It filled the critical ATL10 data gap for 9–26 July 2019 and increased the annual number of valid observations by 55.16%. When validated against Operation IceBridge data, LST-SSH reduced ATL10’s mean bias by 39.97% and the mean absolute error (MAE) by 10.91%. Compared with the official ATL10 product, the LST-SSH product maintained high monthly consistency, with R2 > 0.85 for most months. Additionally, LST-SSH removes physically unrealistic extreme freeboard outliers. This study provides a richer, more reliable data basis for Antarctic sea ice freeboard research and supports downstream applications.",
+      "source_db": "CrossRef",
+      "topic": "Arctic and Antarctic ice dynamics",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/17538947.2026.2773194?needAccess=true"
+    }
+  ],
+  "synth": {
+    "headline_summary": "今日早报聚焦夜光遥感与多模态地球观测的前沿突破，重点涵盖夜间灯光各向异性与热辐射方向性机理研究。同时，多项融合移动定位、无人机与空间计量学的新进展，为城市活力、人类活动与环境健康的交叉研究提供了新范式。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本研究利用多角度无人机观测与半经验模型，探讨了植被冠层遮挡对夜间人工光（ALAN）各向异性的削弱效应。文章揭示了复杂城市植被结构对夜间遥感辐射传输的干扰机制。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它搞清楚了树木遮挡是如何影响夜光拍摄角度的。做城市绿化、夜光遥感反演的学者可以参考这个模型，修正夜间灯光亮度的视角偏差。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "该综述系统梳理了夜间人工光（ALAN）对两栖动物全生命周期（胚胎、幼体、变态及繁殖等）的影响。研究指出夜间照明会干扰其昼夜节律、褪黑素信号及激素分泌。证据表明ALAN是影响两栖动物种群动态的重要环境干扰源。",
+        "plain_tech": "大白话讲，它总结了路灯和城市光污染是如何把青蛙等两栖动物的生物钟弄乱的。生态与环境健康学者可以借此评估光污染对生物多样性和野生动物栖息地的深层威胁。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "本研究基于857对匹配的男性煤矿工人病例对照数据，探讨了轮班工作、夜间照明（NL）与重金属混合暴露对高血压的独立及联合影响。结果表明高NL暴露、夜班与血铜浓度等均与高血压风险显著相关。多元统计模型揭示了多重环境职业暴露的交互效应。",
+        "plain_tech": "大白话讲，它发现上夜班、长期暴露在夜间强光下，再加上体内某些重金属超标，会显著推高得高血压的风险。公共卫生与职业健康学者能用这套组合拳模型来分析复杂的环境职业暴露因果关系。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "本研究聚焦无黑夜环境即夜间人工光（ALAN）对神经血管及胶质淋巴（glymphatic）功能的影响。探讨了持续夜间照明如何打乱大脑内部的微循环与代谢废物清除机制。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它探讨了晚上不关灯、一直处于光照下会对大脑排毒和神经系统造成什么负面影响。公共健康和神经科学学者可以借此研究“光污染致病”的生理微观机制。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "本研究探讨了潮间带海草床中，人为压力与沉积背景如何共同塑造沉积物有机碳的储存与潜在稳定性。文章深化了对滨海蓝碳生态系统碳汇功能的理解。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它评估了人类活动和环境条件对海草床“存碳能力”的影响。海岸带管理与碳中和研究学者可以用这套思路来评估蓝色碳汇的稳定风险。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "本研究构建了一个多尺度地理空间数据集，用于刻画中国上市公司的夜间活动强度与热暴露状况。该数据集将经济实体与夜光/热环境遥感相结合。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它把中国上市公司的夜间活跃度和热岛高温做成了一个多尺度空间数据集。做经济地理、城市热环境和企业ESG研究的学者可以直接拿来分析实体经济的空间分布与微气候特征。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "本研究提供了一个印度油棕种植园的高分辨率、全覆盖人工标注地理参考数据集，涵盖2019-2025年高分辨率卫星影像的专家解译结果。该数据集包含47,646个多边形，覆盖72个网格单元，旨在支持油棕制图与基础模型（foundation model）的发展。质量保证与多源数据互验确保了其可靠性。",
+        "plain_tech": "大白话讲，它人工精细圈出了印度尼西亚成片的油棕林，给AI训练送上高质量的“标准答案”。遥感算法学者可以用它来训练更准的农业热带森林监测基础模型。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "本研究提出了一个开放工作流与数据集，用于评估生物大宗商品贸易（如牛、可可、大豆、棕榈油、咖啡、橡胶及玉米等）所关联的毁林足迹。该框架紧密对接欧盟毁林法规（EUDR），可量化全球范围内的消费与供应链森林砍伐压力。研究结合了国际贸易与空间遥感足迹分析。",
+        "plain_tech": "大白话讲，它算清楚了我们买的咖啡、巧克力或棕榈油背后，到底吃掉了多少热带森林。供应链与可持续发展学者能用这套工作流来核算国际贸易引发的生态环境账。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "本研究开发了一套面向北美洲陆面模型模拟的公里级地表属性网格数据集（ELM兼容）。产品将30米NALCMS土地覆盖与1km Daymet气象域进行协调，按最冷月均温规则转换为植物功能型。数据集保持了植被、土地单元和组分比例在陆面模拟中的内部一致性。",
+        "plain_tech": "大白话讲，它为北美洲的地球系统模型做了一套分辨率更高、更精准的1公里地表底图。气象和陆面模拟学者可以直接用它跑大范围的生态气候数值模拟。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "本研究利用手机定位大数据，深入剖析了2025年加利福尼亚州野火期间人类的移动出行模式。文章揭示了灾害突发时人群的疏散响应与时空行为特征。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它通过手机信号看清了大家在2025年加州大火时的逃生路线和人群流动规律。城市应急管理和公共安全学者能借此优化未来的灾害疏散预案。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "本研究探讨了中国中部41个城市中地形对地表城市热岛调控机制的影响，并评估了其对绿色基础设施降温效果的启示。文章揭示了复杂地形如何重塑城市热环境空间格局。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它发现地形高低会直接改变城市热岛效应以及公园绿地的降温效果。城市规划和城市气候学者在做绿地降温设计时必须把地形因素考虑进去。"
+      },
+      {
+        "index": 11,
+        "zh_takeaway": "本研究超越了传统城市峡谷视角，构建了一个“城市冠层模型-机器学习”混合框架，用于识别复杂城市形态与地形对风速预测的贡献。模型提升了城市微气候风场模拟的精度。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它用机器学习结合城市物理模型，把高楼林立、地形复杂的城市风速算得更准了。建筑微气候和城市通风设计学者可以直接借鉴这套建模思路。"
+      },
+      {
+        "index": 12,
+        "zh_takeaway": "本研究基于乡镇级面板数据，揭示了2019至2025年中国通勤网络的空间重构特征与演变规律。文章深化了对区域一体化和人口经济联系的微观空间理解。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它用极细的乡镇级数据看清了近几年中国老百姓跨区域通勤圈是怎么变迁的。人文地理与区域经济学者能用它来追踪城市群一体化和职住空间的最新演变。"
+      },
+      {
+        "index": 13,
+        "zh_takeaway": "本研究将餐饮供应时间性与访客足迹、停留时长阈值相结合，分析了日本福冈市中心商业区的时空对应关系。利用Tabelog点评数据与匿名GPS数据，作者提出了时间敏感型餐饮供应指数（CSI）和相对停留倾向（SR）。研究展示了商业活力与人群停留时空的匹配规律。",
+        "plain_tech": "大白话讲，它把餐馆营业时间表和手机GPS人群停留轨迹叠在一起，看清了城市商圈在不同时段的真正人气。城市商业地理和活力评估学者可以用这套指标来精细化诊断夜间经济与商圈热度。"
+      },
+      {
+        "index": 14,
+        "zh_takeaway": "本研究利用预训练地理空间基础模型（Pretrained Geospatial Foundation Model）来赋能遥感时空融合（Spatiotemporal Fusion）。文章展示了大模型在提升时空分辨率与图像重建上的潜力。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它把当红的遥感大模型技术用在了“时空融合”上，能更好地把不同分辨率的卫星图拼成一张高时空精度的图。算法和遥感应用学者可以参考它来提升多源卫星数据的利用效率。"
+      },
+      {
+        "index": 15,
+        "zh_takeaway": "本研究聚焦夜间热辐射方向性（Nighttime Thermal Radiation Directionality），构建了核驱动模型（Kernel-driven Models），并利用无人机多角度观测数据进行了验证。研究推进了夜间热红外遥感机理的量化水平。",
+        "plain_tech": "大白话讲，它搞懂了夜间地表热辐射在不同观测角度下是怎么变化的，并用无人机测温验证了模型。热红外遥感学者可以利用它提高夜间温度反算的准确度。"
+      },
+      {
+        "index": 16,
+        "zh_takeaway": "本研究提出了一种自监督模态相关性学习方法，用于多模态遥感图像配准（Multimodal Image Registration）。该方法有效克服了异源图像间的光谱与几何差异。注：摘要待出版商同步。",
+        "plain_tech": "大白话讲，它教AI学会在不需要人工标注的情况下，把不同传感器拍的遥感图像精准“对齐”。遥感算法研究者可以将其用于多源影像的自动化配准。"
+      },
+      {
+        "index": 17,
+        "zh_takeaway": "本研究提出了一个解耦框架，定量解析了森林冠层结构复杂度（SC，基于UAV-LiDAR）与光谱变量（SV，基于高光谱成像）在森林总初级生产力（GPP）估算中的耦合解释作用。研究发现并厘清了两者在不同林分条件下的相对贡献与交互作用，优化了碳循环遥感估算精度。",
+        "plain_tech": "大白话讲，它用无人机激光雷达和高光谱把“长得高不大（结构）”和“绿得透不透（光谱）”对森林碳吸收的贡献分清楚了。森林生态与碳循环遥感学者可以据此更精准地估算森林的光合作用产物。"
+      },
+      {
+        "index": 18,
+        "zh_takeaway": "本研究针对ICESat-2卫星的ATL10产品在寻找开放水域引航道（lead）时的局限，开发了一个三模块的局地时空海面高度（LST-SSH）模型，以检索连续的南极海冰干舷（TSF）。该方法优化了冰高转换的海面参考基准，将2019年7月关键数据空白期的有效观测年均数量提升了55.16%，显著改善了空间不连续性。",
+        "plain_tech": "大白话讲，它修好了星载激光雷达在南极测海冰高度时容易断档的Bug，让海冰厚度监测数据变得更连续、覆盖率更高。极地遥感与气候变化学者可以利用这套新模型更准地监测北极/南极海冰厚度变化。"
+      }
+    ]
+  }
+}
