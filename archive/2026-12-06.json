@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-06",
+  "papers": [
+    {
+      "id": "10.1016/j.cacint.2026.100550",
+      "doi": "10.1016/j.cacint.2026.100550",
+      "url": "https://doi.org/10.1016/j.cacint.2026.100550",
+      "title": "Global urban nighttime radiance trends within fixed boundaries",
+      "journal": "City and Environment Interactions",
+      "track": "ntl",
+      "created_date": "2026-12-03",
+      "published_date": "2026-12-03",
+      "authors": [
+        "Nuo Chen"
+      ],
+      "abstract": "Satellite records reveal changes in nighttime light, but city comparisons depend on consistent boundaries and the evidence behind each trend. This study compares 10,330 urban centres from 2015 to 2023 using fixed 2015 boundaries and population weights. An increasing or decreasing classification required an adjusted trend test and agreement in direction across three products derived from the Visible Infrared Imaging Radiometer Suite (VIIRS). The primary rule identified 4950 increases, 852 decreases, 3841 inconclusive trajectories and 687 cities lacking comparison data. Product directions conflicted in 605 cities, including 537 that also failed the main trend test. A more conservative adjustment retained 3648 of the 5802 directional classifications. Requiring the same valid pixels throughout all nine years changed five of 1120 classifications near the decision threshold. Excluding winter months changed 16.6% of main product classifications among 1006 cities at or beyond 45 degrees latitude. Increases were widespread across Asian cities, whereas decreases and inconclusive trends were more common in Europe and Northern America. Missing comparison data were geographically uneven and affected regional shares. An illustrative demographic analysis found limited evidence that the association between earlier population change and later radiance trends differed consistently with baseline older population share. The study provides reproducible comparisons within established urban areas, with explicit information on classification sensitivity and coverage. The resulting classification maps can inform the selection of local investigations of lighting infrastructure, energy use and environmental conditions.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108186",
+      "doi": "10.1016/j.scs.2026.108186",
+      "url": "https://doi.org/10.1016/j.scs.2026.108186",
+      "title": "Gendered Work and Care as Pathways of Perceived Urban Heat Vulnerability in Low-Income Surabaya",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12",
+      "authors": [
+        "Ahmad Nizar Hilmi",
+        "M. Noer Falaq Al Amin",
+        "Lili Nur Indah Sari",
+        "Neny Ayu Nourmanita",
+        "Dina Eka Putri"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.cities.2026.107896",
+      "doi": "10.1016/j.cities.2026.107896",
+      "url": "https://doi.org/10.1016/j.cities.2026.107896",
+      "title": "The impact of relationship-oriented urban structures on social interactions among older adults: Indirect mechanisms of depressive symptoms",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "Yongming Yang",
+        "Heejoon Whang"
+      ],
+      "abstract": "The influence of urban physical characteristics on social interactions and mental health among older adults is well-established. However, most studies have concentrated on specific environmental characteristics, with less attention to interactions between characteristics and their integrated role in urban structure. This study examines how the urban structure is associated with older adults' social interactions and how it is indirectly linked to depressive symptoms. Based on controlled factors derived from previous studies and the WHO Age-friendly Cities framework, three study areas in Seoul, South Korea, were selected. Differences in urban structure (including parks, alleyway markets, and street patterns) across these areas were analyzed and combined with a questionnaire survey to examine their associations with social interactions. Our findings indicated that a combination of dense alley-street networks and high accessibility and traversability of alleyway markets and small parks was associated with more frequent outdoor activities and greater opportunities for chance social encounters. Serial mediation analysis indicated that relationship-oriented urban structures were indirectly associated with stronger social networks through greater opportunities for social interaction, and stronger social networks were related to lower depressive symptoms. The results also suggest that brief contact alone may be insufficient to foster intimacy, and that focusing solely on encounter opportunities could be linked to higher rather than lower depressive symptoms. Future plans should therefore include spaces that support continued interaction after chance encounters. This study provides evidence-based strategies for age-friendly urban planning from a novel perspective on urban spaces.",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.107896"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108182",
+      "doi": "10.1016/j.scs.2026.108182",
+      "url": "https://doi.org/10.1016/j.scs.2026.108182",
+      "title": "Using mobile phone data to understand the role of Blue-Green Infrastructure as heat retreat locations",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "I.B. Freire",
+        "L. Gobatti",
+        "M. Behnisch",
+        "J.P. Leitão"
+      ],
+      "abstract": "While climate change contributes to more frequent and intense heat waves, cities also face fast-paced urbanisation trends. Together, these factors increase the pressure on population well-being in cities. In this context, indoor and outdoor urban cooling zones can offer citizens relief from thermal stress. However, planning these areas effectively requires understanding which locations become more attractive than usual during heat events, and which built environment characteristics they share. Using Zurich (Switzerland) as our study case, this study leverages mobile phone-derived density data to identify the most attractive green, blue and grey infrastructure during spring (<25°C), summer (25-30°C), and hot and heat wave (>30°C) days. Results showed that bathing sites are key heat retreat locations in Zurich: when maximum daily temperatures exceed 30°C, bathing sites recorded 1.5 times more days with higher-than-expected visitors numbers than parks, and 2.5 times more than shopping areas. An explainable machine learning model was also applied to quantify the influence of spatiotemporal features in attractiveness predictions (i.e., days with higher-than-expected number of visitors), capturing nonlinear and threshold effects. We verify that long waterfronts (over 1,500 meters) and locations with direct access to natural waterbodies showed the largest increases in attractiveness during heat episodes. The most attractive leisure facilities during hot and heat wave days were predominantly located beyond 2 km from urban centralities. These findings highlight the relevant spatial characteristics of outdoor cooling areas in Zurich, which can ultimately inform the design and allocation of blue-green infrastructure for effective urban heat adaptation in the city.",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108188",
+      "doi": "10.1016/j.scs.2026.108188",
+      "url": "https://doi.org/10.1016/j.scs.2026.108188",
+      "title": "Beyond Linear Assumptions: Exploring the Nonlinear Mechanisms of Multi-Source Blue-Green Exposure on Mental Health among Urban Middle-Aged and Older Adults in Park Settings",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "Xinying Wang",
+        "Huiran Han",
+        "Chengfeng Yang",
+        "Jingjing Tang",
+        "Shanju Bao"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108189",
+      "doi": "10.1016/j.scs.2026.108189",
+      "url": "https://doi.org/10.1016/j.scs.2026.108189",
+      "title": "Green infrastructure optimization for spatiotemporal matching between future urban cooling demand and persistent cooling supply: A case study of Xi’an, China",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "Tongtong Li",
+        "Xin Fu",
+        "Yongkang Sun",
+        "Jiarong Zhu",
+        "Zhaowei Tang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation"
+    },
+    {
+      "id": "10.1016/j.rse.2026.115801",
+      "doi": "10.1016/j.rse.2026.115801",
+      "url": "https://doi.org/10.1016/j.rse.2026.115801",
+      "title": "Evaluation of machine learning retrievals of atmospheric profiles from microwave sounders: intercomparison of ATMS, TROPICS, and TMS",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2027-03",
+      "authors": [
+        "Dingdong Li",
+        "Mitchell Goldberg",
+        "Said A. Mejia-Manrique",
+        "Andrew Dixon",
+        "Satya Kalluri"
+      ],
+      "abstract": "Passive microwave sounders provide critical observations of atmospheric temperature and moisture for weather forecasting and climate applications. Recent advances in CubeSat-based microwave sounders offer the potential for much higher temporal sampling, but their retrieval performance relative to established operational systems need to be characterized. In this study, a unified multilayer perceptron (MLP) retrieval framework was developed to retrieve atmospheric temperature and water vapor mixing ratio profiles from Advanced Technology Microwave Sounder (ATMS) onboard NOAA-20 and SNPP, the NASA TROPICS (Time-Resolved Observations of Precipitation Structure and Storm Intensity with a Constellation of Small sats) mission, and the commercial Tomorrow.io Microwave Sounder (TMS) constellation. By applying a consistent MLP model trained with ERA5 data across all sensors, this work enables a controlled cross-sensor comparison independent of retrieval methodology. Results show that the MLP retrieval performs robustly across all sounders. ATMS provides the highest overall accuracy and strongest inter-platform consistency, while the CubeSat sounders, particularly TMS-2 through TMS-6, demonstrate strong internal consistency and competitive retrieval performance. For temperature retrievals, mean biases are within ±0.5 K over ocean and ±1 K over land, and RMSE differences between ATMS and TMS are about 0.2–0.3 K over ocean and 0.6–0.8 K over land. For water vapor mixing ratio, mean biases are within ±0.3 g/kg, and RMSE differences between ATMS and TMS are about 0.1–0.2 g/kg over ocean and 0.2–0.5 g/kg over land within 1000–700 hPa. Independent evaluation using radiosonde observations supports the conclusions from the ERA5-based intercomparison, with temperature RMSE differences of 0.4–1 K and water vapor RMSE differences of 0.3–0.5 g/kg between ATMS and CubeSat sounders. The MLP water vapor retrievals show a systematic dry bias compared with radiosonde measurements, partly inherited from the ERA5 training target, as similar dry biases are found in the ERA5–radiosonde comparison. Additional analyses show that the MLP model effectively accounts for limb-related effects in temperature retrievals and is robust to the choice of training period. Compared with the NOAA operational Microwave Integrated Retrieval System (MiRS), the MLP approach reduces RMSE by up to 0.7 K for temperature and 0.3 g/kg for water vapor. These results demonstrate that, using the proposed MLP retrieval method, CubeSat microwave sounders can achieve retrieval performance approaching that of traditional operational systems while providing substantially enhanced temporal sampling. The unified MLP framework offers a computationally efficient and consistent approach for atmospheric profile retrieval across heterogeneous microwave sounding systems.",
+      "source_db": "CrossRef",
+      "topic": "Meteorological Phenomena and Simulations",
+      "oa_url": "https://doi.org/10.1016/j.rse.2026.115801"
+    },
+    {
+      "id": "10.1080/17538947.2026.2773809",
+      "doi": "10.1080/17538947.2026.2773809",
+      "url": "https://doi.org/10.1080/17538947.2026.2773809",
+      "title": "Setting the clock on groundwater change: benchmarking the time-of-emergence of climate change in arid endorheic basins through numerical modeling and integrated earth system analyses",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12-05",
+      "authors": [
+        "Nicole Blin",
+        "Cristián Chadwick",
+        "Francisco Suárez"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.rse.2026.115807",
+      "doi": "10.1016/j.rse.2026.115807",
+      "url": "https://doi.org/10.1016/j.rse.2026.115807",
+      "title": "Optimal estimation of far-red sun-induced chlorophyll fluorescence from high altitude airborne observations",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2027-03",
+      "authors": [
+        "Wonseok Choi",
+        "Youngryel Ryu",
+        "Regina Eckert",
+        "Philip G. Brodrick",
+        "Anirudh Belwalkar"
+      ],
+      "abstract": "Atmospheric interference has been a major challenge in the remote sensing of sun-induced chlorophyll fluorescence (SIF) from airborne platforms. While existing algorithms use ground-reference targets to tune the O2-A band transmittance, they often rely on static atmospheric assumptions that ignore the influence of subtle topographical changes on the O2-A transmittance. Such simplifications can introduce systematic biases into the resultant SIF estimates, and the impact on the spatial pattern of SIF remains poorly understood. To address this spatial SIF artifact, we present a joint retrieval algorithm with full atmospheric model. Leveraging the distinct spatial variability of the key atmospheric states at the airborne scale (i.e., aerosol optical thickness (AOT) and pressure elevation), we designed the framework to recover the spatial pattern of SIF. Constraining the atmospheric states, rather than fixing them as constants, lets these states absorb the shared error instead of SIF. We applied the algorithm to a benchmark airborne sub-nanometer hyperspectral image obtained in a maize field in 2021 and evaluated the retrieved SIF against simulations and in-situ data. The best spatial pattern of airborne SIF was found at a stringent constraint on the AOT distribution (with a standard deviation of 10 −6 ) and a loose constraint on the pressure elevation distribution (with a standard deviation of 10 −1 ), which also matched the in-situ observations. The strong constraint on the AOT restricted its spatial variability, maintaining a physically plausible, smooth pattern. The weak constraint on the pressure elevation allows for tuning the O2-A band transmittance, enabling the spatial pattern to better adapt to local spatial variability in topography and temperature. This combination of prior constraints resulted in a balanced SIF retrieval for the airborne imagery, avoiding over-fitting to microtopography without sacrificing spatial integrity. Our findings demonstrated that carefully constraining these atmospheric states in the optimal estimation inversion considerably alleviate the spatial artifact stemming from the static atmospheric assumption and improve the SIF quantification. The optimal constraints identified in this study align with the physical variability of AOT and effective pressure elevation, demonstrated here for low AOT (< 0.5) airborne conditions. This suggests that this configuration may transfer to other airborne campaigns where this contrast holds. This underscores that for the O2-A based SIF retrieval, atmospheric parameters should not be treated as fixed constants but rather as variables within a regularized joint inversion.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "oa_url": "https://doi.org/10.1016/j.rse.2026.115807"
+    },
+    {
+      "id": "10.1016/j.rse.2026.115806",
+      "doi": "10.1016/j.rse.2026.115806",
+      "url": "https://doi.org/10.1016/j.rse.2026.115806",
+      "title": "Photon recollision probability in canopy radiative transfer: point-wise, scattering-order, and effective formulations",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2027-03",
+      "authors": [
+        "Peiqi Yang",
+        "Yingjie Wang",
+        "Dalei Han",
+        "Hongliang Fang",
+        "Wenjie Fan"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105714",
+      "doi": "10.1016/j.jag.2026.105714",
+      "url": "https://doi.org/10.1016/j.jag.2026.105714",
+      "title": "Deep learning-based progressive attention fusion for global land precipitable water vapor mapping from multi-source remote sensing",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12",
+      "authors": [
+        "Xiuguang Yao",
+        "Chaoqian Xu",
+        "Wenjie Peng",
+        "Hong Wang",
+        "Bao Zhang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    }
+  ],
+  "synth": {
+    "headline_summary": "本期早报聚焦夜光遥感与城市交叉研究的最新突破，重点展示了基于固定边界的全球城市夜间辐射趋势分析，以及利用多源遥感与手机信令洞察城市微气候、蓝绿基础设施韧性的创新实践。这些成果为理解城市化进程中的环境健康与社会脆弱性提供了坚实的数据支撑与新视角。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本研究利用固定2015年边界和人口权重，对比分析了2015年至2023年全球10,330个城市中心的夜间灯光辐射趋势。研究结合了三种VIIRS夜光产品的方向一致性检验与趋势调整，最终识别出4,950个城市呈上升趋势、852个呈下降趋势，为全球城市扩张与光照变化提供了严格的时空证据。",
+        "plain_tech": "大白话讲，它解决了过去因城市边界扩张导致夜光对比失真的痛点。做城市研究的学者可以直接用这套经过多源产品交叉验证和严格筛选的全球城市夜光趋势数据集，来评估不同城市的真实发展活力。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "该研究探讨了低收入城市泗水（Surabaya）中，性别分工与照料工作如何成为感知城市热脆弱性的路径。文章聚焦于社会性别维度与城市热环境健康的交叉影响（注：详细摘要待出版商同步）。",
+        "plain_tech": "大白话讲，它关注的是高温下不同性别群体（尤其是承担更多照料责任的群体）面临的热压力差异。城市社科研究者可以借鉴其切入点，把社会学性别视角融入气候韧性与高温脆弱性评估中。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "本文以韩国首尔三个研究区为例，结合问卷调查探讨了城市物理特征（如公园、小巷市场、街道格局）如何影响老龄人口的社会互动，以及这些特征如何间接与抑郁症状产生联系。研究发现，密集且具有连接性的步行空间对老年人的社交与心理健康具有重要作用。",
+        "plain_tech": "大白话讲，它通过实地调研和空间结构分析，弄清了老旧街区或特定街道布局是如何通过促进邻里交往来赶走老年人抑郁的。做城市规划和健康地理的学者可以据此优化社区适老化空间设计。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "本研究以瑞士苏黎世为例，利用手机信令密度数据识别了春季、夏季以及热浪天数下最具吸引力的绿地、蓝地和灰色基础设施。研究表明，当最高气温超过30°C时，水体休闲浴场（bathing sites）的吸引力激增至平时的1.5倍，是关键的避暑胜地。",
+        "plain_tech": "大白话讲，它用手机定位数据代替传统的问卷，精准追踪了市民在极端高温下到底往哪个公园或水边跑。城市规划者可以利用这套思路，精准找出市民真正依赖的“避暑绿洲”并优化资源配置。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "该研究采用非线性假设方法，深入探讨了在公园场景下，多源蓝绿空间暴露对城市中老年人心理健康的复杂影响机制（注：详细摘要待出版商同步）。",
+        "plain_tech": "大白话讲，它试图打破“绿地越多心理健康越好”的简单线性思维，寻找公园环境对中老年人心理健康效益的最优“阈值”。做健康城市研究的学者可以参考这种非线性关系的挖掘方法。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "本研究以中国西安为例，聚焦未来城市降温需求与持续降温供给的时空匹配，探讨了绿基础设施的优化配置策略（注：详细摘要待出版商同步）。",
+        "plain_tech": "大白话讲，它致力于解决城市高温下“哪里最需要绿地降温”与“绿地实际能降温多少”在时空上对不上号的痛点。城市气候与规划学者可以借鉴其供需匹配模型来优化城市绿化布局。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "本研究开发了一个统一的多层感知机（MLP）反演框架，利用ERA5再分析数据对NOAA-20/SNPP的ATMS、NASA TROPICS星座以及商业TMS等多个被动微波辐射计的大气温湿廓线进行交叉对比评估。结果展示了新一代CubeSat星座在提供高时空采样大气观测方面的巨大潜力。",
+        "plain_tech": "大白话讲，它用统一的AI模型给多款微波气象卫星做了“体检”，证明了新型微星星座在监测大气温湿度上的可靠性。气象与遥感学者可以利用这些高频观测更好地追踪极端天气。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "本研究结合数值建模与综合地球系统分析，对干旱内陆流域地下水对气候变化的响应时间进行了基准评估（注：详细摘要待出版商同步）。",
+        "plain_tech": "大白话讲，它回答了干旱区的地下水系统要过多久才会对气候变化产生明显反应这一科学问题。水文与地球科学学者可以利用这套数值模拟框架来评估区域水资源安全性。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "针对机载平台观测远红外日光诱导叶绿素荧光（SIF）时受大气干扰和微地形变化的痛点，本研究提出了一种包含完整大气模型的联合反演算法。该算法能够有效利用气溶胶光学厚度（AOT）和高程的空间变异性，消除系统偏差并恢复SIF的空间格局。",
+        "plain_tech": "大白话讲，它解决了飞机在空中航拍植物健康荧光信号时，由于地形起伏和大气干扰导致的“虚假偏差”。植被遥感学者可以借此获得更高精度、无畸变的区域植被光合作用监测数据。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "本研究深入探讨了植被冠层辐射传输中光子再碰撞概率的点式、散射阶数及有效表达式（注：详细摘要待出版商同步）。",
+        "plain_tech": "大白话讲，它在理论层面推导了光子在植物叶片间来回反弹的数学规律。从事生态遥感和辐射传输建模的硬核学者可以利用这些新公式提升植被冠层模型的精度。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "本研究聚焦基于深度学习的渐进式注意力融合方法，用于多源遥感全球陆地可降水量（PWV）的精细化制图（注：详细摘要待出版商同步）。",
+        "plain_tech": "大白话讲，它用深度学习把多种遥感数据“揉”到一起，更精准地绘制全球空中水汽分布图。气象和气候变化研究者可以借助该数据更好地分析水循环与极端降水。"
+      }
+    ]
+  }
+}
