@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NTL &amp; Urban-RS Morning Paper · 2026-12-07</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>:root{--background:#faf8f5;--foreground:#18181b;--card:#ffffff;--card-border:#e4e4e7;--border:#e4e4e7;--primary:#1e3a8a;--primary-foreground:#ffffff;--secondary:#f4f4f5;--muted-foreground:#52525b;}</style>
+</head>
+<body class="bg-[var(--background)] p-3 sm:p-6 text-[var(--foreground)] antialiased m-0" style="font-family:'Segoe UI',Roboto,'PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Microsoft YaHei','Noto Sans SC',SimHei,Arial,sans-serif;">
+  <div class="max-w-5xl mx-auto space-y-4 min-w-0">
+    <header class="border-b-2 border-[var(--foreground)] pb-3 space-y-2">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)] border-b border-[var(--border)] pb-1.5">
+        <span class="font-mono uppercase tracking-wider">DAILY 08:00 ASIA/SHANGHAI · 38 FLAGSHIP JOURNALS + FULL-DB NTL</span>
+        <span>2026-12-07 · OpenAlex · CrossRef · PubMed · arXiv</span>
+      </div>
+      <div class="text-center py-1">
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight" style="font-family:Georgia,'Noto Serif SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Microsoft YaHei','Noto Sans SC',serif;">THE NTL &amp; URBAN-RS MORNING PAPER</h1>
+        <p class="text-xs text-[var(--muted-foreground)] mt-1">夜光遥感全领域 · Nature/Science/Cell 精选 · 城市/GIScience/社科交叉 · 遥感顶刊白话新知</p>
+      </div>
+      <div id="headline-box" class="bg-[var(--card)] border border-[var(--border)] rounded-md p-3 text-xs sm:text-sm leading-relaxed"></div>
+    </header>
+
+    <section id="lead-card" class="bg-[var(--card)] border-2 border-[var(--primary)] rounded-lg p-4 space-y-2"></section>
+
+    <div class="flex flex-wrap items-center justify-between gap-2 bg-[var(--card)] border border-[var(--border)] rounded-lg p-2.5">
+      <div id="tabs" class="flex items-center gap-1.5 overflow-x-auto text-xs"></div>
+      <div class="flex items-center gap-2 w-full sm:w-auto">
+        <input id="q" type="search" placeholder="搜索标题 / 期刊 / 关键词…" class="flex-1 sm:w-52 px-2.5 py-1.5 text-xs rounded border border-[var(--border)] bg-transparent text-[var(--foreground)]" />
+        <button id="copy-btn" class="px-2.5 py-1.5 text-xs rounded border border-[var(--border)] hover:bg-[var(--secondary)] whitespace-nowrap">★ 导出收藏 (<span id="saved-count">0</span>)</button>
+      </div>
+    </div>
+
+    <main id="list" class="space-y-3"></main>
+
+    <footer class="pt-3 border-t border-[var(--border)] text-xs text-[var(--muted-foreground)]">
+      数据来源：CrossRef、OpenAlex (CC0, https://help.openalex.org/)、PubMed 与 arXiv (https://info.arxiv.org/help/api/index.html)。所有标题与 DOI 均严格对应原始检索记录。
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {"date": "2026-12-07", "headline": "本期早报聚焦夜光遥感与多源空间大数据在区域可持续发展、生态演变及城市热环境中的前沿应用。亮点包括利用VIIRS夜光数据评估印度尼西亚地方自治改革后的土地利用与经济动态，以及探讨空气污染对中国区域经济发展的负面因果效应。", "leadIdx": 1, "papers": [{"idx": 0, "id": "10.1080/00036846.2026.2770077", "track": "ntl", "trackLabel": "🌙 夜光遥感全领域", "journal": "Applied Economics", "date": "2026-12-05", "title": "Air pollution suppresses local economic development in China: evidence from employment, productivity, and firm entry", "authors": "Long Song, Shi Min, Viet Ngu Hoang", "url": "https://doi.org/10.1080/00036846.2026.2770077", "takeaway": "本研究利用中国秦岭-淮河供暖边界的空间断点回归设计，揭示了空气污染对区域经济活动的因果抑制机制。研究发现，污染会导致第二和第三产业就业流失、生产率下降以及企业进入率降低，对经济造成的负面影响具有路径依赖特征。", "plainTech": "用大白话来说，这项研究证明了“雾霾不仅呛人，还会实打实赶走企业、降低工厂和写字楼的赚钱效率”。从事区域经济和环境健康的学者可以借鉴这种政策边界评估方法，量化污染对地方经济的隐形破坏。", "isLead": false}, {"idx": 1, "id": "10.23917/forgeo.18745", "track": "ntl", "trackLabel": "🌙 夜光遥感全领域", "journal": "Forum Geografi", "date": "2026-12-05", "title": "Deforestation and Urbanization Across Indonesia’s New Autonomous Regions: A Remote Sensing–Based Spatiotemporal Typology Analysis over 2000–2025", "authors": "Gifly Jeremy Tambajong, Jimly Al Faraby, Hafidz Wibisono, Yuanzheng Cui, Fadly Usman", "url": "https://doi.org/10.23917/forgeo.18745", "takeaway": "本研究利用Google Earth Engine平台，结合Hansen森林变化数据、MODIS植被指数与VIIRS夜光数据（VIIRS nighttime light），对2000-2005年间印尼214个新自治区域（DOB）的森林砍伐、植被变化与夜光经济活动进行了时空类型学分析。研究揭示了分权治理改革下不同地方治理能力对土地利用与城市化的深远影响。", "plainTech": "简单来说，研究人员把夜光卫星灯光当作经济活跃度的“晴雨表”，结合植被和森林数据，体检了印尼过去25年放权搞新行政区带来的生态和城市化代价。做区域发展和遥感监测的学者可以直接参考这套“夜光+生态”的长时序时空分析框架。", "isLead": true}, {"idx": 2, "id": "10.1016/j.scs.2026.108194", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Sustainable Cities and Society", "date": "2026-12", "title": "Spatiotemporal Structural Evolution and Expansion Mechanisms of Heat Island Networks in Urban Agglomerations under Rapid Urban Expansion: A Case Study of the Chengdu-Chongqing Urban Agglomeration", "authors": "Hao Yin, Mingyuan Zhang", "url": "https://doi.org/10.1016/j.scs.2026.108194", "takeaway": "本研究聚焦于快速城市化背景下成渝城市群热岛网络的时空结构演变与扩张机制。文章摘要暂缺，具体定量分析方法与空间网络模型待出版商后续同步。", "plainTech": "大白话讲，这是一篇研究成渝大都市圈“热岛效应”怎么连成片、怎么扩散的文章。研究城市气候与热环境的学者可以关注其后续公开的网络演变模型。", "isLead": false}, {"idx": 3, "id": "10.1016/j.buildenv.2026.115684", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Building and Environment", "date": "2026-12", "title": "Investigating the urban space heat balance characteristics in three Asian Coastal Megacities—Tokyo, Shanghai, and Hong Kong—based on WRF-UCM-LCZ Framework", "authors": "Zheng Wang, Pengfei Zhu, Yifei Peng, Yasuyuki Ishida, Akashi Mochida", "url": "https://doi.org/10.1016/j.buildenv.2026.115684", "takeaway": "本研究基于WRF-UCM-LCZ框架，深入调查了东京、上海和香港三个亚洲沿海特大城市的城市空间热平衡特征。文章摘要暂缺，详细的气象模拟与局部气候区划实测结果待出版商同步发布。", "plainTech": "用大白话来说，它用高精度的气象和城市建筑分类模型，给东京、上海和香港这三个超级大港口的“热量账本”做了全面体检。城市规划和微气候研究者可以关注其评估城市热平衡的技术路线。", "isLead": false}, {"idx": 4, "id": "10.1016/j.landusepol.2026.108444", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Land Use Policy", "date": "2027-03", "title": "Drivers of landholder adherence to environmental conservation program requirements: a qualitative systematic review and thematic analysis", "authors": "Michael Drescher, Foruzan Ramezanian, Autumn Bland", "url": "https://doi.org/10.1016/j.landusepol.2026.108444", "takeaway": "本研究通过定性系统评价与主题分析，探讨了私有土地所有者对生物多样性等环保项目要求的遵守驱动因素。研究归纳了与土地所有者特征、土地属性及项目设计相关的十个新兴主题，指出遵守行为本质上是一个社会制度问题。", "plainTech": "大白话讲，这项研究弄清楚了“为什么有些地主愿意配合政府搞环保，而有些人不买账”。从事土地政策、生态保护和人类社会经济交叉研究的学者可以从中找到设计激励政策的行为科学依据。", "isLead": false}, {"idx": 5, "id": "10.1016/j.buildenv.2026.115670", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Building and Environment", "date": "2026-12", "title": "Planning climate-sensitive densification in a land-constrained tropical island: perceived barriers, thermal benefits and institutional trust", "authors": "Alexandre Lefevre, Fiona Bénard", "url": "https://doi.org/10.1016/j.buildenv.2026.115670", "takeaway": "本研究结合问卷调查、半结构化居民访谈与ENVI-met微气候模拟，探讨了留尼汪岛在气候敏感型城市高密度发展中面临的居民感知壁垒。研究发现信任地方政府是预测居民对附近高密度开发接受度的唯一显著预测因子。", "plainTech": "简单来说，老百姓愿不支持老城区“加密盖楼”，很大程度上不取决于技术，而取决于“信不信当地政府”。从事城市更新和公众参与研究的学者可以借此思考如何在规划中平衡热环境与居民信任。", "isLead": false}, {"idx": 6, "id": "10.1016/j.buildenv.2026.115680", "track": "urban_social", "trackLabel": "🏙️ 城市 · GIScience · 社科交叉", "journal": "Building and Environment", "date": "2026-12", "title": "Movement-Conditioned Associations Between Greenway Interface Rhythm and Physiological and Psychological Responses During Walking, Jogging, and Cycling in Simulated Environments", "authors": "Yuhuai Zhang, Ling Zhu, Guanqi Wang, Anxiao Zhang", "url": "https://doi.org/10.1016/j.buildenv.2026.115680", "takeaway": "本研究探讨了模拟环境中绿道界面节奏与步行、慢跑、骑行者生理及心理反应之间的运动条件关联。文章摘要暂缺，具体的实验设计与心理生理指标分析待出版商后续更新。", "plainTech": "大白话讲，它研究了人在绿道里散步跑步时，周围景色的更替节奏对人的心情和心率有什么影响。做健康城市和绿色基础设施评估的学者可以关注其运动心理学视角。", "isLead": false}, {"idx": 7, "id": "10.1016/j.jag.2026.105713", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)", "date": "2026-12", "title": "WDD-DETR: Wavelet-driven and distribution-aware transformer for object detection in remote sensing", "authors": "Haipeng Chen, Shidong Wang, Zhiyu Li, Na Wang, Jun Yang", "url": "https://doi.org/10.1016/j.jag.2026.105713", "takeaway": "本研究提出了名为WDD-DETR的小波驱动且具分布感知能力的Transformer模型，用于解决遥感影像中的目标检测难题。文章摘要暂缺，具体的网络架构细节与遥感影像测试精度待出版商同步。", "plainTech": "简单来说，这是一篇改进人工智能算法的技术贴，专门用来帮卫星影像更精准地“大海捞针”认出地面目标。算法和计算机视觉方向的学者可以关注其小波变换与Transformer结合的思路。", "isLead": false}, {"idx": 8, "id": "10.1016/j.isprsjprs.2026.11.010", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "ISPRS Journal of Photogrammetry and Remote Sensing", "date": "2027-02", "title": "Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation", "authors": "Xiaowo Xu, Xiaoling Zhang, Shunjun Wei, Jun Shi, Wensi Zhang", "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.010", "takeaway": "本研究提出了面向合成孔径雷达（SAR）舰船语义分割的物理感知参数标记学习方法，以解决单源域泛化难题。文章摘要暂缺，详细的SAR影像测试结果待出版商同步。", "plainTech": "大白话讲，它教AI如何透过雷达影像的干扰，在没见过的新场景里一眼认出海上的船。从事海洋遥感和深度学习泛化能力研究的学者值得留意。", "isLead": false}, {"idx": 9, "id": "10.1016/j.jag.2026.105717", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)", "date": "2026-12", "title": "Fire recurrence and precipitation variability are associated with persistent post-fire spectral alteration in a non-fire-adapted Andean ecosystem", "authors": "Bruno Kadafi Cardenas Morales, Yirme Yohu Gómez Ccochachi, Solón Dante Carhuallanqui Ibarra, Rubén Ñaupari Molina, Juan Carlos Terres León", "url": "https://doi.org/10.1016/j.jag.2026.105717", "takeaway": "本研究利用2017至2025年的多传感器卫星观测数据，量化了降水变率和野火复发与非适应火生态系统中NBR光谱条件的关系。研究表明，基于短波红外敏感的NBR对前期降水变率反应迅速，且这种生态记忆效应可持续数月。", "plainTech": "简单来说，安第斯山脉的一些生态系统本来不怕火，一旦烧了恢复很慢，卫星上的光谱指数发现这跟降水有很大关系。生态遥感学者可以学着用这套多传感器卫星数据来追踪灾后生态恢复的“记忆”。", "isLead": false}, {"idx": 10, "id": "10.1080/17538947.2026.2771619", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "International Journal of Digital Earth", "date": "2026-12-04", "title": "Unveiling invasion dynamics of alien mangroves along southern coastal China from 2016–2025 via a hybrid mapping approach HSTD based on Sentinel-2 time series", "authors": "Yanjun Liu, Huabing Huang, Sheng Ding, Yisheng Peng", "url": "https://doi.org/10.1080/17538947.2026.2771619", "takeaway": "本研究基于Sentinel-2时间序列，集成深度学习与XGBoost分类器开发了HSTD方法，用于中国南方沿海地区外来红树林的年度制图。研究显示2020至2025年间无瓣海桑等外来物种面积显著扩张，分类总体精度超过97.8%。", "plainTech": "大白话讲，研究人员用高频次Sentinel-2卫星和AI算法，给南方海岸的“外来入侵红树林”画了高精度的年度地图。从事海岸带生态保护和外来物种监测的学者可以直接借鉴这套高精度遥感监测方案。", "isLead": false}, {"idx": 11, "id": "10.1080/10095020.2026.2768679", "track": "top_rs", "trackLabel": "🛰️ 遥感顶刊与新技术白话栏", "journal": "Geo-spatial Information Science", "date": "2026-12-04", "title": "Revealing spatial structure–function relationships using local indicators of stratified power", "authors": "Yanchao Tang, Yongze Song", "url": "https://doi.org/10.1080/10095020.2026.2768679", "takeaway": "本研究将局部空间分层幂（LISP）模型应用于高分辨率图像领域，通过整合变差函数窗口校准与地理最优区划，揭示了像素级的空间结构-功能关系。研究通过医学CT横断面的高分辨率数据验证了该方法在处理空间分层异质性上的潜力。", "plainTech": "简单来说，它开发了一种新算法，能在一张高分辨率图片（比如医学切片或地理网格）里找出局部到底是什么因素在起决定作用。地理信息科学和空间数据分析学者可以把这套工具用在城市多变量空间异质性分析上。", "isLead": false}]};
+    const TABS = [
+      ["all", "全部 (" + DATA.papers.length + ")"],
+      ["ntl", "🌙 夜光全领域"],
+      ["nature", "🌿 Nature/子刊"],
+      ["urban_social", "🏙️ 城市·GIS·社科"],
+      ["top_rs", "🛰️ 遥感顶刊白话"],
+      ["saved", "★ 待读收藏"]
+    ];
+    let activeTab = "all";
+    let query = "";
+    const saved = new Set();
+
+    function esc(s) {
+      const d = document.createElement("div");
+      d.textContent = s || "";
+      return d.innerHTML;
+    }
+
+    document.getElementById("headline-box").innerHTML = "<strong>📌 今日主编导语：</strong>" + esc(DATA.headline);
+
+    const lead = DATA.papers.find(p => p.isLead) || DATA.papers[0];
+    if (lead) {
+      document.getElementById("lead-card").innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="px-2 py-0.5 rounded text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">📰 今日头版 LEAD STORY</span>
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">${esc(lead.journal)} · ${esc(lead.date)}</span>
+        </div>
+        <h2 class="text-base sm:text-lg font-bold leading-snug"><a href="${esc(lead.url)}" target="_blank" rel="noopener" class="hover:underline">${esc(lead.title)}</a></h2>
+        <div class="text-xs text-[var(--muted-foreground)]">${esc(lead.authors)}</div>
+        <p class="text-xs sm:text-sm leading-relaxed"><strong>中文导读：</strong>${esc(lead.takeaway)}</p>
+        <div class="bg-[var(--secondary)] border border-[var(--border)] rounded p-2.5 text-xs leading-relaxed">
+          <strong>💡 非硬核白话拆解：</strong>${esc(lead.plainTech)}
+        </div>
+        <div><a href="${esc(lead.url)}" target="_blank" rel="noopener" class="text-xs font-semibold underline">阅读原文 DOI / Link →</a></div>
+      `;
+    }
+
+    function renderTabs() {
+      document.getElementById("tabs").innerHTML = TABS.map(([k, label]) => `
+        <button data-tab="${k}" class="px-2.5 py-1 rounded whitespace-nowrap transition ${activeTab === k ? 'bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold' : 'hover:bg-[var(--secondary)] text-[var(--muted-foreground)]'}">${esc(label)}</button>
+      `).join("");
+      document.querySelectorAll("#tabs button").forEach(btn => {
+        btn.onclick = () => { activeTab = btn.dataset.tab; renderTabs(); renderList(); };
+      });
+    }
+
+    function renderList() {
+      const q = query.trim().toLowerCase();
+      const rows = DATA.papers.filter(p => {
+        if (activeTab === "saved" && !saved.has(p.id)) return false;
+        if (activeTab !== "all" && activeTab !== "saved" && p.track !== activeTab) return false;
+        if (!q) return true;
+        return (p.title + " " + p.journal + " " + p.takeaway + " " + p.plainTech + " " + p.authors).toLowerCase().includes(q);
+      });
+      const el = document.getElementById("list");
+      if (!rows.length) {
+        el.innerHTML = '<div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-6 text-center text-xs text-[var(--muted-foreground)]">当前筛选条件下暂无匹配论文。</div>';
+        return;
+      }
+      el.innerHTML = rows.map(p => `
+        <article class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-[var(--secondary)] font-medium">${esc(p.trackLabel)}</span>
+              <span class="font-semibold">${esc(p.journal)}</span>
+              <span class="text-[var(--muted-foreground)]">${esc(p.date)}</span>
+            </div>
+            <button data-save="${esc(p.id)}" class="px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--secondary)] text-xs">
+              ${saved.has(p.id) ? "★ 已收藏" : "☆ 收藏"}
+            </button>
+          </div>
+          <h3 class="text-sm sm:text-base font-bold leading-snug">
+            <a href="${esc(p.url)}" target="_blank" rel="noopener" class="hover:underline">${esc(p.title)}</a>
+          </h3>
+          <div class="text-xs text-[var(--muted-foreground)]">${esc(p.authors)}</div>
+          <p class="text-xs sm:text-sm leading-relaxed"><strong>中文导读：</strong>${esc(p.takeaway)}</p>
+          <details class="bg-[var(--secondary)] border border-[var(--border)] rounded p-2.5 text-xs" open>
+            <summary class="font-semibold cursor-pointer">💡 非硬核白话拆解（方法痛点与可借鉴性）</summary>
+            <p class="mt-1.5 leading-relaxed">${esc(p.plainTech)}</p>
+          </details>
+          <div><a href="${esc(p.url)}" target="_blank" rel="noopener" class="text-xs font-semibold underline">直达原文 DOI / Link →</a></div>
+        </article>
+      `).join("");
+      document.querySelectorAll("[data-save]").forEach(btn => {
+        btn.onclick = () => {
+          const id = btn.dataset.save;
+          if (saved.has(id)) saved.delete(id); else saved.add(id);
+          document.getElementById("saved-count").textContent = saved.size;
+          renderList();
+        };
+      });
+    }
+
+    document.getElementById("q").oninput = e => { query = e.target.value; renderList(); };
+    document.getElementById("copy-btn").onclick = async () => {
+      const picked = DATA.papers.filter(p => saved.has(p.id));
+      if (!picked.length) return;
+      const md = picked.map(p => `- **${p.title}** (*${p.journal}*, ${p.date}) — ${p.url}`).join("\n");
+      try { await navigator.clipboard.writeText(md); document.getElementById("copy-btn").textContent = "✓ 已复制 Markdown"; setTimeout(() => { document.getElementById("copy-btn").innerHTML = '★ 导出收藏 (<span id="saved-count">' + saved.size + '</span>)'; }, 1600); } catch (_) {}
+    };
+
+    renderTabs();
+    renderList();
+  </script>
+</body>
+</html>

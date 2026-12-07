@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-07",
+  "papers": [
+    {
+      "id": "10.1080/00036846.2026.2770077",
+      "doi": "10.1080/00036846.2026.2770077",
+      "url": "https://doi.org/10.1080/00036846.2026.2770077",
+      "title": "Air pollution suppresses local economic development in China: evidence from employment, productivity, and firm entry",
+      "journal": "Applied Economics",
+      "track": "ntl",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12-05",
+      "authors": [
+        "Long Song",
+        "Shi Min",
+        "Viet Ngu Hoang"
+      ],
+      "abstract": "Why does air pollution persistently constrain regional economic development? We use a spatial regression discontinuity design that exploits the Qinling-Huaihe heating boundary to provide causal evidence that pollution exposure suppresses local economic activity in China through three structural channels. First, pollution reshapes sectoral employment by driving workers out of the secondary and tertiary industries. Employment losses reach 4.99% in the service sector and 2.44% in manufacturing. Second, pollution erodes sectoral productivity. Output per capita falls by 5.38% in the secondary sector and 4.21% in the tertiary sector. Third, pollution suppresses firm formation. Entry rates decline by 4.21% in the secondary sector and 5.18% in the tertiary sector. Pollution damage is therefore path-dependent. It diminishes not only current output but also the future firm stock on which structural transformation depends. Aggregating across channels, a 1% increase in PM2.5 reduces local output, measured by night-time light intensity, by 0.25%. A mirror test exploiting China’s 2013 air quality reform confirms that regulatory intervention reverses these effects. Employment, productivity, and firm entry all rebound accordingly. Environmental governance is therefore a precondition for growth, not a constraint on it. Long-run convergence depends on these same channels.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.23917/forgeo.18745",
+      "doi": "10.23917/forgeo.18745",
+      "url": "https://doi.org/10.23917/forgeo.18745",
+      "title": "Deforestation and Urbanization Across Indonesia’s New Autonomous Regions: A Remote Sensing–Based Spatiotemporal Typology Analysis over 2000–2025",
+      "journal": "Forum Geografi",
+      "track": "ntl",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12-05",
+      "authors": [
+        "Gifly Jeremy Tambajong",
+        "Jimly Al Faraby",
+        "Hafidz Wibisono",
+        "Yuanzheng Cui",
+        "Fadly Usman"
+      ],
+      "abstract": "Decentralization through the establishment of new autonomous regions (Daerah Otonomi Baru; DOB) represented one of the most transformative governance reforms in post-1999 Indonesia. However, its land-use implications have not been systematically examined at the national scale. As decentralized units with varying local governance capacity, DOBs represent a natural unit for an integrated spatiotemporal typology analysis considering deforestation, vegetation change, and urbanization-linked economic activity. In this study, such an analysis was conducted across 214 DOBs over 2000–2025 using Google Earth Engine. Hansen Global Forest Change, Moderate Resolution Imaging Spectroradiometer normalized difference vegetation index, and Visible Infrared Imaging Radiometer Suite nighttime light data were used as a proxy for assessing economic activity. Trends were identified using the Mann–Kendall test; typologies were established using k-means clustering (k = 5); spatial clustering was identified using Moran’s I and Getis-Ord Gi*; and factors associated with typological differentiation were explored using ordinary least squares regression and a random forest model. Five typologies were identified: Urbanization with Vegetation Degradation (58 DOBs), Active Dual Pressure (50 DOBs), Deforestation without New Economic Growth (18 DOBs), Mixed Expansion (54 DOBs), and Green Growth (34 DOBs). Notably, 77 DOBs (36.0%) showed significant increase in deforestation, which was particularly concentrated in Papua (61.3%) and Sumatra (42.3%). Archipelagic geographic location was the strongest factor associated with typological differentiation. These findings reveal inherently heterogeneous land-use dynamics across Indonesian DOBs, offering a spatial typology framework to inform regionally contextualized natural resource management policies.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108194",
+      "doi": "10.1016/j.scs.2026.108194",
+      "url": "https://doi.org/10.1016/j.scs.2026.108194",
+      "title": "Spatiotemporal Structural Evolution and Expansion Mechanisms of Heat Island Networks in Urban Agglomerations under Rapid Urban Expansion: A Case Study of the Chengdu-Chongqing Urban Agglomeration",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-06",
+      "published_date": "2026-12",
+      "authors": [
+        "Hao Yin",
+        "Mingyuan Zhang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115684",
+      "doi": "10.1016/j.buildenv.2026.115684",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115684",
+      "title": "Investigating the urban space heat balance characteristics in three Asian Coastal Megacities—Tokyo, Shanghai, and Hong Kong—based on WRF-UCM-LCZ Framework",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-06",
+      "published_date": "2026-12",
+      "authors": [
+        "Zheng Wang",
+        "Pengfei Zhu",
+        "Yifei Peng",
+        "Yasuyuki Ishida",
+        "Akashi Mochida"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.landusepol.2026.108444",
+      "doi": "10.1016/j.landusepol.2026.108444",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108444",
+      "title": "Drivers of landholder adherence to environmental conservation program requirements: a qualitative systematic review and thematic analysis",
+      "journal": "Land Use Policy",
+      "track": "urban_social",
+      "created_date": "2026-12-05",
+      "published_date": "2027-03",
+      "authors": [
+        "Michael Drescher",
+        "Foruzan Ramezanian",
+        "Autumn Bland"
+      ],
+      "abstract": "As biodiversity decline due to habitat loss and degradation continues globally, conservation programs engaging private landholders have become essential tools for protecting natural environments and promoting sustainable land use. Yet landholders’ sustained adherence to program requirements remains a persistent challenge. We present a qualitative systematic review and thematic analysis investigating what drives private landholders' adherence to environmental conservation program requirements. Drawing on stewardship frameworks that connect landholder motivations, capacity, and institutional arrangements, we analyze empirical studies spanning diverse landscape contexts and land use systems, identifying ten emergent themes related to landholder characteristics, land attributes, and program design features. Our findings suggest that conservation program adherence is primarily a socio-institutional process rather than a transactional one. Programs serving rural communities have overemphasized financial incentives while underinvesting in factors that matter most to private landholders: productive use of landscapes, agency over land management decisions, stewardship ethics, local knowledge, and trust built through long-term relationships. Financial incentives alone are insufficient for sustained adherence and may crowd out intrinsic motivations when not complemented by relational and capacity-building program elements. We provide four propositions for conservation program design: programs should embrace flexibility and avoid one-size-fits-all approaches; program design should acknowledge landholders’ financial realities and the demands of active land management; programs should be co-designed with landholders and build on their local knowledge and creativity; and programs should provide a mix of tangible supports complemented by genuine relational engagement.",
+      "source_db": "CrossRef",
+      "topic": "Socioeconomics of Resources and Conservation",
+      "oa_url": "https://doi.org/10.1016/j.landusepol.2026.108444"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115670",
+      "doi": "10.1016/j.buildenv.2026.115670",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115670",
+      "title": "Planning climate-sensitive densification in a land-constrained tropical island: perceived barriers, thermal benefits and institutional trust",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12",
+      "authors": [
+        "Alexandre Lefevre",
+        "Fiona Bénard"
+      ],
+      "abstract": "Land scarcity, housing demand and land-use restraint are increasing pressure to accommodate urban growth within already developed areas in tropical island territories. This study examines how climate-sensitive urban design can address perceived barriers to densification and support public planning in Reunion Island. An exploratory questionnaire survey ( ) and ten semi-structured resident interviews were combined with ENVI-met simulations of two densification strategies and urban greening in the Ruisseau district of Saint-Denis under a controlled mid-century warming perturbation of +1.4 C. Low acceptance of nearby densification was reported by 61.9% of respondents, while 75.3% expressed strong concern about thermal degradation. In multivariable logistic regression, trust in local authorities was the only significant adjusted predictor of low acceptance ( , 95% CI: 0.36–0.93, ). Under the tested conditions, neither densification strategy increased mean daytime Universal Thermal Climate Index (UTCI): vertical intensification reduced mean daytime UTCI by 0.43–0.44 C and targeted mid-rise redevelopment by 0.25 C relative to the warming-perturbation reference scenario. Night-time effects were small, with increases of 0.06–0.12 C under densification alone. Greening produced larger additional daytime reductions of 0.63–0.86 C across morphologies. These findings show that density and thermal degradation are not equivalent: thermal performance depends on morphology, while greening can enhance daytime outdoor thermal conditions across denser configurations. However, technical performance does not establish social acceptance. Climate-sensitive densification is therefore better framed as a planning process linking land efficiency, environmental liveability and institutional credibility, with microclimate modelling used as transparent comparative decision support.",
+      "source_db": "CrossRef",
+      "oa_url": "https://doi.org/10.1016/j.buildenv.2026.115670"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115680",
+      "doi": "10.1016/j.buildenv.2026.115680",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115680",
+      "title": "Movement-Conditioned Associations Between Greenway Interface Rhythm and Physiological and Psychological Responses During Walking, Jogging, and Cycling in Simulated Environments",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "Yuhuai Zhang",
+        "Ling Zhu",
+        "Guanqi Wang",
+        "Anxiao Zhang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105713",
+      "doi": "10.1016/j.jag.2026.105713",
+      "url": "https://doi.org/10.1016/j.jag.2026.105713",
+      "title": "WDD-DETR: Wavelet-driven and distribution-aware transformer for object detection in remote sensing",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-06",
+      "published_date": "2026-12",
+      "authors": [
+        "Haipeng Chen",
+        "Shidong Wang",
+        "Zhiyu Li",
+        "Na Wang",
+        "Jun Yang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.010",
+      "doi": "10.1016/j.isprsjprs.2026.11.010",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.010",
+      "title": "Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-05",
+      "published_date": "2027-02",
+      "authors": [
+        "Xiaowo Xu",
+        "Xiaoling Zhang",
+        "Shunjun Wei",
+        "Jun Shi",
+        "Wensi Zhang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Advanced SAR Imaging Techniques"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105717",
+      "doi": "10.1016/j.jag.2026.105717",
+      "url": "https://doi.org/10.1016/j.jag.2026.105717",
+      "title": "Fire recurrence and precipitation variability are associated with persistent post-fire spectral alteration in a non-fire-adapted Andean ecosystem",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12",
+      "authors": [
+        "Bruno Kadafi Cardenas Morales",
+        "Yirme Yohu Gómez Ccochachi",
+        "Solón Dante Carhuallanqui Ibarra",
+        "Rubén Ñaupari Molina",
+        "Juan Carlos Terres León"
+      ],
+      "abstract": "Fire regimes are expanding into ecosystems that lack evolutionary adaptations to recurrent burning, yet the factors associated with persistent post-fire alteration in these systems remain poorly understood. Here, we quantified the associations of precipitation variability and fire recurrence with NBR-derived spectral condition in a high-Andean protected area dominated by non-fire-adapted vegetation using multi-sensor satellite observations from 2017 to 2025. The Normalized Burn Ratio (NBR), used as a SWIR-sensitive spectral indicator, responded rapidly to antecedent precipitation variability, showing its strongest positive association at a one-month lag (ρ = 0.75). Significant precipitation–NBR associations persisted for approximately four months, although the strongest response was concentrated within the first one to two months, indicating a precipitation-related ecological memory dominated by recent moisture conditions. In contrast, greenness-based responses were delayed, highlighting temporal differences between moisture-sensitive spectral signals and vegetation greenness. Fire activity was characterized by substantial spatial recurrence across multiple management zones. Cumulative burned footprints exceeded the physical extent of several zones during the study period, indicating repeated burning of portions of the same landscapes through time. Spatial patterns of recurrent burning were heterogeneous and concentrated within particular management and topographic settings, demonstrating that fire pressure was unevenly distributed across the protected area. Together, these results show that precipitation variability and recurrent burning are associated with persistent changes in NBR-derived spectral condition in this non-fire-adapted Andean ecosystem. They further highlight the value of combining fire-recurrence mapping with a SWIR-sensitive spectral indicator to distinguish persistent post-fire alteration from changes inferred solely from vegetation greenness. This approach provides an Earth-observation approach for identifying areas exposed to repeated fire pressure and supporting conservation and fire-management decisions in vulnerable mountain ecosystems.",
+      "source_db": "CrossRef",
+      "topic": "Fire effects on ecosystems",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105717"
+    },
+    {
+      "id": "10.1080/17538947.2026.2771619",
+      "doi": "10.1080/17538947.2026.2771619",
+      "url": "https://doi.org/10.1080/17538947.2026.2771619",
+      "title": "Unveiling invasion dynamics of alien mangroves along southern coastal China from 2016–2025 via a hybrid mapping approach HSTD based on Sentinel-2 time series",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12-04",
+      "authors": [
+        "Yanjun Liu",
+        "Huabing Huang",
+        "Sheng Ding",
+        "Yisheng Peng"
+      ],
+      "abstract": "Accurate mapping of alien mangrove species provides critical support for the invasion management and sustainable development of mangrove ecosystems. While temporal information can effectively enhance classification performance, hand-crafted phenological features vary drastically across space and time, limiting their applicability to large-scale mapping. In this study, by integrating deep learning and XGBoost classifier, the HSTD method for annual mapping of alien mangroves was developed based on Sentinel-2 time series. The resulting annual maps achieve an overall accuracy over 97.81% for valid samples and 95.0% for field plots. Compared with the existing 10 m resolution dataset for 2020, the mapped areas of Sonneratia apetala (S. apetala) and Laguncularia racemosa (L. racemosa) in this study (2020) increased by 42.99% and 6.78%, respectively. In 2025, the area of S. apetala in Guangdong reached 3,512.41 ha, while that of L. racemosa was 81.01 ha. During 2016-2025, L. racemosa exhibited a significantly higher annual average growth rate of 5.4%, which was 2.6 times that of S. apetala. This growth disparity likely reflects historical planting patterns and species-specific ecological traits. Our results reveal the spatiotemporal dynamics and provide insights into the differential invasion patterns of alien mangrove species, providing a practical reference for their management.",
+      "source_db": "CrossRef",
+      "topic": "Coastal wetland ecosystem dynamics",
+      "oa_url": "https://doi.org/10.1080/17538947.2026.2771619"
+    },
+    {
+      "id": "10.1080/10095020.2026.2768679",
+      "doi": "10.1080/10095020.2026.2768679",
+      "url": "https://doi.org/10.1080/10095020.2026.2768679",
+      "title": "Revealing spatial structure–function relationships using local indicators of stratified power",
+      "journal": "Geo-spatial Information Science",
+      "track": "top_rs",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12-04",
+      "authors": [
+        "Yanchao Tang",
+        "Yongze Song"
+      ],
+      "abstract": "Understanding spatial structure–function relationships is a central challenge in geographical information science, especially under spatial stratified heterogeneity where explanatory relationships vary across space. Existing methods cannot quantify pixel-level explanatory heterogeneity consistently, and the local indicators of spatial stratified power (LISP) model has not yet demonstrated this capacity in high-resolution image fields. This study applies LISP to reveal pixel-level structure–function relationships by integrating variogram-based window calibration, local indicators of spatial association, pixel-level mapping of local explanatory power with pairwise interaction analysis, and geographically optimal zones-based heterogeneity modeling. LISP is implemented on an axial computed tomography cross-section of one metastatic vertebra, which provides a high-resolution and spatially complex field of 19 variables spanning tissue-type proximity distances, gray-level co-occurrence matrix (GLCM) texture features, and geocomplexity. Distance to marrow, distance to bone, and GLCM variance have the highest mean local explanatory power (0.526, 0.524, and 0.411), while distance to lytic lesion regions exhibits the largest global–local discrepancy (global 0.052 versus mean local 0.241), demonstrating that global analysis underestimates spatially concentrated explanatory effects. Five pairwise interactions involving distance to marrow yield mean local interaction explanatory power above 0.6. The combined mean local explanatory power of all 19 variables reaches 0.871 [0.734, 0.953]. These results demonstrate the effectiveness of local spatial stratification in a high-resolution image field and broaden the application of spatial stratified heterogeneity methods beyond conventional areal units.",
+      "source_db": "CrossRef",
+      "topic": "Spatial and Panel Data Analysis",
+      "oa_url": "https://doi.org/10.1080/10095020.2026.2768679"
+    }
+  ],
+  "synth": {
+    "headline_summary": "本期早报聚焦夜光遥感与多源空间大数据在区域可持续发展、生态演变及城市热环境中的前沿应用。亮点包括利用VIIRS夜光数据评估印度尼西亚地方自治改革后的土地利用与经济动态，以及探讨空气污染对中国区域经济发展的负面因果效应。",
+    "lead_index": 1,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本研究利用中国秦岭-淮河供暖边界的空间断点回归设计，揭示了空气污染对区域经济活动的因果抑制机制。研究发现，污染会导致第二和第三产业就业流失、生产率下降以及企业进入率降低，对经济造成的负面影响具有路径依赖特征。",
+        "plain_tech": "用大白话来说，这项研究证明了“雾霾不仅呛人，还会实打实赶走企业、降低工厂和写字楼的赚钱效率”。从事区域经济和环境健康的学者可以借鉴这种政策边界评估方法，量化污染对地方经济的隐形破坏。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "本研究利用Google Earth Engine平台，结合Hansen森林变化数据、MODIS植被指数与VIIRS夜光数据（VIIRS nighttime light），对2000-2005年间印尼214个新自治区域（DOB）的森林砍伐、植被变化与夜光经济活动进行了时空类型学分析。研究揭示了分权治理改革下不同地方治理能力对土地利用与城市化的深远影响。",
+        "plain_tech": "简单来说，研究人员把夜光卫星灯光当作经济活跃度的“晴雨表”，结合植被和森林数据，体检了印尼过去25年放权搞新行政区带来的生态和城市化代价。做区域发展和遥感监测的学者可以直接参考这套“夜光+生态”的长时序时空分析框架。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "本研究聚焦于快速城市化背景下成渝城市群热岛网络的时空结构演变与扩张机制。文章摘要暂缺，具体定量分析方法与空间网络模型待出版商后续同步。",
+        "plain_tech": "大白话讲，这是一篇研究成渝大都市圈“热岛效应”怎么连成片、怎么扩散的文章。研究城市气候与热环境的学者可以关注其后续公开的网络演变模型。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "本研究基于WRF-UCM-LCZ框架，深入调查了东京、上海和香港三个亚洲沿海特大城市的城市空间热平衡特征。文章摘要暂缺，详细的气象模拟与局部气候区划实测结果待出版商同步发布。",
+        "plain_tech": "用大白话来说，它用高精度的气象和城市建筑分类模型，给东京、上海和香港这三个超级大港口的“热量账本”做了全面体检。城市规划和微气候研究者可以关注其评估城市热平衡的技术路线。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "本研究通过定性系统评价与主题分析，探讨了私有土地所有者对生物多样性等环保项目要求的遵守驱动因素。研究归纳了与土地所有者特征、土地属性及项目设计相关的十个新兴主题，指出遵守行为本质上是一个社会制度问题。",
+        "plain_tech": "大白话讲，这项研究弄清楚了“为什么有些地主愿意配合政府搞环保，而有些人不买账”。从事土地政策、生态保护和人类社会经济交叉研究的学者可以从中找到设计激励政策的行为科学依据。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "本研究结合问卷调查、半结构化居民访谈与ENVI-met微气候模拟，探讨了留尼汪岛在气候敏感型城市高密度发展中面临的居民感知壁垒。研究发现信任地方政府是预测居民对附近高密度开发接受度的唯一显著预测因子。",
+        "plain_tech": "简单来说，老百姓愿不支持老城区“加密盖楼”，很大程度上不取决于技术，而取决于“信不信当地政府”。从事城市更新和公众参与研究的学者可以借此思考如何在规划中平衡热环境与居民信任。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "本研究探讨了模拟环境中绿道界面节奏与步行、慢跑、骑行者生理及心理反应之间的运动条件关联。文章摘要暂缺，具体的实验设计与心理生理指标分析待出版商后续更新。",
+        "plain_tech": "大白话讲，它研究了人在绿道里散步跑步时，周围景色的更替节奏对人的心情和心率有什么影响。做健康城市和绿色基础设施评估的学者可以关注其运动心理学视角。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "本研究提出了名为WDD-DETR的小波驱动且具分布感知能力的Transformer模型，用于解决遥感影像中的目标检测难题。文章摘要暂缺，具体的网络架构细节与遥感影像测试精度待出版商同步。",
+        "plain_tech": "简单来说，这是一篇改进人工智能算法的技术贴，专门用来帮卫星影像更精准地“大海捞针”认出地面目标。算法和计算机视觉方向的学者可以关注其小波变换与Transformer结合的思路。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "本研究提出了面向合成孔径雷达（SAR）舰船语义分割的物理感知参数标记学习方法，以解决单源域泛化难题。文章摘要暂缺，详细的SAR影像测试结果待出版商同步。",
+        "plain_tech": "大白话讲，它教AI如何透过雷达影像的干扰，在没见过的新场景里一眼认出海上的船。从事海洋遥感和深度学习泛化能力研究的学者值得留意。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "本研究利用2017至2025年的多传感器卫星观测数据，量化了降水变率和野火复发与非适应火生态系统中NBR光谱条件的关系。研究表明，基于短波红外敏感的NBR对前期降水变率反应迅速，且这种生态记忆效应可持续数月。",
+        "plain_tech": "简单来说，安第斯山脉的一些生态系统本来不怕火，一旦烧了恢复很慢，卫星上的光谱指数发现这跟降水有很大关系。生态遥感学者可以学着用这套多传感器卫星数据来追踪灾后生态恢复的“记忆”。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "本研究基于Sentinel-2时间序列，集成深度学习与XGBoost分类器开发了HSTD方法，用于中国南方沿海地区外来红树林的年度制图。研究显示2020至2025年间无瓣海桑等外来物种面积显著扩张，分类总体精度超过97.8%。",
+        "plain_tech": "大白话讲，研究人员用高频次Sentinel-2卫星和AI算法，给南方海岸的“外来入侵红树林”画了高精度的年度地图。从事海岸带生态保护和外来物种监测的学者可以直接借鉴这套高精度遥感监测方案。"
+      },
+      {
+        "index": 11,
+        "zh_takeaway": "本研究将局部空间分层幂（LISP）模型应用于高分辨率图像领域，通过整合变差函数窗口校准与地理最优区划，揭示了像素级的空间结构-功能关系。研究通过医学CT横断面的高分辨率数据验证了该方法在处理空间分层异质性上的潜力。",
+        "plain_tech": "简单来说，它开发了一种新算法，能在一张高分辨率图片（比如医学切片或地理网格）里找出局部到底是什么因素在起决定作用。地理信息科学和空间数据分析学者可以把这套工具用在城市多变量空间异质性分析上。"
+      }
+    ]
+  }
+}
