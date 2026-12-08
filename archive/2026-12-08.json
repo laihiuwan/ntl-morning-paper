@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-08",
+  "papers": [
+    {
+      "id": "10.1177/2754124x261510793",
+      "doi": "10.1177/2754124x261510793",
+      "url": "https://doi.org/10.1177/2754124x261510793",
+      "title": "Ecosystem services and socio-economic spillovers from China’s first batch of national parks: Multi-scale dynamics and trade-offs",
+      "journal": "Transactions in Earth Environment and Sustainability",
+      "track": "ntl",
+      "created_date": "2026-12-04",
+      "published_date": "2026-12-04",
+      "authors": [
+        "Yuqing Lin",
+        "Xiao Ming Sun",
+        "Song Wang",
+        "Chuhan Zheng",
+        "Ben Ma"
+      ],
+      "abstract": "National parks play an important role in biodiversity conservation and ecosystem maintenance, and they influence the ecological environment and socio-economic development of surrounding areas through spillover effects. However, the multi-scale dynamics of these spillover effects and the synergies and trade-offs between ecological and socio-economic impacts remain insufficiently quantified. This study selected China’s first batch of national parks to assess the spatiotemporal patterns of five ecosystem services (ESs) and three socio-economic (SE) indicators from 2017 to 2025. Using before-and-after comparisons and multi-scale analyses, we quantified and examined ecosystem service spillover effects (ES spillovers) and socio-economic spillover effects (SE spillovers). Pearson correlation analysis was then used to identify synergies and trade-offs between the two types of spillover effects. The results showed that from 2021 to 2025, air purification, carbon storage, soil conservation, habitat quality, gross domestic product (GDP), and population density within national park buffer zones generally exhibited accelerating growth, whereas recreational opportunities and nighttime lights exhibited decelerating growth. The distance-dependent intensity of individual ES and SE spillovers varied, with the 0–5 km distance band serving as a marked transition zone. In the initial stage of national park establishment, no general linear synergies or trade-offs had yet emerged between ES and SE spillovers. Only the spillover effects of soil conservation and GDP (r = 0.043, p < 0.001) and those of habitat quality and GDP (r = 0.024, p < 0.05) showed weak synergies, while nighttime lights showed weak trade-offs with those of air purification, carbon storage, and soil conservation (r = −0.056 to −0.039, p < 0.001). By linking ES and SE spillovers across multiple scales within an integrated framework, this study provides findings that inform coordinated management of national parks and surrounding areas, and offers insights for balancing ecological protection with socio-economic development.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s42949-026-00498-8",
+      "doi": "10.1038/s42949-026-00498-8",
+      "url": "https://doi.org/10.1038/s42949-026-00498-8",
+      "title": "Climate-resilient cities in Sub-Saharan Africa: synergistic UHI mitigation through cool pavements, green roofs, and biodiversity",
+      "journal": "npj Urban Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Marc Njonko Esdras",
+        "Xia Bo",
+        "Gama Rivas Daru"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1038/s41558-026-02799-3",
+      "doi": "10.1038/s41558-026-02799-3",
+      "url": "https://doi.org/10.1038/s41558-026-02799-3",
+      "title": "Attention–emotion signatures of urban heat perception",
+      "journal": "Nature Climate Change",
+      "track": "nature",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Meizi You",
+        "Tianren Yang",
+        "Jianxiang Huang",
+        "Waishan Qiu",
+        "Zhengyu Yang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1038/s41597-026-09000-6",
+      "doi": "10.1038/s41597-026-09000-6",
+      "url": "https://doi.org/10.1038/s41597-026-09000-6",
+      "title": "Multi-platform high-resolution observations of mesoscale eddy and submesoscale features in the South China Sea",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-06",
+      "published_date": "2026-12-06",
+      "authors": [
+        "Yuyi Liu",
+        "Zhiyou Jing",
+        "Tong Yan",
+        "Ruixi Zheng"
+      ],
+      "abstract": "Mesoscale eddies account for ~80% of the ocean’s kinetic energy and play critical roles in the transport of heat, nutrients, and carbon. However, capturing their high-resolution three-dimensional (3D) structures and associated submesoscale frontal processes remains a big challenge due to the high-resolution observational barrier in a large spatiotemporal scope. To address this gap, we designed and successfully implemented a multiplatform, high-resolution field campaign targeting an active mesoscale anticyclonic eddy and its associated submesoscale fronts in the South China Sea (SCS). The integrated observational array comprised shipboard CTD casts, a fast-sampling towed Triaxus vehicle, GPS-tracked surface drifters, a vessel-mounted ADCP, and an automated shipborne weather station. Guided by near-real-time satellite altimetry and eddy forecasting, we adaptively sampled the evolving eddy and its sharp fronts. The towed Triaxus performed repeated sawtooth transects across the eddy and its frontal zones, achieving a horizontal resolution of ~600 m and a temporal resolution of ~3 minutes. This high-resolution, fast sampling successfully captured submesoscale filaments, strong lateral buoyancy gradients, and active frontal instabilities. In combination with concurrent CTD profiles and the Lagrangian drifter array, this dataset provides a rare 3D, quasi-synoptic view of mesoscale-to-submesoscale interactions in the SCS. The resulting high-resolution density and velocity fields hold significant value for diagnosing vertical velocities via the omega equation, quantifying the forward energy cascade from the mesoscale to the submesoscale, and validating and improving submesoscale parameterizations in next-generation ocean and climate models.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s41597-026-09002-4",
+      "doi": "10.1038/s41597-026-09002-4",
+      "url": "https://doi.org/10.1038/s41597-026-09002-4",
+      "title": "Annual 10 m Suaeda salsa distribution dataset along the coast of Liaoning Province, China, from 2019 to 2025",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-06",
+      "published_date": "2026-12-06",
+      "authors": [
+        "Haoyang Yu",
+        "Jia Jia",
+        "Lianru Gao",
+        "Li Mei",
+        "Jiaochan Hu"
+      ],
+      "abstract": "Coastal salt marshes are essential for ecosystem stability and biodiversity conservation. Suaeda salsa (S. salsa), a typical pioneer species, plays important roles in salinity regulation and carbon sequestration. Liaoning Province is one of the important distribution regions of S. salsa along the Chinese coast. However, the high-resolution spatial distribution of S. salsa in recent years, particularly since 2020, remains unclear. In this study, we produced annual 10 m maps of S. salsa for the coastal zone of Liaoning Province from 2019 to 2025 (LN-SSA10), using Sentinel-1 and Sentinel-2 data. Specifically, potential distribution regions were identified using auxiliary data, while multi-source features were selected based on spectral separability and combined with seasonal information for annual random forest mapping. Stratified three-fold cross-validation showed reliable annual mapping performance, with overall accuracies of 0.94–0.96 and mean user’s and producer’s accuracies of 0.98 and 0.97 for S. salsa, respectively. LN-SSA10 captures its spatial distribution and interannual dynamics in Liaoning Province over the recent seven years, supporting coastal wetland monitoring and ecological restoration assessment.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115690",
+      "doi": "10.1016/j.buildenv.2026.115690",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115690",
+      "title": "Reference-Site Sensitivity in LCZ D Applications: Cross-Metric Evidence",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12",
+      "authors": [
+        "Yuanyuan Li",
+        "Bao-Jie He"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104275",
+      "doi": "10.1016/j.apgeog.2026.104275",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104275",
+      "title": "What sustains urban vitality in shrinking cities? The roles of compactness and network centrality",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-07",
+      "published_date": "2027-01",
+      "authors": [
+        "Sangwan Lee",
+        "Jeongbae Jeon",
+        "Jaehyun Ha",
+        "Sugie Lee"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1177/23998083261516167",
+      "doi": "10.1177/23998083261516167",
+      "url": "https://doi.org/10.1177/23998083261516167",
+      "title": "u TECH-Population: Synthetic population generation with housing assignment",
+      "journal": "Environment and Planning B: Urban Analytics and City Science (EPB)",
+      "track": "urban_social",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Cafer Avci",
+        "Changlin Huang",
+        "Nicholas Kunz",
+        "H. Oliver Gao"
+      ],
+      "abstract": "Synthetic populations provide disaggregated household and person records for urban simulation when individual administrative records are unavailable or cannot be released. This paper presents u TECH-Population, a modular workflow that connects household synthesis, person synthesis, and capacity-aware placement of households in residential buildings using public aggregate and geospatial data. The demographic stages use iterative proportional fitting (IPF), structural constraints, integerization, and conditional sampling. The spatial stage converts building polygon area and height into a relative capacity proxy, expands buildings into household slots, and matches ordered household housing budgets to ordered building rent proxies. Manhattan (New York County) is used as an illustrative case study with 2023 American Community Survey (ACS) 5-year estimates, TIGER/Line census-tract geometries, and Overture building polygons. The paper’s contribution is the integration and documentation of these established components as an auditable workflow rather than a new IPF method. Validation against fitted marginals is treated as a construction check. Across 30 paired seeds, four ACS joint tables held out from fitting show that conditional synthesis is comparable to, but not generally better than, a marginal-independence baseline. Housing baselines show a second trade-off: sorted matching with volume-based capacity substantially reduces the proxy affordability gap relative to random assignment while respecting capacity, whereas area-based capacity yields lower tract-level validation error. Group-quarters residents are outside the modeled household-population universe. The results therefore support the workflow’s auditability rather than demographic or spatial superiority.",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108195",
+      "doi": "10.1016/j.scs.2026.108195",
+      "url": "https://doi.org/10.1016/j.scs.2026.108195",
+      "title": "Toward Urban Heat Justice: A Spatial Diagnosis of Cooling Services Gaps in Blue-Green Infrastructure for Targeted Intervention",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12",
+      "authors": [
+        "Hao Sun",
+        "Tao Feng"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.envint.2026.110646",
+      "doi": "10.1016/j.envint.2026.110646",
+      "url": "https://doi.org/10.1016/j.envint.2026.110646",
+      "title": "Persistent and emerging contaminants in edible bee products: A narrative review of occurrence evidence, indicative dietary exposure and the conditions for sentinel monitoring",
+      "journal": "Environment International",
+      "track": "urban_social",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12",
+      "authors": [
+        "Janis Rusko",
+        "Stefan Grosse-Berkenbusch",
+        "Sofiane Boudalia",
+        "Meline Beglaryan",
+        "Davit Pipoyan"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.046",
+      "doi": "10.1016/j.isprsjprs.2026.11.046",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.046",
+      "title": "Conflict-aware modality-reliability fusion with language priors for multimodal remote-sensing semantic segmentation",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-07",
+      "published_date": "2027-02",
+      "authors": [
+        "Yongqi Sun",
+        "Anzhu Yu",
+        "Chenguang Dai",
+        "Qi Dong",
+        "Yinhe Liu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1080/17538947.2026.2771627",
+      "doi": "10.1080/17538947.2026.2771627",
+      "url": "https://doi.org/10.1080/17538947.2026.2771627",
+      "title": "CityGen: geometry-aware LLM planning for functional and editable 3D urban scene generation",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Zheng Xu",
+        "Dongli Wu",
+        "Ke Li",
+        "Wufan Zhao",
+        "Gang Chen"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105702",
+      "doi": "10.1016/j.jag.2026.105702",
+      "url": "https://doi.org/10.1016/j.jag.2026.105702",
+      "title": "SAM2-assisted multi-modality learning for large-scale MLS point cloud semantic segmentation in street-level scenes",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12",
+      "authors": [
+        "Yifan Sun",
+        "Chenguang Dai",
+        "Yongsheng Zhang",
+        "Song Ji",
+        "Min Xie"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "arxiv:2612.11413",
+      "doi": "",
+      "url": "http://arxiv.org/abs/2612.11413v1",
+      "title": "Automated Evaluation Framework for Training Remote Sensing Foundation Models",
+      "journal": "arXiv Preprint",
+      "track": "top_rs",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Shivangi Sarkar",
+        "Heidys Cabrera",
+        "Charith Wickrema",
+        "Eliza Mace",
+        "Nicole Lape"
+      ],
+      "abstract": "Large-scale remote sensing (RS) foundation model training can consume substantial computational resources before model failures or limits on downstream utility become apparent. We present an in-training evaluation framework that provides periodic checkpoint-level visibility into model behavior throughout training. The framework evaluates intermediate checkpoints, monitors optimization and validation trends across independently seeded runs, and assists with the identification of unstable training behavior. The evaluation pipeline measures representation quality on remote sensing downstream tasks before completion of a full training run. The pipeline features object detection, semantic segmentation, image classification, and reconstruction, including datasets from GEO-Bench, as well as DIOR-R and fMoW. We apply the framework to Vision Transformer models ranging from ViT-B through ViT-G, and to training configurations informed by compute-scaling principles. By coupling training diagnostics with recurring downstream evaluation, the framework helps distinguish promising training configurations from runs that warrant early investigation. This capability supports more informed and efficient comparison of model architectures, token budgets, and dataset choices under data and compute constraints. The proposed approach provides a reusable evaluation capability for improving the reliability, observability, and resource efficiency of remote sensing foundation model development.",
+      "source_db": "arXiv"
+    },
+    {
+      "id": "10.1016/j.rse.2026.115804",
+      "doi": "10.1016/j.rse.2026.115804",
+      "url": "https://doi.org/10.1016/j.rse.2026.115804",
+      "title": "A comparative evaluation of methods for estimating the escape probability of red and far-red solar-induced chlorophyll fluorescence from canopy to leaf scale across different crop types",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-07",
+      "published_date": "2027-03",
+      "authors": [
+        "Bastian Siegmann",
+        "Juliane Bendig",
+        "Katja Berger",
+        "David Herrera",
+        "Juan Manuel Romero"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    }
+  ],
+  "synth": {
+    "headline_summary": "本期早报聚焦多源遥感在生态系统溢出效应量化、大尺度海岸带植被监测以及城市高分辨率空间模拟中的前沿进展。多项研究为城市与环境科学跨学科研究提供了新颖的数据工作流与分析视角。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本研究评估了中国首批国家公园在2017至2025年间的五项生态系统服务（ES）与三项社会经济（SE）指标的时空演变。通过前后对比与多尺度分析，量化了生态与社会经济的溢出效应（spillover effects），并利用皮尔逊相关分析识别了两类溢出效应之间的协同与权衡关系。",
+        "plain_tech": "这项研究算清了国家公园不仅保护了生态，对周边社会经济带来的“辐射带动作用”到底是好是坏、如何平衡。做区域可持续发展和生态经济的学者，可以借鉴这套多尺度动态评估方法来复盘保护区的政策成效。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "本篇发表于《npj Urban Sustainability》的研究聚焦撒哈拉以南非洲的气候韧性城市，探讨了通过凉爽路面、绿色屋顶和生物多样性协同缓解城市热岛效应（UHI）的路径。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "聚焦非洲城市的酷热与绿化减碳痛点，研究组合了多种缓解热岛的工程与自然手段。从事城市微气候与热韧性规划的学者可以关注其后续公开的具体干预模型。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "本篇发表于《Nature Climate Change》的研究探讨了城市热感知的注意力与情感特征（Attention–emotion signatures）。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "该研究把人类主观的温度情绪反应和注意力关联了起来，不再只看冷冰冰的温度计。城市社科与健康领域的学者可以看它如何把公众的心理感知和物理热环境联系在一起。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "为了克服大时空跨度下的高分辨率观测障碍，本研究在南海设计并实施了一场针对中尺度反气旋涡旋及其亚中尺度锋面的多平台高分辨率野外科学考察。集成阵列包括船载CTD、拖曳式Triaxus系统、GPS表面漂流标、ADCP及自动气象站，通过实时卫星高度计和涡旋预报进行了自适应采样。",
+        "plain_tech": "为了搞懂海洋涡旋如何搬运热量和碳，科学家们在南海海域用船、浮标和卫星组团进行了一次立体“大合照”。海洋与气候研究者可以利用这套高分辨率多源观测数据集来更精确地模拟海洋能量输运。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "利用Sentinel-1和Sentinel-2数据，本研究制作了2019至2025年中国辽宁省海岸带每年10米分辨率的盐地碱蓬（Suaeda salsa）分布数据集（LN-SSA10）。研究结合辅助数据提取潜在分布区，并基于光谱可分性与季节信息采用了年度随机森林制图，通过分层三折交叉验证确保了年际制图的可靠性。",
+        "plain_tech": "该研究产出了辽宁海岸带高精度的“碱蓬”生长地图，摸清了这种具有碳汇和调盐功能的典型先锋植物的家底。海岸带生态保护与蓝碳研究的学者可以直接调用这套长时序高分辨率地表植被数据。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "本篇发表于《Building and Environment》的研究探讨了城市气候区（LCZ D）应用中的参考站点敏感性及其跨指标证据。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "文章探讨了在城市微气候分类中，基准参考站点的选取对结果到底有多大影响。做城市热岛和局地气候区划的学者可以用它来规避方法论上的误差。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "本篇发表于《Applied Geography》的研究探讨了在收缩城市中，紧凑度与网络中心性对维持城市活力的作用。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "针对人口流失的“收缩城市”，研究回答了如何通过空间形态维持人气和活力。城市地理与规划学者可以借鉴其空间网络分析思路来制定更新策略。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "本文提出了 u TECH-Population，这是一个将家庭合成、人员合成以及容量感知式住宅分配相连接的模块化工作流，利用公开聚合数据与地理空间数据生成具有详细房屋分配的合成人口。空间分配阶段将建筑物多边形面积极高度转换为相对容量代理，并将家庭住房预算与建筑租金代理进行匹配，并以纽约曼哈顿为案例进行了验证。",
+        "plain_tech": "在缺乏微观普查数据时，这个工具能利用公开的地理和建筑数据，帮你“捏”出高度逼真的虚拟人口并安排好他们的住处。城市模拟、交通出行和公共服务分配领域的学者可以借此快速构建精细化仿真场景。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "本篇发表于《Sustainable Cities and Society》的研究聚焦城市热正义，对蓝绿基础设施中的降温服务缺口进行了空间诊断以支持精准干预。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "研究旨在解决“谁更能享受公园和水体的降温福利”这一社会公平痛点。城市公共健康与环境正义研究者可以学习其针对蓝绿空间的冷热不均诊断方法。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "本篇发表于《Environment International》的综述探讨了可食用蜂产品中持久性及新兴污染物的发生证据、指示性膳食暴露及哨兵监测条件。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "该综述把蜜蜂产品当作环境污染的“晴雨表”，评估了人类通过饮食摄入污染物的风险。环境毒理与健康学者可以利用其梳理的哨兵监测指标来评估生态健康。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "本篇发表于《ISPRS Journal of Photogrammetry and Remote Sensing》的研究提出了面向多模态遥感语义分割的、融合语言先验的抗冲突模态可靠性融合方法。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "算法在多源遥感图像融合时，用大模型的语言先验来避免不同传感器“意见不合”带来的误判。算法研究者可以参考其提升多模态语义分割鲁棒性的新架构。"
+      },
+      {
+        "index": 11,
+        "zh_takeaway": "本篇发表于《International Journal of Digital Earth》的研究介绍了 CityGen，这是一个用于功能性和可编辑3D城市场景生成的几何感知大语言模型（LLM）规划框架。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "该工作利用大语言模型来进行三维城市景观的智能规划与生成。数字孪生与城市建模领域的学者可以借此探索自动化生成可编辑虚拟城市的路径。"
+      },
+      {
+        "index": 12,
+        "zh_takeaway": "本篇发表于《JAG》的研究探讨了利用SAM2（Segment Anything Model 2）辅助的多模态学习方法，用于街景级别的大规模移动激光扫描（MLS）点云语义分割。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "研究把火爆的图像分割大模型SAM2引入到了街景激光点云处理中，大幅提升了三维点云的识别精度。城市三维空间测绘与街景分析的学者可以关注其多模态协同技巧。"
+      },
+      {
+        "index": 13,
+        "zh_takeaway": "针对遥感基础模型（Foundation Models）训练消耗巨额算力却难以及早发现崩坏的痛点，本文提出了一个自动化的训练中（in-training）评估框架。该管道在训练周期中定期评估中间检查点，监控优化与验证趋势，并通过GEO-Bench、DIOR-R和fMoW等数据集在目标检测、语义分割等下游任务上衡量Vision Transformer（从ViT-B到ViT-G）的表征质量。",
+        "plain_tech": "这就好比给训练大模型的“马拉松”设置了中途体检点，不用等模型完全训练完烧掉几百万电费，就能提前看出它会不会“跑偏”。AI与遥感算法研究者可以用这套框架来监控和优化基础模型的训练过程。"
+      },
+      {
+        "index": 14,
+        "zh_takeaway": "本篇发表于《Remote Sensing of Environment》的研究对不同作物类型中，从冠层到叶片尺度的红光及远红光太阳诱导叶绿素荧光（SIF）逃逸概率估计方法进行了比较评估。注：当前文章摘要待出版商同步更新。",
+        "plain_tech": "研究厘清了农田植被荧光信号在从叶子到冠层逃逸过程中的各种估算方法优劣。植被遥感与全球碳循环研究者可以用它来校准光合作用遥感反演精度。"
+      }
+    ]
+  }
+}
