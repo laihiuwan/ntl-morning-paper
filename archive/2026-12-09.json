@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-09",
+  "papers": [
+    {
+      "id": "10.1186/s12983-026-00641-2",
+      "doi": "10.1186/s12983-026-00641-2",
+      "url": "https://doi.org/10.1186/s12983-026-00641-2",
+      "title": "Light levels reconfigure species-specific instinctive responses to threat and prey",
+      "journal": "Frontiers in Zoology",
+      "track": "ntl",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Katja Reinhard",
+        "Rani Vastenavondt",
+        "Benjamin Crevits",
+        "Sybren De Boever",
+        "Po‐Yu Liao"
+      ],
+      "abstract": "Background Ambient illumination varies dramatically across natural environments and provides contextual information about risk and opportunity. Most small rodents are primarily active during dark nights, but they also forage during the hours of dawn and dusk and are exposed to artificial light at night. Hence, they encounter a broad range of ambient light levels depending on time of day, their habitat, the weather, and the time of year. How environmental light levels shape innate behavioral decisions remains unclear. Results To test whether luminance alters the balance between defensive and spontaneous exploratory behaviors, we compared approach and avoidance responses in three rodent species (Mus musculus, Peromyscus maniculatus, and Peromyscus polionotus) under daylight- and moonlight-like conditions. Dim light uniformly amplified defensive responses to looming threats, resulting in earlier and more vigorous escapes across species. In contrast, responses to non-threatening visual cues diverged: Mus musculus and Peromyscus polionotus exhibited increased stimulus-evoked escape in dim light, whereas Peromyscus maniculatus showed higher speed during pre-stimulus exploratory behavior. Although luminance altered exploratory behavior, these changes predicted stimulus-evoked behavior in only one species. Conclusions These results demonstrate that innate behaviors are not rigid but can be adaptively modulated by ambient light conditions, and that these light-dependent modulations cannot be explained solely by general arousal. In conclusion, we find that ambient light reweights innate action policies by modifying species-specific behavioral preferences rather than uniformly scaling motor output.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.65582/rrs.2026.020",
+      "doi": "10.65582/rrs.2026.020",
+      "url": "https://doi.org/10.65582/rrs.2026.020",
+      "title": "Spatiotemporal Dynamics and Future Trajectories of Nocturnal Photic Encroachment in Urban Aquatic Ecosystems: A Panel Econometric Study of Colombo, Sri Lanka",
+      "journal": "Research and Reviews in Sustainability",
+      "track": "ntl",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Avindu Liyanage",
+        "A. H. D Athukorala",
+        "H.K.C Perera",
+        "D.M.A.S Dissanayaka",
+        "M.D.C Kulathunga"
+      ],
+      "abstract": "Artificial light at night (ALAN) is increasingly impacting freshwater ecosystems in tropical coastal cities, but city-wide remote sensing-based assessments often mask the localized impact of ALAN along each shoreline. The study examines (1) spatiotemporal dynamics (2015-2025); (2) exploratory trajectories (2026-2030); and (3) spectral water quality associations of nocturnal photic encroachment in 79 urban freshwater locations (81 polygon segments, each representing a separate spatiotemporal sample year; N=891 balanced polygon-segments-year observations) in Colombo District, Sri Lanka. Added non-parametric Mann–Kendall trend tests with Benjamini–Hochberg false discovery rate (BH-FDR) correction, ARIMA (1,1,0) time-series forecasting, and entity fixed-effects panel regressions (PanelOLS) between the Normalized Difference Turbidity Index (NDTI) and direct water-surface radiance (ALAN water), 100 m riparian buffer radiance (ALANbuf100m), and the Normalized Difference Built-Up Index (NDBI). When the data were analyzed in a disaggregated manner, the radiance increased significantly (p -2sr-1yr-1. City-wide mean radiance declined to a trough of 5.84 nW cm -2sr -1 in 2023 before surging to 8.77 nWcm -2 sr -1 in 2025; an exploratory ARIMA (1,1,0) projection indicates a central trajectory approaching 10.5nW cm -2 sr -1 by 2030, though wide 95% prediction intervals (5.8 -15.2 nW cm-2sr-1underscore substantial post-2023 volatility. While unadjusted inference suggested joint significance (F (3,809) = 8.5524, p 2within = 0.0307; R2overall = 0.2744), indicating no statistically robust association between annual ALAN fluctuations and spectral turbidity in the short run. Results of this work have shown that urban light metrics fail to capture the brightening of the littoral zone at the site-level and that targeted, site-specific, lighting governance can be implemented in addition to catchment-level sediment management.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1080/13504851.2026.2774393",
+      "doi": "10.1080/13504851.2026.2774393",
+      "url": "https://doi.org/10.1080/13504851.2026.2774393",
+      "title": "Political connections, industrial land pricing, and utilization eﬃciency: evidence from Chinese cities",
+      "journal": "Applied Economics Letters",
+      "track": "ntl",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Qi Li"
+      ],
+      "abstract": "This paper examines how political connections among local officials shape industrial land leasing strategies and subsequent land-use efficiency. Using a comprehensive dataset of Chinese land transactions (2007–2019) and exploiting provincial leader reshuffles as exogenous variations, we find that municipal secretaries with political ties to provincial leaders set aggregate industrial land transfer prices approximately 4% lower than their unconnected peers. Micro-level parcel estimations and an event study confirm parallel pre-trends and reveal a persistent discount of 3.5% on industrial parcels. However, this aggressive investment-promotion strategy does not translate into high-quality development. Utilizing an instrumental variable (IV/2SLS) approach with night-time light data, we document that these politically motivated price discounts directly cause a significant and persistent drop in post-transfer land development intensity. Mechanism analyses suggest connected officials disproportionately attract administrative monopolies and heavy-polluting firms, leading to speculative land hoarding. These results highlight a critical trade-off between politically driven short-term investment attraction and slower post-transfer economic development.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "https://openalex.org/w7248243641",
+      "doi": "",
+      "url": "https://openalex.org/W7248243641",
+      "title": "NIGHTTIME LIGHT POLLUTION AND SLEEP QUALITY AMONG UNIVERSITY STUDENTS",
+      "journal": "HSR (London)",
+      "track": "ntl",
+      "created_date": "2026-12-06",
+      "published_date": "2026-12-06",
+      "authors": [
+        "Quchqarova Raykhona Rustam kizi"
+      ],
+      "abstract": "This article examines artificial light at night and student sleep quality from environmental and physiological perspectives. A narrative review of international research and Uzbek legal documents on sanitation and environmental protection was conducted. Light intensity, spectrum, timing and duration were identified as relevant exposure characteristics. Recommendations address outdoor lighting in student residences and evening screen habits.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.3390/rs18234215",
+      "doi": "10.3390/rs18234215",
+      "url": "https://doi.org/10.3390/rs18234215",
+      "title": "From Coast to Outback: Spatial Disparities and Drivers of Nighttime-Light Intensity Across All Australian Towns",
+      "journal": "Remote Sensing",
+      "track": "ntl",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12-05",
+      "authors": [
+        "Zhou Zhou",
+        "Noam Levin"
+      ],
+      "abstract": "Australia is a high-income country with relatively low nighttime brightness, yet the drivers of its spatial variation in nighttime lighting remain poorly understood. This study analyzed nighttime light intensity across 3475 Australian towns using VIIRS/DNB data (~500 m) and a finer-scale assessment of 363 towns in Southeast Queensland (SEQ) using SDGSAT-1 imagery (~40 m). Ordinary least squares regression was employed to evaluate the influence of socio-economic, urban form, infrastructure, and environmental factors on average radiance and radiance per capita. At the national scale, average radiance was strongly explained by remoteness, vegetation cover, built-up structure, and road density (adjusted R2 = 0.710), whereas radiance per capita was primarily associated with non-residential land use and population density (adjusted R2 = 0.347). In the SEQ regional analysis, higher-resolution SDGSAT-1 data improved model performance (adjusted R2 = 0.837 for average radiance; 0.601 for radiance per capita) and highlighted the importance of streetlight density and proximity to urban centers. Analysis of 935 towns further revealed that local light pollution policy coverage had only a weak association with observed radiance. The findings provide new empirical evidence for understanding underlit areas and offer suggestions for assessing more targeted light pollution policies in high-income but spatially uneven contexts.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1002/1545-5017.70927",
+      "doi": "10.1002/1545-5017.70927",
+      "url": "https://doi.org/10.1002/1545-5017.70927",
+      "title": "Sleep Disruptors in the Pediatric Onco-Critical Care Unit: A Quality Improvement Project",
+      "journal": "Pediatric blood & cancer",
+      "track": "ntl",
+      "created_date": "2026 Dec 8",
+      "published_date": "2026 Dec 8",
+      "authors": [
+        "Maccarrone AG",
+        "Mandrell BN",
+        "Saokar K",
+        "Russell K",
+        "Baker A"
+      ],
+      "abstract": "",
+      "source_db": "PubMed"
+    },
+    {
+      "id": "10.1038/s41597-026-08767-y",
+      "doi": "10.1038/s41597-026-08767-y",
+      "url": "https://doi.org/10.1038/s41597-026-08767-y",
+      "title": "China Annual Marine Aquaculture Facility Dataset from 2019 to 2025",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Fangxiong Wang",
+        "Tianjiao Zhang",
+        "Yingzi Hou",
+        "Haomiao Yu",
+        "Xinyue Hu"
+      ],
+      "abstract": "Marine aquaculture facilities are widely distributed along the Chinese coast, yet continuous annual spatial datasets distinguishing facility types remain limited. Here, we present CAMAF-2019-2025, a 10 m annual vector dataset of sea-surface-visible floating marine aquaculture facilities from 2019 to 2025. The dataset distinguishes northern rafts, cages, and southern rafts. Annual February composites of Sentinel-1 SAR and Sentinel-2 optical imagery were used to construct six-channel inputs for a TransUNet semantic segmentation model. The resulting classification maps were refined through coastline masking, connected-component filtering, hole filling, morphological closing, and vectorization. Year-wise validation using 4,000 visually interpreted reference points per year yielded overall accuracies of 88.18 -94.53% and Kappa coefficients of 0.84-0.93. Additional object-based geometric validation of 120 polygons achieved a mean intersection-over-union of 0.71. CAMAF-2019-2025 represents facility distributions under a consistent February observation window rather than annual maximum or mean extents, providing spatial data for coastal resource management, marine spatial planning, and interannual comparisons.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s41597-026-08879-5",
+      "doi": "10.1038/s41597-026-08879-5",
+      "url": "https://doi.org/10.1038/s41597-026-08879-5",
+      "title": "East Asian offshore wind turbine dataset",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Fangxiong Wang",
+        "Xinyue HU",
+        "Yingzi Hou",
+        "Binyuan Xi",
+        "Shuai Zhang"
+      ],
+      "abstract": "Existing offshore wind turbine (OWT) datasets for East Asia remain limited by outdated records and incomplete spatial coverage, particularly in the waters surrounding South Korea and Japan. Here, we present the East Asia Offshore Wind Turbine Dataset (EA-OWT), which provides cumulative annual presence records from 2019 to 2025, with the 2025 release updated through September. The dataset was generated using Sentinel-2 optical imagery, a YOLOv5-based detection framework, temporal consistency checks, and post-processing procedures. The recorded year indicates first consistent appearance in the available imagery rather than verified installation or commissioning. As of September 2025, EA-OWT contains 7,919 turbine locations, together with country and, where available, key physical attributes including turbine model, rated capacity, and rotor diameter compiled from multiple data sources. Evaluation against independently interpreted reference turbines showed high agreement between the released dataset and 2,781 manually interpreted reference turbines in 30 validation cells, with Precision (correctness) and Recall (completeness) both reaching 99.96% under a 200-m one-to-one matching criterion. EA-OWT provides annual georeferenced turbine records that can support analyses of offshore wind development, marine spatial planning, and related environmental assessment in East Asian waters.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s41597-026-09006-0",
+      "doi": "10.1038/s41597-026-09006-0",
+      "url": "https://doi.org/10.1038/s41597-026-09006-0",
+      "title": "Soybean Harvest Quality Hyperspectral Image Dataset(SHQ-HSI)",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12-05",
+      "authors": [
+        "Zhichang CHANG",
+        "Cheng Gong",
+        "Man Chen",
+        "Tengxiang Yang",
+        "Chengqian Jin"
+      ],
+      "abstract": "The material discharged after mechanized soybean harvesting consists of a mixture of intact seeds, broken seeds, and impurities. Accurate identification of these three components is fundamental to harvest-quality assessment and to calculating the broken-seed rate and impurity content. However, similarities in appearance among different categories substantially constrain harvest-quality assessment. Hyperspectral imaging (HSI) provides additional spectral information that can help distinguish objects with similar appearances. Nevertheless, publicly available datasets that jointly associate hyperspectral data, RGB images, derived images, and pixel-level annotations remain scarce. This study presents the SHQ-HSI dataset, comprising 200 hyperspectral image cubes (377.2–1019.79 nm, 300 bands) of Zheng 1311 soybean harvest samples collected in Suixi County, Anhui Province, China, in October 2024. For each cube, a spatially corresponding RGB image and three feature-wavelength images were derived, and pixel-level annotation masks were provided for intact seeds, broken seeds, and impurities. The same set of annotations is shared across all image modalities. The dataset also contains 1,800 ROI-averaged spectra. The feature-wavelength images were constructed using the top three wavelengths selected by the Successive Projections Algorithm (SPA), Competitive Adaptive Reweighted Sampling (CARS), and Genetic Algorithm–Explainable Artificial Intelligence (GA-XAI), respectively, and can be directly used as inputs to conventional three-channel image models. Technical validation focused on checking the integrity and completeness of the hyperspectral data, the consistency of ROI spectral records, the quality of pixel-level annotations, and the correspondence and readability of the released files. The data cover only one cultivar, production region, and harvest season; their applicability under other conditions requires further validation.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s43247-026-04264-7",
+      "doi": "10.1038/s43247-026-04264-7",
+      "url": "https://doi.org/10.1038/s43247-026-04264-7",
+      "title": "Ecosystem carbon mapping reduces global land use change flux estimates",
+      "journal": "Communications Earth & Environment",
+      "track": "nature",
+      "created_date": "2026-12-05",
+      "published_date": "2026-12-05",
+      "authors": [
+        "Raphael Ganzenmüller",
+        "Wolfgang A. Obermeier",
+        "Julia Pongratz"
+      ],
+      "abstract": "Terrestrial carbon stocks are a central component of the global carbon cycle. However, the spatial heterogeneity of vegetation and soil organic carbon introduces major uncertainty into common methods for estimating land-use change carbon fluxes (f LUC). To address this limitation, we develop maps of potential vegetation and soil organic carbon densities for ten ecosystem types by combining machine learning with semi-empirical observations and simulations from Dynamic Global Vegetation Models. Unlike commonly used default carbon values, these maps capture the heterogeneity of carbon densities within ecosystem types. Integrating the spatially explicit carbon data into the bookkeeping model BLUE, we find that global f LUC estimates are 4–14% lower than estimates relying on literature-derived default values during 1960–2023. Regional differences exceed 20% in more than one third of IPCC regions, showing that apparent agreement at the global scale can mask substantial regional differences. These findings highlight the importance of spatially explicit carbon density data for national greenhouse gas reporting, regional carbon cycle assessments, and estimates of land-based mitigation potentials.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115700",
+      "doi": "10.1016/j.buildenv.2026.115700",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115700",
+      "title": "Local differences between land surface temperature and near-surface air temperature: Evidence based on UAV-based measurements and numerical simulation",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12",
+      "authors": [
+        "Xuecheng Fu",
+        "Bao-Jie He"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1080/13658816.2026.2772035",
+      "doi": "10.1080/13658816.2026.2772035",
+      "url": "https://doi.org/10.1080/13658816.2026.2772035",
+      "title": "Self-supervised urban parcel representation considering multi-semantic feature fusion of POIs",
+      "journal": "International Journal of Geographical Information Science (IJGIS)",
+      "track": "urban_social",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "authors": [
+        "Guicheng Li",
+        "Yao Yao",
+        "Zhihui Hu",
+        "Qia Zhu",
+        "Kunkun Zhu"
+      ],
+      "abstract": "Precise parcel representation is essential for urban planning, resource allocation, and socioeconomic forecasting. Relying on single semantic features and annotated data limits both the quality and generalizability of parcel representations in most existing POI-based methods. This study proposes PMSF-PR, a self-supervised parcel representation learning method that incorporates multi-semantic POI feature fusion. PMSF-PR integrates POI geographic semantics, hierarchical category semantics, and textual features derived from a large language model (LLM) through a multi-semantic feature fusion mechanism that captures geographic heterogeneity. Trained via self-supervised contrastive learning without using labeled data, PMSF-PR enables large-scale parcel representation across China. In the parcel retrieval task, we built an efficient vector database and accurately identified parcels with similar functional attributes. Quantitative evaluations on three downstream tasks show that PMSF-PR outperforms single semantic baselines, improving land use classification accuracy by 3.30%–8.83%, and increasing Pearson’s R by 28.37%–46.31% for GDP estimation and 4.00%–5.58% for population density estimation. Ablation experiments further validate the effectiveness of geographic heterogeneity modeling and the integration of multiple semantic features. This study provides a scalable and label-free parcel representation method for urban spatial analysis, with promising applications in smart city development and socioeconomic forecasting.",
+      "source_db": "CrossRef",
+      "topic": "Geographic Information Systems Studies"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108191",
+      "doi": "10.1016/j.scs.2026.108191",
+      "url": "https://doi.org/10.1016/j.scs.2026.108191",
+      "title": "Is greener always better? 3D landscape thresholds linked to favorable cooling–air-quality spatial associations in urban forest parks",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-06",
+      "published_date": "2026-12",
+      "authors": [
+        "Saixin Cao",
+        "Lingli Peng",
+        "Yinghui Huang",
+        "Xi Shu",
+        "Kai Li"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation"
+    },
+    {
+      "id": "10.1080/17538947.2026.2763207",
+      "doi": "10.1080/17538947.2026.2763207",
+      "url": "https://doi.org/10.1080/17538947.2026.2763207",
+      "title": "Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12-08",
+      "authors": [
+        "Zhaoxiang Cao",
+        "Yuchun Huang",
+        "Yibo Zhou",
+        "Ming Zhao",
+        "Peng Zhou"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105698",
+      "doi": "10.1016/j.jag.2026.105698",
+      "url": "https://doi.org/10.1016/j.jag.2026.105698",
+      "title": "From classification to quantification: Mapping the extent, percent cover and biomass of intertidal seagrass meadows in the Wadden Sea with Sentinel-2",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-07",
+      "published_date": "2026-12",
+      "authors": [
+        "Eike M. Schütt",
+        "Marcel König",
+        "Tobias Dolch",
+        "Seyieleno C. Seleyi",
+        "Kerstin Stelzer"
+      ],
+      "abstract": "Intertidal seagrass meadows are valuable but vulnerable ecosystems contributing to biodiversity, primary production and sediment stabilisation. In the Wadden Sea, the largest intertidal seagrass area in Europe, seagrass meadows are closely monitored following large eutrophication-driven losses during the 1970s and 80s. This monitoring generally focuses on field surveys of seagrass extent and percent cover along transects, while spatially coherent assessments of meadow condition are generally lacking. To address this gap, we develop a hierarchical framework to map seagrass extent, percent cover and aboveground biomass (AGB) using Sentinel-2 satellite imagery. Our classification model relies on the characteristic phenology and spectral properties of seagrass to accurately distinguish it from other intertidal habitats, showing strong agreement with in-situ observations (Balanced Accuracy 0.88, Macro F 1 -score 0.87). Building on our classification, we calibrate empirical models to estimate percent cover and AGB using field data. The cover model demonstrates temporal and spatial transferability across the Wadden Sea. Our AGB model provides a first region-wide baseline estimate of approximately 16,000 ± 6,000 t DW, with more than 90% concentrated in the North Frisian Wadden Sea. Our results demonstrate the potential of routinely available Sentinel-2 data to complement field-based monitoring through scalable, spatially comprehensive assessments of seagrass extent and condition. Therefore, we propose integrating the spatial coverage of satellite data with the ecological detail of field surveys to provide a more comprehensive basis for seagrass monitoring across the Wadden Sea.",
+      "source_db": "CrossRef",
+      "topic": "Marine and coastal plant biology",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105698"
+    },
+    {
+      "id": "10.1016/j.rse.2026.115823",
+      "doi": "10.1016/j.rse.2026.115823",
+      "url": "https://doi.org/10.1016/j.rse.2026.115823",
+      "title": "Local-scale bias in global products of forest aboveground biomass related to structural diversity and stand density",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-08",
+      "published_date": "2027-03",
+      "authors": [
+        "Dingjin Chu",
+        "Haoxuan Yang",
+        "Jennifer Costanza",
+        "Jia Yang",
+        "Bryan Murray"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105715",
+      "doi": "10.1016/j.jag.2026.105715",
+      "url": "https://doi.org/10.1016/j.jag.2026.105715",
+      "title": "SOLAR: Shared low-rank adaptation of SAM2 for optical–SAR semantic segmentation",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12",
+      "authors": [
+        "Chenyang Zhu",
+        "Mingjie Li",
+        "Jierui Wang",
+        "Weina Zhang",
+        "Xiangli Nie"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.srs.2026.100561",
+      "doi": "10.1016/j.srs.2026.100561",
+      "url": "https://doi.org/10.1016/j.srs.2026.100561",
+      "title": "Direct Estimation of Forest Fuel Parameters Using Spaceborne and Airborne LiDAR: Canopy Height, Cover, Base Height, and Bulk Density",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12",
+      "authors": [
+        "Pegah Mohammadpour",
+        "Domingos Xavier Viegas",
+        "Alcides Pereira",
+        "Emilio Chuvieco"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    }
+  ],
+  "synth": {
+    "headline_summary": "本期夜光与城市遥感早报聚焦夜间灯光在微观生态、城市水体及宏观经济中的交叉应用，同时多源遥感与AI大模型融合的最新进展也为精细化自然资源监测提供了强有力的新工具。广大学者可重点关注夜光数据与经济面板模型的结合，以及多模态语义在城市空间解析中的突破。",
+    "lead_index": 2,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本研究探讨了自然环境与人工夜间光照（ALAN）对小型啮齿动物本能防御与探索行为的影响。通过对比不同光照条件下的动物反应，发现微弱光线会一致性地放大啮齿类对威胁的防御反应。这为理解夜间光污染对野生动物行为学的影响提供了基础实验证据。",
+        "plain_tech": "【非硬核白话拆解】这项研究用大白话讲了“路灯和月光会把小动物吓成啥样”。做生态与环境健康的学者可以用它来评估夜间照明对城市周边野生动物栖息行为的潜在扰动。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "研究利用面板计量经济学和遥感手段，评估了斯里兰卡科伦坡地区2015至2025年间城市水体周边的夜间光照侵占（ALAN）时空动态，并预测了未来轨迹。结合时间序列分析与面板回归，揭示了直接水面夜间辐射与水质浑浊度指数（NDTI）之间的关联。这为热带沿海城市的夜间光污染与水生态治理提供了定量框架。",
+        "plain_tech": "【非硬核白话拆解】它主要搞清楚了城市水体周围的“夜明珠效应”对水质有没有坏影响。城市生态与水文研究者可以直接借鉴这套“遥感水面夜光+面板回归”的组合拳来监测城市水生态健康。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "该论文利用中国土地交易数据与官员晋升调整的准自然实验，探讨了地方官员政治关联对工业地价及利用效率的影响。结合夜间灯光（NTL）数据作为工具变量与因果识别，研究发现政治关联导致的土地降价未能转化为高质量发展，反而导致夜间灯光所表征的经济产出效率出现显著且持续的下降。",
+        "plain_tech": "【非硬核白话拆解】文章揭示了“熟人打折卖地”不一定能换来真繁荣，并巧妙利用夜光数据来客观检验地方工业用地的实际产出效益。搞区域经济和城市政策评估的学者可以重点参考这种用夜光数据评估政策绩效的计量思路。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "本文从环境与生理学视角，综述了人工夜间光污染对大学生睡眠质量的影响。通过梳理国际研究与乌兹别克斯坦相关法规，文章指出了光照强度、光谱、时间和持续时间等关键暴露特征，并对学生宿舍的户外照明及晚间屏幕使用习惯提出了建议。",
+        "plain_tech": "【非硬核白话拆解】这是一篇关于夜间光污染如何影响年轻人睡眠的综述。健康地理与公共卫生学者可以从中获取关于光照暴露特征的细分维度，用于开展个体健康问卷设计。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "本研究利用VIIRS/DNB（约500米）与SDGSAT-1（约40米）高分辨率夜光影像，分析了澳大利亚3475个城镇的夜间灯光强度空间差异及驱动因素。研究表明，国家尺度的平均辐射亮度主要受偏远度、植被覆盖和道路密度驱动，而人均亮度则与非住宅用地和人口密度密切相关。",
+        "plain_tech": "【非硬核白话拆解】研究摸清了澳大利亚各个小镇晚上有多亮、是什么在决定它们的亮度和人均耗光。城市地理学者可以借鉴其多尺度（从国家到区域）对比分析夜光驱动力的技术路线。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "该条目为儿科肿瘤重症监护室中睡眠干扰因素的质量改进项目，摘要暂缺，待出版商同步发布完整研究细节。",
+        "plain_tech": "【非硬核白话拆解】这是一篇关于重症病房睡眠干扰的医疗质量改进短讯，具体临床数据和技术路线待后续发布。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "本研究发布了中国2019-2025年海岸带海面可见浮动海水养殖设施年度10米矢量数据集（CAMAF-2019-2025）。研究结合Sentinel-1 SAR与Sentinel-2光学影像构建六通道输入，利用TransUNet语义 segmentation 模型进行提取，并经多重后处理与验证，实现了较高的总体分类精度。",
+        "plain_tech": "【非硬核白话拆解】它给中国沿海的养殖网箱和筏架做了一本逐年更新的高精度“户口簿”。从事海洋经济、海岸带遥感和生态保护的学者可直接调用这套长时间序列矢量数据。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "本文发布了东亚海上风电场数据集（EA-OWT），提供2019年至2025年9月的累积年度存在记录。数据集基于Sentinel-2光学影像与YOLOv5检测框架生成，涵盖了韩国和日本等水域，并记录了机型、额定容量及叶轮直径等物理属性。",
+        "plain_tech": "【非硬核白话拆解】这项工作填补了东亚尤其是日韩近海风电场空间记录的空白。能源地理与环境影响评估学者可以利用它来追踪海上清洁能源的发展格局。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "针对大豆机械收获后混有完整种子、破损种子和杂质且外观相似难以区分的痛点，本研究构建了包含200个高光谱图像立方体的SHQ-HSI数据集。该数据集覆盖377.2–1019.79 nm波段并带有像素级标注，为基于高光谱的收获质量评估提供了基础数据支撑。",
+        "plain_tech": "【非硬核白话拆解】它为分拣破损大豆和杂质提供了一套带有光谱精细信息的标准数据集。农业遥感与智能装备研发人员可以用它来训练更精准的品质识别模型。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "该研究通过将机器学习与动态全球植被模型模拟相结合，绘制了十种生态系统的潜在植被和土壤有机碳密度空间显式地图。将其整合进碳平衡模型（BLUE）后发现，1960–2023年全球土地利用变化碳通量（fLUC）估计值较传统默认值低4-14%，且超三分之一的IPCC区域差异显著。",
+        "plain_tech": "【非硬核白话拆解】研究修正了过去因为碳密度“一刀切”导致的碳排放估算偏差。从事全球碳循环和陆地生态系统建模的学者可以利用这些更具空间异质性的碳密度图来更新碳账本。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "本研究基于无人机实测与数值模拟，探讨了地表温度与近地表气温在局地尺度上的差异，摘要文本暂缺，待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】文章探讨了“地表热”和“空气热”在微观上的温差规律，城市微气候与热岛效应研究者可关注其无人机模拟方法。"
+      },
+      {
+        "index": 11,
+        "zh_takeaway": "本研究提出了基于多语义兴趣点（POI）特征融合的自监督城市地块表征学习方法（PMSF-PR）。该方法通过多语义融合机制整合了地理语义、层级类别语义和大语言模型（LLM）提取的文本特征，在无需人工标签的情况下实现了中国大范围的自监督地块表征与高效检索。",
+        "plain_tech": "【非硬核白话拆解】它把POI数据和ChatGPT这类大语言模型的文字理解能力结合起来，不用人工打标签就能把城市地块自动分类和检索。城市规划和社科地理学者可以拿它来给城市功能区自动“画像”。"
+      },
+      {
+        "index": 12,
+        "zh_takeaway": "本研究探讨了城市森林公园中3D景观阈值与有利的降温-空气质量空间关联，摘要文本暂缺，待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】文章研究了城市公园的“长相高度”对降温和净化空气到底有什么黄金比例，城市绿化与生态人居学者可保持关注。"
+      },
+      {
+        "index": 13,
+        "zh_takeaway": "本研究聚焦于农田语义分割中的视觉-语言锚定无监督域适应算法，摘要文本暂缺，待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】这是一篇利用视觉大模型技术解决不同地区农田遥感影像自动识别差异的算法研究，农业遥感技术人员可重点跟进。"
+      },
+      {
+        "index": 14,
+        "zh_takeaway": "针对欧洲最大潮间带瓦登海缺少空间连续性海草监测的现状，本研究开发了一个分层框架，利用Sentinel-2卫星影像精确绘制了潮间带海草的大范围分布、盖度及地上生物量（AGB）。模型表现出与实地观测的高度一致性，平衡准确率表现优异。",
+        "plain_tech": "【非硬核白话拆解】研究用哨兵二号卫星给欧洲最大的潮间带海草做了一次全面的“体检和称重”。海洋生态学者可以借鉴其利用物候和光谱特征进行定量反演的框架。"
+      },
+      {
+        "index": 15,
+        "zh_takeaway": "本研究探讨了全球森林地上生物量产品在局地尺度上与结构多样性和林分密度相关的偏差，摘要文本暂缺，待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】文章指出了全球大范围森林碳储量产品在本地不好用的“Bug”所在，森林生态与碳汇研究者在选用全球产品时必须注意这一局地偏差。"
+      },
+      {
+        "index": 16,
+        "zh_takeaway": "本研究提出了名为SOLAR的共享低秩适应架构，旨在将SAM2（Segment Anything Model 2）应用于光学与SAR影像的联合语义分割任务中，摘要文本暂缺，待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】这是一篇利用大火的SAM2模型来同时看懂光学和雷达遥感图像的技术创新成果，算法派遥感学者不容错过。"
+      },
+      {
+        "index": 17,
+        "zh_takeaway": "本研究探讨了利用星载和机载激光雷达直接估算森林燃料参数（如冠层高度、盖度、底高和容积密度），摘要文本暂缺，待出版商同步。",
+        "plain_tech": "【非硬核白话拆解】它利用激光雷达直接把森林防火最关心的“燃料指标”给算了出来，森林防火与遥感测绘学者可关注其激光雷达应用方案。"
+      }
+    ]
+  }
+}
