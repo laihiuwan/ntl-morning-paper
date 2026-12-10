@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-10",
+  "papers": [
+    {
+      "id": "10.1061/jupddm.upeng-6701",
+      "doi": "10.1061/jupddm.upeng-6701",
+      "url": "https://doi.org/10.1061/jupddm.upeng-6701",
+      "title": "Application of an LSTM-CNN Model Integrating Bus and Nighttime Light Data to Predict Urban Night Economic Vitality",
+      "journal": "Journal of Urban Planning and Development",
+      "track": "ntl",
+      "created_date": "2026-12-10",
+      "published_date": "2027-06-01",
+      "authors": [
+        "Na Li",
+        "Weichan Xiao"
+      ],
+      "abstract": "Abstract Research on urban night economic vitality plays an important role in promoting urban economic growth and optimizing resource allocation. In this paper, we proposed a machine learning–based multisource data processing approach aimed at conducting an in-depth analysis and prediction of the spatial distribution of urban night economic vitality. Taking Beijing as a case study, we employed residents’ bus and taxi travel data, nighttime light data, and points-of-interest data for our analysis. Subsequently, we trained a long short-term memory (LSTM) neural network using travel data and a convolutional neural network (CNN) using nighttime light data. A dual-stream network architecture was designed to predict urban night economic vitality, with one branch (a pretrained LSTM) processing temporal data and the other branch (a pretrained CNN) extracting spatial features. A multihead attention mechanism was incorporated in the subsequent fusion layer to enhance the model’s predictive capability. We analyzed the impact of regional policies on model errors and found that networked management of commercial districts based on transportation and institutional innovation enhances nighttime economic vitality. Finally, we proposed recommendations to improve urban night economic vitality. From a big data perspective, this study provides theoretical support and practical guidance for understanding and predicting the future development of urban night economic vitality.",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1080/17538947.2026.2768061",
+      "doi": "10.1080/17538947.2026.2768061",
+      "url": "https://doi.org/10.1080/17538947.2026.2768061",
+      "title": "Dasymetric mapping of 2024 residential population on a 10 m grid across 214 Chinese cities",
+      "journal": "International Journal of Digital Earth",
+      "track": "ntl",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12-09",
+      "authors": [
+        "Yuanmei Zhang",
+        "Xinchang Zhang",
+        "Ji Qi",
+        "Yiping Chen",
+        "Abdugheni Abliz"
+      ],
+      "abstract": "Intra-urban population data underpin analyses of residential populations and urban spatial features. However, coarse population grids make it difficult to distinguish residential from non-residential spaces within individual cells. We used building-constrained dasymetric mapping to produce a 2024 residential population dataset on a 10 m output grid covering 214 Chinese cities. Population totals aggregated from WorldPop 2024 constrained allocation within street blocks. Building function identified residential space, residential building volume defined baseline allocation weights, and within-city normalised nighttime lights provided supplementary adjustments. Anomalously high population values were adjusted using reference residential buildings, with within-block redistribution preserving block and city population totals. Block-level population patterns were similar to those in a population grid based on China’s Seventh National Population Census of 2020 (median Spearman’s correlation coefficient: 0.909). Further evaluation within five types of non-residential areas of interest (AOIs) showed population shares averaging 0.874 percentage points lower than in WorldPop. The mean population share in high-value cells within these AOIs also decreased after anomalous-block correction. The dataset improves correspondence between residential population allocation and residential space while preserving population totals, supporting integration with fine-scale environmental, risk and facility data for analyses of residential population distribution, service demand and potential exposure.",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1080/17538947.2026.2774555",
+      "doi": "10.1080/17538947.2026.2774555",
+      "url": "https://doi.org/10.1080/17538947.2026.2774555",
+      "title": "Extraction of urban boundary using SDGSAT-1 nighttime light and landsat data with an automatic contour-based thresholding method",
+      "journal": "International Journal of Digital Earth",
+      "track": "ntl",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12-09",
+      "authors": [
+        "Wei Guo",
+        "Haitao Liu",
+        "Zhongchang Sun",
+        "Ximin Cui",
+        "Xuesheng Zhao"
+      ],
+      "abstract": "Accurate urban boundary extraction is vital for monitoring urbanization and environmental effects. Traditional methods using low-resolution NTL data (DMSP-OLS, VIIRS-DNB) suffer from light overflow and limited detail. This study proposes the NTL integrated Vegetation Urban Boundary (NVUB) index, combining high-resolution SDGSAT-1 NTL data with Landsat-derived NDVI. NVUB mitigates overflow and enhances urban and non-urban discrimination. A key innovation is an automatic contour-based thresholding method that determines boundaries objectively via inflection points in the area-NVUB curve, removing subjective choices and improving reproducibility. Validation across six Chinese and U.S. urban agglomerations plus three lower-light cities in Africa and South America showed superior performance over existing datasets (GUB, MGUP, GHS-UCDB), with average overall accuracy > 86% and R2 = 0.95 against reference data. NDVI integration effectively reduced overflow-induced misclassification, and the contour method offers scalable, efficient large-scale application. This work advances urban boundary extraction using SDGSAT-1 and automated techniques, providing a reliable tool for sustainable planning and monitoring. Future work may incorporate additional data or machine learning to handle regional variability and improve dynamic mapping.",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.6084/m9.figshare.35264047",
+      "doi": "10.6084/m9.figshare.35264047",
+      "url": "https://doi.org/10.6084/m9.figshare.35264047",
+      "title": "Extraction of urban boundary using SDGSAT-1 nighttime light and landsat data with an automatic contour-based thresholding method",
+      "journal": "Figshare",
+      "track": "ntl",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12-09",
+      "authors": [
+        "Wei Guo",
+        "刘海涛",
+        "Zhongchang Sun",
+        "Ximin Cui",
+        "Xuesheng Zhao"
+      ],
+      "abstract": "Accurate urban boundary extraction is vital for monitoring urbanization and environmental effects. Traditional methods using low-resolution NTL data (DMSP-OLS, VIIRS-DNB) suffer from light overflow and limited detail. This study proposes the NTL integrated Vegetation Urban Boundary (NVUB) index, combining high-resolution SDGSAT-1 NTL data with Landsat-derived NDVI. NVUB mitigates overflow and enhances urban and non-urban discrimination. A key innovation is an automatic contour-based thresholding method that determines boundaries objectively via inflection points in the area-NVUB curve, removing subjective choices and improving reproducibility. Validation across six Chinese and U.S. urban agglomerations plus three lower-light cities in Africa and South America showed superior performance over existing datasets (GUB, MGUP, GHS-UCDB), with average overall accuracy > 86% and R2 = 0.95 against reference data. NDVI integration effectively reduced overflow-induced misclassification, and the contour method offers scalable, efficient large-scale application. This work advances urban boundary extraction using SDGSAT-1 and automated techniques, providing a reliable tool for sustainable planning and monitoring. Future work may incorporate additional data or machine learning to handle regional variability and improve dynamic mapping.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.33889/ijmems.2026.11.6.100",
+      "doi": "10.33889/ijmems.2026.11.6.100",
+      "url": "https://doi.org/10.33889/ijmems.2026.11.6.100",
+      "title": "Bright Nights, Fragile Balance: The Ecological Cost of Moonlight in Predator-Prey Mathematical Dynamics",
+      "journal": "International Journal of Mathematical Engineering and Management Sciences",
+      "track": "ntl",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12-08",
+      "authors": [
+        "Rajat Kaushik",
+        "Panjabi Singh",
+        "Yogendra Kumar Sagar",
+        "Akshaykumar Meshram"
+      ],
+      "abstract": "This study presents a predator-prey model inspired by biological phenomenon of moonlight effect on mammals. It examines how moonlight influences the behavior of predators and prey, especially mammalian species often near desert water sources. The model shows the fragile balance between survival strategies and ecological needs. Predators search for food while prey try to meet basic needs like hydration. Nighttime light conditions significantly affect the risk of predation and the system's overall stability. We conduct a detailed qualitative analysis that looks at positivity, boundedness, and stability of the averaged system. We also explore the stability of periodic orbits in the proposed non-autonomous system using averaging theorem and Floquet theory. Sensitivity analysis reveals that increased moonlight-mediated predation reduces prey abundance and may also indirectly suppress predator density through the consequent depletion of prey resources. Furthermore, numerical simulations support these analytical findings. This work offers a new perspective in predator-prey theory incorporating moonlight effect directly into the model equations. It shows how increased nighttime brightness can benefit predators, while putting prey at higher risk, thus threatening ecological stability.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1016/j.jum.2026.100619",
+      "doi": "10.1016/j.jum.2026.100619",
+      "url": "https://doi.org/10.1016/j.jum.2026.100619",
+      "title": "Europe at Night in Colour: SDGSAT-1 Reveals the Mercury LED Policy Paradox",
+      "journal": "Journal of Urban Management",
+      "track": "ntl",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12-08",
+      "authors": [
+        "Alejandro Sánchez de Miguel",
+        "Sam Morrell",
+        "Lin Yan",
+        "Xi Li",
+        "Jaime Zamorano"
+      ],
+      "abstract": "Artificial light at night (ALAN) is ubiquitous and has wide ranging impacts on organisms (including humans), and on ecosystems and the environment. Despite its increasing pervasiveness, satellite monitoring at the spatial scales and spectral ranges where ALAN is present has been lacking; especially at continental scales. In this study, we present the first multi-colour ALAN map of Europe and the UK using imagery from the SDGSAT-1 satellite, which provides radiometrically calibrated RGB data at 40 m resolution. We developed an automated pipeline, using GoogleEarth Engine, to perform cloud and noise masking, atmospheric correction and radiometric calibration, and median stacking across available rasters. We trained a supervised Random Forest classifier on expert-labelled ground-truths of light technologies present in the observed environments, with the resulting classifier achieving 96% validation accuracy. The resulting map reveals distinct spatial patterns of lighting technologies across countries, closely aligned with known regulatory differences. Notably, Cyprus and Finland show the highest shares of High-CCT lighting, while France retains a strong dominance of HPS. We also report on an effect we have termed the mercury-LED policy paradox, an unintended side-effect of inconsistently applied EU-wide policy, where countries which took proactive measures to improve the sustainability of their streetlighting have less sustainable street lamps in the longer term. All processed datasets are openly released for research purposes, along with a public visualization app. Our results establish a baseline for tracking ALAN dynamics and support science-informed light pollution policies.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s41893-026-01995-5",
+      "doi": "10.1038/s41893-026-01995-5",
+      "url": "https://doi.org/10.1038/s41893-026-01995-5",
+      "title": "Contributions of biodiversity genomics and bioinformatics to Africa’s One Health plans",
+      "journal": "Nature Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Josiah Ochieng Kuja",
+        "Cecilia Rumberia Waruhiu",
+        "Ichrak Hayah",
+        "Hewan Demissie Degu",
+        "Samira Ghoor"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1038/s41597-026-09030-0",
+      "doi": "10.1038/s41597-026-09030-0",
+      "url": "https://doi.org/10.1038/s41597-026-09030-0",
+      "title": "A Real-World Paired Hyperspectral-Multispectral Dataset for Super-Resolution",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12-09",
+      "authors": [
+        "Hu Cui",
+        "Xiao Liu",
+        "Hu Du",
+        "Shiyu Liu",
+        "杜丽丽 Lili Du"
+      ],
+      "abstract": "Research on hyperspectral image fusion and super-resolution commonly relies on single-source simulated datasets. These datasets often ignore the geometric and radiometric inconsistencies present in real hyperspectral and multispectral observations, limiting model generalizability to real-world scenes. Using remote-sensing data acquired by the Ziyuan-1 02D (ZY1E) satellite, we constructed ZY1E-HMSR (Hyperspectral-Multispectral Super-Resolution), a dataset of paired hyperspectral and multispectral image patches derived from real-world scenes. The dataset was generated through radiometric correction, cross-modal registration, and radiometric discrepancy correction. It contains ten paired scenes covering the 400–1000 nm spectral range. The mean registration root mean square error (RMSE), evaluated using independent check points, is 0.361 MSI pixels. The radiometric discrepancies are below 10%. Technical validation showed that representative methods suffered marked performance degradation on the real-world dataset. By contrast, an algorithm adapted to real-data characteristics produced super- resolution images with clear spatial structures and high spectral fidelity, demonstrating that ZY1E-HMSR can effectively support high-quality hyperspectral image super-resolution. This dataset complements existing simulated datasets with real cross-sensor observations. It supports evaluation of the robustness of unsupervised fusion-based super-resolution methods under real-world conditions.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s43247-026-04112-8",
+      "doi": "10.1038/s43247-026-04112-8",
+      "url": "https://doi.org/10.1038/s43247-026-04112-8",
+      "title": "Climatic roofs for scalable urban cooling and energy resilience in tropical cities",
+      "journal": "Communications Earth & Environment",
+      "track": "nature",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12-09",
+      "authors": [
+        "Rupali Khatun",
+        "Ansar Khan",
+        "Samiran Khorat",
+        "Debashish Das",
+        "Quang‐Van Doan"
+      ],
+      "abstract": "Tropical cities are becoming increasingly hotter as regional climate change and rapid urbanization intensify surface warming through mutual interactions among form, function, fabric and flow, threatening public health, human comfort and reliable energy use. Because space for large-scale cooling interventions is limited, rooftops offer an immediate opportunity to reduce urban heat while improving building performance. Here we show that climatic roofs, which combine reflective materials, vegetation, solar panels and hybrid rooftop designs, transform buildings into climate-responsive infrastructure that cools cities and strengthens energy resilience. Across 14 urban cooling strategies evaluated in Kolkata, hybrid climatic roofs achieve up to 8.4 °C lower surface temperatures, 4.5 °C lower ambient temperatures and 74% lower cooling energy demand. Extending the analysis to Mombasa, Singapore, Rio de Janeiro, Miami and Darwin reveals similar climatic and energy benefits despite substantial differences in climate and urban form. These findings advance the physical understanding of rooftop atmosphere interactions and establish climatic roofs as a scalable framework for urban cooling and heat adaptation in rapidly warming tropical cities.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s41597-026-09021-1",
+      "doi": "10.1038/s41597-026-09021-1",
+      "url": "https://doi.org/10.1038/s41597-026-09021-1",
+      "title": "A multi-sequence unmanned aerial vehicle image dataset for feed-forward 3D reconstruction",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12-08",
+      "authors": [
+        "Junchi Bin",
+        "Jiahong Ling",
+        "Mengwei Liu",
+        "Zhixiong Mei",
+        "Di Gan"
+      ],
+      "abstract": "UAV-Seq. 3D is a multi-sequence unmanned aerial vehicle (UAV) dataset designed for feed-forward 3D reconstruction from real aerial viewpoints. It contains 26 RGB image sequences (76,357 frames; 3840 × 2160) acquired with a DJI Mavic 3 Thermal (M3T) across 13 outdoor scenes. Each scene includes a 45-degree orbiting trajectory and a 60-degree free-form or irregular trajectory. Per-frame JSON metadata provide local east-north-up (ENU) coordinates and pitch-roll-yaw (PRY) angles, with the coordinate origin defined as the ground point below the first image frame. Technical validation with five public feed-forward reconstruction models demonstrates that the dataset can support trajectory-level evaluation under UAV viewpoints.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1016/j.cities.2026.107910",
+      "doi": "10.1016/j.cities.2026.107910",
+      "url": "https://doi.org/10.1016/j.cities.2026.107910",
+      "title": "Do smart city pilots promote urban green competitiveness? Evidence from double/debiased machine learning",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-10",
+      "published_date": "2027-02",
+      "authors": [
+        "Hongyuan Shen",
+        "Junyi Zhu",
+        "Panyu Xiong"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103263",
+      "doi": "10.1016/j.uclim.2026.103263",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103263",
+      "title": "Mitigating dynamic urban heat exposure through LCZ-based spatial configuration optimization: An integrated ILP-WRF-ML framework",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12",
+      "authors": [
+        "Jiacheng Huang",
+        "Hongyi Zhou",
+        "Wen Liu",
+        "Bichen Fang",
+        "Zhengdong Huang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108203",
+      "doi": "10.1016/j.scs.2026.108203",
+      "url": "https://doi.org/10.1016/j.scs.2026.108203",
+      "title": "Urban heat island and heat stress responses to rooftop interventions across local climate zones in a dense subtropical megacity",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12",
+      "authors": [
+        "Siyuan Ren",
+        "Zhiqiang Zhou",
+        "Yu Huang",
+        "Yukai Zou",
+        "Siwei Lou"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104278",
+      "doi": "10.1016/j.apgeog.2026.104278",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104278",
+      "title": "Trajectory-driven technology management: Uncovering UAV flight patterns and spatial distributions",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-09",
+      "published_date": "2027-01",
+      "authors": [
+        "Wenwei Tan",
+        "Jiaoe Wang",
+        "Delin Du",
+        "Zhuo Chen",
+        "Yuehan Yang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Data Management and Algorithms"
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103262",
+      "doi": "10.1016/j.uclim.2026.103262",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103262",
+      "title": "Bridging the GeoAI-Planning divide: Urban flood and heat risk assessment, climate adaptation, and governance integration",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12",
+      "authors": [
+        "Lewi Kari",
+        "Tan Yigitcanlar",
+        "Umberto Baresi",
+        "Fatih Dur"
+      ],
+      "abstract": "Urban flooding and extreme heat are among the most significant climate risks affecting cities worldwide, creating growing challenges for sustainable urban development and climate adaptation. Geospatial artificial intelligence (GeoAI) has emerged as a powerful approach for modelling, mapping, and predicting these hazards, yet its contribution to planning and governance remains poorly understood. This study presents a PRISMA-guided systematic review of 111 empirical studies that apply GeoAI to urban flood and heat risk assessment. To evaluate the extent to which GeoAI supports planning and decision-making, the study develops the Planning Engagement Scale (PES), a five-level framework that measures the depth of interaction between GeoAI research and planning institutions. The review reveals a field characterised by rapid methodological advancement, dominated by ensemble machine-learning models and a growing adoption of explainable AI techniques. However, most studies remain only loosely connected to planning practice, with limited evidence of integration into governance processes or adaptation decision-making. The findings also reveal a strong reliance on historical hazard data, limited consideration of future climate scenarios, and minimal incorporation of social vulnerability and equity dimensions. In addition, research activity is concentrated in upper-middle-income countries, while many highly climate-vulnerable regions remain underrepresented. To explain these patterns, the study proposes the GeoAI-Planning Integration Diagnostic Framework (GPIDF), which distinguishes challenges associated with knowledge production from those related to knowledge translation. The review concludes that the future value of GeoAI for sustainable and climate-resilient cities depends not only on predictive performance but also on stronger planning integration, social inclusion, and governance engagement.",
+      "source_db": "CrossRef",
+      "topic": "Flood Risk Assessment and Management",
+      "oa_url": "https://doi.org/10.1016/j.uclim.2026.103262"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105711",
+      "doi": "10.1016/j.jag.2026.105711",
+      "url": "https://doi.org/10.1016/j.jag.2026.105711",
+      "title": "Joint segmentation and corner learning for building footprint vectorization from high-resolution remote sensing imagery",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-10",
+      "published_date": "2027-02",
+      "authors": [
+        "Huaigang Huang",
+        "Ruisheng Wang",
+        "Kun Zhou",
+        "Jinpeng Lei",
+        "Zhentao Wu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1080/15481603.2026.2773160",
+      "doi": "10.1080/15481603.2026.2773160",
+      "url": "https://doi.org/10.1080/15481603.2026.2773160",
+      "title": "Mitigating spatial non-stationarity in crop yield modeling: a process-based regionalization framework using multi-source geospatial data",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12-09",
+      "authors": [
+        "Dehao Zhao",
+        "Jiaxiang Li",
+        "Xiaoliang Lu",
+        "Juan Han"
+      ],
+      "abstract": "Large-scale crop yield estimation is often constrained by spatial non-stationarity. To capture regional differences in crop–environment response relationships, this study developed a process-based regionalization framework using county-level data from 14 major winter wheat-producing provinces in China during 2008–2018. Conventional, geographic, attribute-based, and process-based regionalization were compared against a global-model baseline using four learners and four feature sets, with predictive performance evaluated through year-by-year forward validation for 2014–2018. Both feature expansion and regionalized modeling improved prediction, with the advantages of process-based regionalization most pronounced under low-dimensional feature conditions. Relative to the global model, process-based regionalization achieved the largest reduction in root mean square error (RMSE) in all 16 learner–feature-set combinations and the lowest residual spatial autocorrelation in 15 combinations. When predictions were pooled across the four learners, RMSE decreased by 17.4%, 13.5%, 8.9%, and 4.6% under the climate, climate–vegetation, climate–vegetation–soil, and full feature sets, respectively. For predictions pooled across the four learners, process-based regionalization with the full feature set achieved the highest accuracy, with an R² of 0.845 and an RMSE of 625.2 kg ha⁻¹. In contrast, attribute-based regionalization produced the greatest between-region differences in attribute space but the weakest predictive gains, indicating that attribute homogeneity does not equate to process homogeneity. Using four process-based regions derived from random forest and climate features as a representative case, interpretability analysis revealed regional differences in the timing and direction of climate contributions, including negative contributions of grain-filling temperature and heading-stage precipitation, and generally positive contributions of overwintering temperature. These findings indicate that process-based regionalization helps mitigate spatial non-stationarity in large-scale yield modeling, offers a promising approach for regions lacking high-quality auxiliary data, and provides a basis for regional climate risk analysis and adaptation management.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "oa_url": "https://doi.org/10.1080/15481603.2026.2773160"
+    },
+    {
+      "id": "10.1080/17538947.2026.2773179",
+      "doi": "10.1080/17538947.2026.2773179",
+      "url": "https://doi.org/10.1080/17538947.2026.2773179",
+      "title": "A change-aware method for Tibetan antelope candidate detection in VHR satellite imagery",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12-09",
+      "authors": [
+        "Shihao An",
+        "Guojin He",
+        "Guizhou Wang",
+        "Zhaoming Zhang",
+        "Ranyu Yin"
+      ],
+      "abstract": "Accurate and up-to-date wildlife population data are essential for ecological management and monitoring. Very-high-resolution (VHR) satellite imagery offers opportunities for large-scale wildlife surveys, but automated detection remains challenging because animals occupy few pixels and target-containing patches are greatly outnumbered by background patches. We propose a change-aware dual-branch framework for Tibetan antelope candidate detection that incorporates paired reference imagery through a Residual Difference Fusion Module (RDFM). A two-stage training strategy combines positive-only initialization with an adapted Anti-Forgetting Sampling Strategy (AFSS) to address severe foreground–background imbalance. Evaluations across six detector architectures show that the dual-branch framework improves mean F1-score and mAP50 over the corresponding single-branch configurations, although gains vary by architecture. RT-DETR-L achieves the highest F1-score of 0.7751, compared with 0.6711 for its single-branch counterpart, while dual-branch DEIMv2-M achieves the highest mAP50 of 0.8092. These results demonstrate the potential of paired reference imagery and adaptive background sampling for detecting image-interpreted Tibetan antelope candidates in VHR satellite imagery, supporting large-area wildlife monitoring on the Qinghai–Tibet Plateau.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "oa_url": "https://doi.org/10.1080/17538947.2026.2773179"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105708",
+      "doi": "10.1016/j.jag.2026.105708",
+      "url": "https://doi.org/10.1016/j.jag.2026.105708",
+      "title": "A diffusion-contrastive graph neural network with virtual nodes for wind nowcasting in unmonitored locations",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12",
+      "authors": [
+        "Jie Shi",
+        "Siamak Mehrkanoon"
+      ],
+      "abstract": "Accurate weather nowcasting remains one of the central challenges in atmospheric science, with critical implications for climate resilience, energy security, and disaster preparedness. Since it is not feasible to deploy observation stations everywhere, some regions lack dense observational networks, resulting in unreliable short-term wind predictions across those locations without local station observations. Here we present a deep graph self-supervised framework that extends nowcasting capability into such unmonitored locations without requiring new sensors. Our approach introduces “virtual nodes” into a diffusion and contrastive-based graph neural network, enabling the model to learn wind condition (i.e., speed, direction and gusts) in places with no direct measurements. Using high-temporal resolution weather station data across The Netherlands, we demonstrate that this approach reduces nowcast mean absolute error (MAE) of wind speed, gusts, and direction in unmonitored locations by more than 30%–46% compared with interpolation and regression methods. By enabling localized nowcasts where no measurements exist, this method opens new pathways for renewable energy integration, agricultural planning, and early-warning systems in data-sparse regions.",
+      "source_db": "CrossRef",
+      "topic": "Traffic Prediction and Management Techniques",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105708"
+    },
+    {
+      "id": "10.1080/17538947.2026.2775260",
+      "doi": "10.1080/17538947.2026.2775260",
+      "url": "https://doi.org/10.1080/17538947.2026.2775260",
+      "title": "Spatial variability of urban net surface shortwave radiation and its associations with land surface temperature across local climate zones in Beijing: four seasonal overpasses",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-09",
+      "published_date": "2026-12-08",
+      "authors": [
+        "Yang Liu",
+        "Meizi Yang",
+        "Shisong Cao",
+        "Huiping Jiang",
+        "Linlin Lu"
+      ],
+      "abstract": "Links between net surface shortwave radiation (NSSR), urban form, and land surface temperature (LST) remain unclear. We examined model-derived NSSR, mid-morning Landsat LST, and 30-m local climate zone (LCZ) maps across four 2023 overpasses within Beijing’s Fifth Ring Road. NSSR showed positive spatial autocorrelation (Moran’s I = 0.405–0.576, p < 0.001), with the highest observed value on 29 March. Water had the highest NSSR, while LCZs 1 and 4 generally had low NSSR among built classes. Domain-wide NSSR–LST correlations were negative (r = −0.216 to −0.083). After adjustment for LCZ class and vegetation and water indices, the NSSR coefficient was negative in spring and positive in summer, with spatial-block 95% intervals containing zero in autumn and winter. Relative to urban LCZ D (low plants), compact mid-rise LCZ 2 had the largest summer LST contrast among built classes (+4.96 °C), whereas sparsely built LCZ 9 received more NSSR but showed a smaller contrast (+2.12 °C). LCZs 1 and 4 were cooler than LCZ D in spring, autumn, and winter, but warmer in summer. These date-specific patterns indicate that NSSR alone does not explain intra-urban LST contrasts.",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/17538947.2026.2775260?needAccess=true"
+    }
+  ],
+  "synth": {
+    "headline_summary": "本期夜光与城市遥感早报聚焦高分辨率夜光数据在欧洲照明政策评估与城市边界提取中的突破，同时多源城市大数据与气候适应性研究展现了强劲的交叉融合势头。学者们正通过精细化时空建模，为夜间经济活力预测及城市热风险治理提供更具操作性的科学支撑。",
+    "lead_index": 5,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本研究提出了一种基于双流深度学习架构（LSTM处理公交出行时序数据，CNN处理夜光空间特征）的多源数据融合方法，以北京为案例预测城市夜间经济活力。研究结合了兴趣点（POI）、公交出租车轨迹与夜间灯光数据，实现了对城市夜间经济空间分布的深度解析与预测。",
+        "plain_tech": "【非硬核白话拆解】它把行车轨迹和灯光拼图合在一起，用AI同时看“人流怎么动”和“哪里灯火通明”。研究城市活力或交通人流的学者，可以直接借鉴这套多源数据融合框架来追踪夜间经济热点。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "针对传统人口网格粗糙、难以区分居住与非居住空间的问题，该研究利用建筑约束面积统计法，生成了覆盖中国214个城市的2024年10米分辨率居住人口数据集。研究以WorldPop为总量控制，结合建筑功能与归一化夜间灯光（NTL）进行空间分配与权重调整，保持了街区和城市总量的守恒。",
+        "plain_tech": "【非硬核白话拆解】它把宏观的人口统计数据“精准投喂”到了10米级的建筑群里，解决了过去人口地图“只见行政区不见具体小区”的痛点。做城市精细化管理和公共服务配置的学者可以拿来直接分析人口分布。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "针对传统低分辨率夜光数据溢光严重的问题，该研究提出了结合SDGSAT-1夜光与Landsat NDVI的NVUB指数，并开发了基于曲线拐点的自动阈值提取方法。在多国城市群及非洲、南美低亮度城市的验证中，该方法表现优于现有数据集，整体精度超过86%。",
+        "plain_tech": "【非硬核白话拆解】它治好了卫星夜光图经常“向外乱发光”的虚胖毛病，还让电脑自动寻找城市边界，省去了人工调参数的麻烦。从事城市化监测的学者可以用它更准、更客观地划定城市边缘。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "该条目为Figshare平台收录的同名研究成果，详细介绍了结合SDGSAT-1夜光与Landsat NDVI构建NVUB指数以提取城市边界的方法。研究通过自动轮廓阈值法去除了主观选择，提升了跨区域城市边界提取的客观性与可重复性。",
+        "plain_tech": "【非硬核白话拆解】这是上一篇论文对应的开源数据或预印本备份，主要提供了一种摆脱人为干扰、自动提取城市边缘的技术方案。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "该研究建立了一个捕食者-猎物数学模型，探讨了月光效应对荒漠水源附近哺乳动物行为及生态平衡的影响。研究发现夜间光照条件显著影响捕食风险和系统稳定性，月光介导的捕食会减少猎物丰度并间接抑制捕食者。",
+        "plain_tech": "【非硬核白话拆解】它用数学公式推演了“月光太亮会不会让动物更容易被吃掉”的生态现象。做生态保护和夜间光污染对野生动物影响研究的学者可以参考其建模思路。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "利用SDGSAT-1卫星提供的40米分辨率RGB数据，研究人员制作了欧洲和英国首张多光谱夜间灯光地图，并通过随机森林分类器以96%的准确率识别了不同的照明技术。研究揭示了欧洲城市在转向LED照明过程中的政策悖论与多光谱特征。",
+        "plain_tech": "【非硬核白话拆解】它像给欧洲的夜空拍了一张高清彩色照片，能看清不同区域用的是什么颜色的路灯（比如LED和传统灯的区别）。研究环境健康、光污染或能源政策的学者可以借此评估城市照明转型的实际效果。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "该论文来自Nature Sustainability期刊，探讨了生物多样性基因组学和生物信息学对非洲“同一健康”（One Health）计划的贡献，摘要内容尚待出版商同步发布。",
+        "plain_tech": "【非硬核白话拆解】这是一篇关于非洲生态健康与基因组学交叉的综述或前瞻文章，摘要等后续更新，关注公共卫生与生物多样性的学者可以保持关注。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "为了克服现有高光谱融合常依赖单一模拟数据集、缺乏真实场景几何与辐射不一致性的问题，研究团队基于资源一号02D卫星构建了真实世界的配对高光谱-多光谱超分辨率数据集（ZY1E-HMSR）。该数据集包含10对覆盖400–1000 nm光谱范围的场景，配准误差和辐射差异均控制在较低水平。",
+        "plain_tech": "【非硬核白话拆解】它为遥感影像的“清晰度升级（超分辨率）”提供了一套真实的训练样本，告别了过去只靠电脑模拟的假数据。图像算法和遥感基础研究学者可以直接拿来测试模型。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "热带城市面临日益严峻的极端高温威胁，该研究评估了14种城市降温策略，发现结合反射材料、植被、太阳能电池板和混合设计的“气候屋顶”表现突出。在加尔各答等城市的模拟显示，混合气候屋顶可降低表面温度达8.4°C、环境温度4.5°C，并将制冷能耗需求降低74%。",
+        "plain_tech": "【非硬核白话拆解】它给热带城市的屋顶开出了“降温组合拳处方”，把屋顶变成能发电还能降温的绿色基础设施。城市规划和建筑节能领域的学者可以参考其降温和节能评估数据。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "UAV-Seq. 3D是一个专为前馈式三维重建设计的多序列无人机影像数据集，包含来自13个室外场景的26个RGB图像序列共76357帧。每帧均提供局地坐标和姿态角元数据，可用于支持无人机视角的轨迹级三维重建模型评估。",
+        "plain_tech": "【非硬核白话拆解】它提供了一大批带着飞行角度参数的无人机航拍照片，专门用来训练和测试“怎么从空中照片直接还原立体建筑”的AI模型。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "该论文发表在《Cities》期刊上，利用双重/去偏机器学习方法探讨了智慧城市试点对城市绿色竞争力产生的影响，具体摘要内容待出版商同步更新。",
+        "plain_tech": "【非硬核白话拆解】这是一篇用大数据和高级计量经济学评估“智慧城市政策到底能不能让城市变得更绿色”的文章，城市治理与经济地理学者可以持续关注。"
+      },
+      {
+        "index": 11,
+        "zh_takeaway": "该论文发表在《Urban Climate》期刊上，探讨了基于局部气候区（LCZ）和ILP-WRF-ML集成框架的动态城市热暴露缓解与空间配置优化策略，具体摘要内容待出版商同步更新。",
+        "plain_tech": "【非硬核白话拆解】它研究的是怎么通过调整城市街区的规划布局来给热岛效应降温，城市气候与防暑规划学者可留意其技术框架。"
+      },
+      {
+        "index": 12,
+        "zh_takeaway": "该论文发表在《Sustainable Cities and Society》期刊上，评估了密集亚热带特大城市中不同局部气候区（LCZ）内屋顶干预措施对城市热岛和热压力的响应效果，具体摘要内容待出版商同步更新。",
+        "plain_tech": "【非硬核白话拆解】它重点评估了在南方大城市里给屋顶做绿化或改造成防晒屋顶，究竟能多大程度上缓解人们在大街上的中暑风险。"
+      },
+      {
+        "index": 13,
+        "zh_takeaway": "该论文发表在《Applied Geography》期刊上，聚焦轨迹驱动的技术管理，揭示了无人机的飞行模式与空间分布规律，摘要内容待出版商同步更新。",
+        "plain_tech": "【非硬核白话拆解】它研究的是无人机平时都在哪飞、怎么飞的规律，适合从事低空经济、地理空间行为分析的学者阅读。"
+      },
+      {
+        "index": 14,
+        "zh_takeaway": "为了解地理空间人工智能（GeoAI）在规划和决策中的实际贡献，该研究基于PRISMA指南对111篇应用GeoAI进行城市洪涝和热风险评估的实证研究进行了系统综述。研究开发了规划参与度量表（PES），揭示了当前研究虽然方法快速进展，但在与规划机构深度结合上仍面临挑战。",
+        "plain_tech": "【非硬核白话拆解】它给AI在城市防洪防暑规划里的应用状况做了一次“体检”，发现虽然写算法的技术人员很多，但真正落地到政府规划里的还不够深。城市规划学者可以借此理清GeoAI的落地瓶颈。"
+      },
+      {
+        "index": 15,
+        "zh_takeaway": "该论文发表在《Int. J. Applied Earth Observation and Geoinformation (JAG)》期刊上，研究了高分辨率遥感影像中建筑轮廓矢量化的联合分割与角点学习算法，具体摘要内容待出版商同步更新。",
+        "plain_tech": "【非硬核白话拆解】它解决的是怎么把卫星照片里的房屋轮廓画得更方正、更精准的技术难题，适合从事遥感图像自动解译的学者参考。"
+      },
+      {
+        "index": 16,
+        "zh_takeaway": "为了克服大规模农作物长势估计中的空间非平稳性，该研究以中国14个主要冬麦省份的县级数据为例，开发了一个基于过程的区域化框架。研究表明，无论是特征扩展还是区域化建模均能提升预测精度，且该过程驱动的区域化方法在低维特征条件下对降低均方根误差（RMSE）的效果最显著。",
+        "plain_tech": "【非硬核白话拆解】种粮大省的气候和土壤各不相同，直接用一个大模型预测产量往往不准。该研究提出了一套分区预测的新招式，能让大范围的粮食产量预报更准。"
+      },
+      {
+        "index": 17,
+        "zh_takeaway": "针对超高分辨率（VHR）卫星影像中野生动物目标小、背景复杂、前景背景严重失衡的痛点，该研究提出了一种结合参考影像与残差差异融合模块（RDFM）的藏羚羊候选检测变化感知双分支框架。配合两阶段训练策略，该方法在保持低漏检率的同时显著提升了检测的F1分数和mAP。",
+        "plain_tech": "【非硬核白话拆解】在茫茫草原的卫星照片里找几只藏羚羊，就像大海捞针。这项技术通过对比前后时相的照片，帮AI练就了“一眼认出野生动物”的火眼金睛，生态保护学者可以用它来清点动物数量。"
+      },
+      {
+        "index": 18,
+        "zh_takeaway": "针对无观测站地区无法进行精准短期风速预报的难题，该研究提出了一种基于“虚拟节点”的扩散对比图神经网络自监督框架。利用荷兰的高时间分辨率气象站数据，该方法无需在无监测点地区增设新传感器，就能实现对风速、风向及阵风的准确临近预报。",
+        "plain_tech": "【非硬核白话拆解】有些荒凉或偏远地方没有气象站，天气预报就抓瞎。这套AI算法通过“脑补”出虚拟的观测点，硬生生在没有传感器的空白地带算出了精准风向风速，做新能源风电预测和气象灾害防范的学者可以借鉴。"
+      },
+      {
+        "index": 19,
+        "zh_takeaway": "该研究利用北京五环内的多源遥感数据，分析了地表净短波辐射（NSSR）、城市形态（局部气候区LCZ）与地表温度（LST）之间的季节空间变异关系。研究发现NSSR具有显著的空间正相关，且在夏季，紧凑中高层建筑（LCZ 2）相较于低矮植物区表现出显著最高的增温对比（+4.96 °C）。",
+        "plain_tech": "【非硬核白话拆解】它算清了太阳短波辐射打在不同建筑形态（如高楼林立区和绿化区）上是怎么影响夏天温度的。城市气候与热岛效应研究者能用它量化不同建筑小区的夏天“吸热体质”。"
+      }
+    ]
+  }
+}
