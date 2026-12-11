@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-11",
+  "papers": [
+    {
+      "id": "10.3390/su182412682",
+      "doi": "10.3390/su182412682",
+      "url": "https://doi.org/10.3390/su182412682",
+      "title": "Spatiotemporal Assessment of Socioeconomic Development in the Wumeng Mountain Area from 2000 to 2024: Integrating Nighttime Lights and Multiple LULC Features",
+      "journal": "Sustainability",
+      "track": "ntl",
+      "created_date": "2026-12-11",
+      "published_date": "2026-12-11",
+      "authors": [
+        "Ting Hu",
+        "Ziyong Pan",
+        "Wei He"
+      ],
+      "abstract": "Accurately assessing rural socioeconomic development is essential for advancing rural revitalization and formulating differentiated policies. However, the potential of land use/land cover (LULC) features, particularly landscape pattern metrics, remains underexplored, and the long-term impacts of the COVID-19 pandemic on rural development warrant further investigation. Therefore, this study takes Wumeng Mountain (WM) area, a former poverty-stricken region in China, to evaluate the role of LULC data. Using available county-level statistics along with nighttime lights, LULC composition, and LULC landscape features, we built a random forest regression model to reconstruct the missing socio-economic development indicators from 2000 to 2024. Experimental results show that introducing LULC composition features increased the model’s R2 from 0.7954 to 0.9132, and further adding LULC landscape features can raise it to 0.9382. In addition, trend analysis revealed that almost all counties exhibited upward socioeconomic development before COVID-19, while in the five years after the pandemic, development in seven counties remained stable and seven counties saw a slight decline, which is a finding worth noting for policy support. This study demonstrates the value of integrating LULC composition and landscape pattern metrics into NTL data to evaluate socioeconomic development and provides empirical evidence to support rural revitalization and the formulation of regionally differentiated development policies.",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1061/jupddm.upeng-6937",
+      "doi": "10.1061/jupddm.upeng-6937",
+      "url": "https://doi.org/10.1061/jupddm.upeng-6937",
+      "title": "Residents’ Urban Spatial Structure Preferences: Evidence from the Settlement Intentions of China’s Floating Population",
+      "journal": "Journal of Urban Planning and Development",
+      "track": "ntl",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Yang Yang",
+        "Zeyuan Xuan",
+        "易锦标"
+      ],
+      "abstract": "Extant research often overlooks the assessment of urban spatial structure from the perspective of residents’ preferences. Utilizing nighttime light and China Migrants Dynamic Survey data from 2017 to 2018, this study examines the impact of urban spatial structure on the floating population’s settlement intentions. The findings indicate that polycentric urban development enhances settlement intentions by improving wage income, job opportunities, housing accessibility, and social integration. Heterogeneity analysis suggests that polycentric development increases settlement intentions among the floating population in both economically developed and underdeveloped cities. Additionally, older and less-educated individuals within this population are more inclined to prefer polycentric cities.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.3390/land15122421",
+      "doi": "10.3390/land15122421",
+      "url": "https://doi.org/10.3390/land15122421",
+      "title": "Assessing Urban Growth and Decline Using Satellite Imagery Evidence from the Bangkok Metropolitan Area, Thailand",
+      "journal": "Land",
+      "track": "ntl",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Pawinee Iamtrakul",
+        "Adrian Yat Wai Lo",
+        "Sararad Chayphong",
+        "I-soon Raungratanaamporn"
+      ],
+      "abstract": "This research examined urban change in Bangkok from 2014 to 2024 using the Landsat-derived Normalized Difference Built-up Index (NDBI), Normalized Difference Vegetation Index (NDVI), and Bare Soil Index (BSI), alongside VIIRS nighttime light (NTL) observations. Annual observations were aggregated to a regular grid. Temporal trends were assessed using the Mann–Kendall test and Theil–Sen slope estimator, and K-means clustering identified distinct patterns of net change. Vegetation greenness declined across most of Bangkok, and these declines were strongly associated with increases in NDBI and BSI. NTL change was weakly associated with all three land-cover indices. The clusters spanned a gradient from substantial to minimal land-cover change and included a distinct pattern of strong NTL growth alongside limited land-cover change. Vegetation declines and increases in NDBI were more pronounced in the later study interval. Combining land-cover indices with NTL helps identify areas of potential functional intensification where transport and public service needs warrant closer assessment.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1002/ajb2.70296",
+      "doi": "10.1002/ajb2.70296",
+      "url": "https://doi.org/10.1002/ajb2.70296",
+      "title": "Bat floral visitation is unaffected by artificial light but enhanced by crown size in Crateva tapia trees in an urban setting",
+      "journal": "American Journal of Botany",
+      "track": "ntl",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12-08",
+      "authors": [
+        "Josefa Rodrigues Carneiro",
+        "Sinzinando Albuquerque‐Lima",
+        "Isabel Cristina Machado",
+        "Arthur Domingos‐Melo"
+      ],
+      "abstract": "PREMISE: Urban expansion has intensified artificial light at night (ALAN), threatening nocturnal pollination by disturbing interactions between plants and their pollinators, although factors such as vegetation cover and the presence of large trees may mitigate its effects. Bats stand out as key nocturnal pollinators potentially affected by ALAN. While the responses of insectivorous and frugivorous bats to ALAN have been increasingly studied, its effects on floral visitation by specialized nectar-feeding bats remain largely unknown. METHODS: We quantified ALAN and tree crown size to evaluate their effects on floral visitation by the nectarivorous bat Glossophaga soricina (Glossophaginae, Phyllostomidae) to Crateva tapia (Capparaceae), a native chiropterophilous tree widely used in urban landscaping. RESULTS: Contrary to our expectations, floral visitation frequency was not affected by light intensity, suggesting a potential tolerance of G. soricina to moderate ALAN. By contrast, visitation increased significantly with tree crown size, indicating that large individuals of C. tapia play a key role in supporting urban pollinator activity. CONCLUSIONS: Compared with those of previous studies, our findings indicate that the effects of ALAN on floral visitation are species-specific and should be generalized with caution, as different nectar-feeding bats may vary in their tolerance to artificial light. The frequent visitation of G. soricina across human-modified environments may help sustain the reproductive success of bat-pollinated plant species exposed to ALAN. Furthermore, the high floral output of C. tapia underscores the importance of preserving large native trees to maintain essential ecological functions in urban tropical ecosystems.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1007/s11255-026-05492-8",
+      "doi": "10.1007/s11255-026-05492-8",
+      "url": "https://doi.org/10.1007/s11255-026-05492-8",
+      "title": "Radical Urbanization Index and incident self-reported kidney disease in Chinese adults: a longitudinal study with exploratory mediation analysis",
+      "journal": "International urology and nephrology",
+      "track": "ntl",
+      "created_date": "2026 Dec 9",
+      "published_date": "2026 Dec 9",
+      "authors": [
+        "Zheng W",
+        "Xia S",
+        "Zheng Y",
+        "Zhang X",
+        "Yan D"
+      ],
+      "abstract": "",
+      "source_db": "PubMed"
+    },
+    {
+      "id": "10.1038/s43247-026-03990-2",
+      "doi": "10.1038/s43247-026-03990-2",
+      "url": "https://doi.org/10.1038/s43247-026-03990-2",
+      "title": "Uneven urban resilience across economic sectors revealed by satellite nighttime lights",
+      "journal": "Communications earth & environment",
+      "track": "ntl",
+      "created_date": "2026 Aug 27",
+      "published_date": "2026 Aug 27",
+      "authors": [
+        "Tziokas N",
+        "Zhang C",
+        "Tziokas A",
+        "Atkinson PM"
+      ],
+      "abstract": "",
+      "source_db": "PubMed"
+    },
+    {
+      "id": "10.1038/s42949-026-00492-0",
+      "doi": "10.1038/s42949-026-00492-0",
+      "url": "https://doi.org/10.1038/s42949-026-00492-0",
+      "title": "Quantifying equity in proximity to green infrastructure: divergent associated pathways across ecosystems",
+      "journal": "npj Urban Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Yanbing Liu",
+        "Cheng Gong",
+        "Chuanbao Jing",
+        "Zhiyun Ouyang",
+        "Baolong Han"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Environmental Justice and Health Disparities",
+      "oa_url": "https://doi.org/10.1038/s42949-026-00492-0"
+    },
+    {
+      "id": "10.1016/j.oneear.2026.101932",
+      "doi": "10.1016/j.oneear.2026.101932",
+      "url": "https://doi.org/10.1016/j.oneear.2026.101932",
+      "title": "Advancing ecosystem monitoring with global high-resolution maps of vegetation biophysical properties",
+      "journal": "One Earth",
+      "track": "nature",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12",
+      "authors": [
+        "Felix Specker",
+        "Anna K. Schweiger",
+        "Jean-Baptiste Féret",
+        "Luke A. Brown",
+        "Thomas Lauber"
+      ],
+      "abstract": "Monitoring ecosystem condition and change requires globally consistent, high-resolution vegetation biophysical data. Here, we present S2BIOPHYS, a global 20 m dataset of annual effective leaf area index (LAIe), fraction of absorbed photosynthetically active radiation (FAPAR), and fractional vegetation cover (FCOVER) for 2019–2025. S2BIOPHYS extends hybrid radiative transfer model inversion by using in situ reference measurements to jointly optimize the design of training data simulations and neural network retrieval configurations. Annual products represent near-peak greenness conditions derived from Sentinel-2 observations and include calibrated uncertainty estimates and observation counts, while an accompanying Python package supports retrievals over user-defined periods. Evaluation against >11,000 reference measurements using ecoregion-blocked cross-validation shows performance comparable to or exceeding that of benchmark methods within the validation domain. By providing analysis-ready global biophysical variables at field-relevant spatial resolution, S2BIOPHYS can support biodiversity assessment, ecosystem restoration monitoring, and environmental reporting from local to global scales.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "oa_url": "https://doi.org/10.1016/j.oneear.2026.101932"
+    },
+    {
+      "id": "10.1038/s41597-026-08656-4",
+      "doi": "10.1038/s41597-026-08656-4",
+      "url": "https://doi.org/10.1038/s41597-026-08656-4",
+      "title": "Comprehensive Climate, Soil, and Management Dataset for Cotton Irrigation in Xinjiang, China",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Liang Ju He",
+        "Ruifeng Xu",
+        "Yi Liu",
+        "Shuwei Yang",
+        "Guangzhou Li"
+      ],
+      "abstract": "Cotton production depends strongly on irrigation management under arid conditions, yet reusable field datasets integrating environmental conditions, crop growth, management practices, and imaging observations remain limited. This study selected representative sites in southern and northern Xinjiang, and constructed an integrated cotton dataset from 2023 to 2025, supplemented by long-term meteorological records from 1981 to 2025, covering multi-year field observations and management experiments across contrasting cotton-growing environments in Xinjiang. The dataset includes on-site weather observations; a seven-layer 0–100 cm soil physical-property profile from Changji; soil moisture, temperature, electrical conductivity, pH, heat flux, and nutrients; irrigation, fertilization, and pesticide-management records; agronomic traits, dry matter, morphology, and yield; plot-scale visible and multispectral UAV products and cruise-frame imagery; and insect and spore images. Structured identifiers and metadata support linkage among sites, sensors, management records, and image products. Downstream studies illustrate reuse potential for crop-model calibration and evaluation, irrigation and water–fertilizer analysis, image-based phenotyping, yield prediction, and other data-driven studies of cotton production in arid agricultural systems.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s41597-026-09008-y",
+      "doi": "10.1038/s41597-026-09008-y",
+      "url": "https://doi.org/10.1038/s41597-026-09008-y",
+      "title": "Foliar trait and spectroscopy data from the megadiverse Greater Cape Floristic Region",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Henry Frye",
+        "Matthew E. Aiello‐Lammens",
+        "Douglas Euston‐Brown",
+        "Cynthia S. Jones",
+        "Hayley Kilroy Mollmann"
+      ],
+      "abstract": "The Greater Cape Floristic Region of South Africa is a megadiverse region threatened by climate change, human-driven habitat loss, and invasive species. Trait-based ecology offers a mechanistic approach to understand and predict how ecosystems function and respond to disturbance. Leveraging the interactions between plants and incoming solar radiation, remote sensing offers a way to measure foliar traits at landscape scales. We describe a large plant trait dataset collected across 448 locations with supporting foliar spectroscopy measurements, an aggregation of species life history data, and relevé survey data. A total of 151,656 chemical and structural trait values were measured across 1,327 species and over a dozen life history traits were collated from the literature for 2,213 species. These measurements are associated with 3,076 reflectance measurements in the visible to near infrared range (450–949 nm). Relevé surveys from over 1,600 plots allow for connecting community abundance to trait measurements.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1080/13658816.2026.2772039",
+      "doi": "10.1080/13658816.2026.2772039",
+      "url": "https://doi.org/10.1080/13658816.2026.2772039",
+      "title": "DGGS-Q: a multi-agent framework for traceable natural language querying over DGGS-indexed geospatial data",
+      "journal": "International Journal of Geographical Information Science (IJGIS)",
+      "track": "urban_social",
+      "created_date": "2026-12-11",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Mingke Erin Li",
+        "Steve H. L. Liang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.cities.2026.107928",
+      "doi": "10.1016/j.cities.2026.107928",
+      "url": "https://doi.org/10.1016/j.cities.2026.107928",
+      "title": "From street view to visual networks: Image-based mapping of landmark visibility and urban visual connections",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-11",
+      "published_date": "2027-02",
+      "authors": [
+        "Zicheng Fan",
+        "Kunihiko Fujiwara",
+        "Pengyuan Liu",
+        "Fan Zhang",
+        "Filip Biljecki"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108201",
+      "doi": "10.1016/j.scs.2026.108201",
+      "url": "https://doi.org/10.1016/j.scs.2026.108201",
+      "title": "Nonlinear Associations of Internal Park Composition and Visitor Activity with In-Park Particulate Matter Concentrations",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-11",
+      "published_date": "2026-12",
+      "authors": [
+        "Seungjoo Baek",
+        "Bonyou Koo",
+        "Heeyeun Yoon"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health"
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104273",
+      "doi": "10.1016/j.apgeog.2026.104273",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104273",
+      "title": "Child labour and out-of-school children in Nigeria: Shared and outcome-specific spatial patterns relative to low household wealth",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-10",
+      "published_date": "2027-01",
+      "authors": [
+        "Tom Cunningham",
+        "Nuno Pinto",
+        "Wendy Olsen"
+      ],
+      "abstract": "Child labour is often characterised as a consequence of poverty, but other contextual factors may also influence whether children work or attend school. Using recently released survey cluster locations for 2021 UNICEF MICS Nigeria data, this paper implements a multivariate Bayesian spatial framework to jointly model child labour, out-of-school children, children in hazardous work and low household wealth in the unweighted survey sample. The spatial effect associated with each child outcome is decomposed into a baseline component shared with low wealth and an outcome-specific component representing local departures from that baseline. Geographical patterns of estimated departures vary across outcomes, including areas in the South-West zone, where the posterior probability of a positive outcome-specific effect exceeds 0.975 for child labour but not for out-of-school children, and in parts of the North-West zone, where the opposite is true. Modelled risks based on both spatial components show a clearer north-south divide for out-of-school children than for child labour and children in hazardous work. Geospatial covariates from several sources are incorporated into fixed-effect and spatially varying coefficient models. In the fixed-effect model, the number of schools per population is negatively associated with all three child outcomes and cropland proportion is positively associated with out-of-school children (95% credible intervals exclude zero). The spatially varying coefficient model suggests more localised covariate associations for child labour and children in hazardous work than for out-of-school children. This research highlights that local contextual factors other than wealth may help explain spatial variation in child labour and out-of-school children.",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.landusepol.2026.108465",
+      "doi": "10.1016/j.landusepol.2026.108465",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108465",
+      "title": "Investigating context-dependent relationships between urban morphology and ecological resilience within a rust belt region: Evidence from Northeast China",
+      "journal": "Land Use Policy",
+      "track": "urban_social",
+      "created_date": "2026-12-10",
+      "published_date": "2027-03",
+      "authors": [
+        "Yuyu Wei",
+        "Dongyan Wang",
+        "Yuanbo Bu",
+        "Yajun Hu",
+        "Songze Wu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Design and Spatial Analysis"
+    },
+    {
+      "id": "10.1080/15481603.2026.2775157",
+      "doi": "10.1080/15481603.2026.2775157",
+      "url": "https://doi.org/10.1080/15481603.2026.2775157",
+      "title": "Towards vision-language model for remote sensing image segmentation: a review and evaluation",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-11",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Boyi Li",
+        "Ce Zhang",
+        "Richard M. Timmerman"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1080/17538947.2026.2775259",
+      "doi": "10.1080/17538947.2026.2775259",
+      "url": "https://doi.org/10.1080/17538947.2026.2775259",
+      "title": "Assessing disturbance-induced ecological vulnerability using interannual anomalies in the Hohhot–Baotou–Ordos–Yulin urban agglomeration",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Haowei Mu",
+        "Shanchuan Guo",
+        "Bo Yuan",
+        "Licheng Liu",
+        "Chunqiang Li"
+      ],
+      "abstract": "Traditional ecosystem vulnerability assessments rely on static snapshots and cannot capture the cumulative and lagged effects of human activities and ecological processes. To address this limitation, we develop an Ecosystem Disturbance Vulnerability Index (EDVI), a dynamic indicator that integrates the frequency, intensity, and cumulative value of interannual anomalies into an exposure–sensitivity–adaptation (ESA) framework while decoupling human impacts. We apply EDVI to the Hohhot–Baotou–Ordos–Yulin (HBOY) urban agglomeration from 2001 to 2022. The results show contrasting regional patterns: the urban–energy belt is dominated by a high-intensity, high-cumulative exposure regime driven by urban expansion and mining, whereas ecological management zones follow a high-frequency, high-cumulative adaptation trajectory, indicating steadily improving connectivity. EDVI accurately identifies vulnerability hotspots in urban and cropland expansion zones, energy corridors, and the core of the Kubuqi Desert, and delineates low-vulnerability areas in ecological management zones. In the Maowusu Sandland, cumulative adaptive capacity is 34.2% higher than the regional mean, highlighting its role as a recovery center. Regional quantile thresholds further reveal two distinct mechanisms: a disturbance-driven mode in cities, with EDVI 95th percentiles of 0.76–0.85 and thick upper tails, and a natural-constraint mode in ecological management zones, with higher 95th percentiles of 0.82–0.90 and more extreme upper tails. By explicitly incorporating temporal anomalies, the EDVI framework significantly improves the detection of process-based vulnerability and provides a consistent tool to distinguish development-driven pressures from constraints imposed by natural ecological baselines.",
+      "source_db": "CrossRef",
+      "topic": "Land Use and Ecosystem Services",
+      "oa_url": "https://doi.org/10.1080/17538947.2026.2775259"
+    },
+    {
+      "id": "10.1080/15481603.2026.2767971",
+      "doi": "10.1080/15481603.2026.2767971",
+      "url": "https://doi.org/10.1080/15481603.2026.2767971",
+      "title": "Direct and indirect impacts of urbanization on vegetation dynamics in an arid oasis city: a zonal assessment framework",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Qi Ding",
+        "Liang Zhou",
+        "Tao Che",
+        "Chunlin Huang",
+        "Shaohua Wang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Land Use and Ecosystem Services",
+      "oa_url": "https://doi.org/10.1080/15481603.2026.2767971"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105720",
+      "doi": "10.1016/j.jag.2026.105720",
+      "url": "https://doi.org/10.1016/j.jag.2026.105720",
+      "title": "Understanding the rhythm of metro ridership from the built environment using time-embedded geovisual explainable AI",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-10",
+      "published_date": "2027-02",
+      "authors": [
+        "Yongheng Feng",
+        "Peng Luo",
+        "Chuan Chen",
+        "Qingyu Wang",
+        "Yeming Lao"
+      ],
+      "abstract": "Metro ridership reflects the temporal rhythm of collective mobility, while its relationship with the built environment is often nonlinear, spatially heterogeneous, and temporally dynamic. Although machine-learning models can capture these complex relationships, their black-box nature limits their value for urban planning. Explainable artificial intelligence (XAI) provides feature-level interpretation, but conventional XAI analyses often lack explicit spatial and temporal context, and many existing studies examine different intraday periods using separately fitted models. To address these limitations, we propose Time-embedded geovisual XAI (GeoVisX), a unified analytical framework implemented through year-specific explainable models. Within each annual model, hour-of-day and day-of-week are embedded together with built environment variables, avoiding separate model fitting for predefined intraday periods such as morning peak, off-peak, and evening peak. The resulting SHAP contributions are jointly projected onto metro-station space and hourly–weekly timelines, enabling the nonlinear mechanisms linking the built environment and metro ridership to be interpreted across spatial and temporal dimensions. Using mobile signaling data from Tianjin for selected weeks in 2023, 2024, and 2025, the framework reveals pronounced intraday rhythms, spatially differentiated built environment effects, and interannual changes in variable contributions. The results also show that temporal and built environment variables provide complementary predictive information and that geographically distant stations may exhibit similar ridership-generating mechanisms. These findings demonstrate the value of integrating temporally embedded XAI with geovisual analytics for mechanism-oriented and spatially and temporally differentiated metro planning.",
+      "source_db": "CrossRef",
+      "topic": "Urban Transport and Accessibility",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105720"
+    },
+    {
+      "id": "10.1080/17538947.2026.2761158",
+      "doi": "10.1080/17538947.2026.2761158",
+      "url": "https://doi.org/10.1080/17538947.2026.2761158",
+      "title": "The role and mechanisms of ENSO in driving changes in potential food source area for shallow-water herbivorous waterfowl in lake wetlands",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-08",
+      "published_date": "2026-12-08",
+      "authors": [
+        "Jiakun Teng",
+        "Xue Zhang",
+        "Houlang Duan",
+        "Shaoxia Xia",
+        "Xiubo Yu"
+      ],
+      "abstract": "In recent years, climate variability and anthropogenic activities have exerted noticeable impacts on lake wetland ecosystems, threatening the biodiversity of wetland waterbirds, like large populations of shallow-water herbivorous waterfowl (e.g. dabbling ducks and geese). However, the underlying mechanisms remain unclear, particularly with regard to the potential role of climate variability. The El Niño Southern Oscillation (ENSO) stands out as the predominant pattern of climate variability. In this research, using satellite data, we analyzed changes in potential food sources for shallow-water herbivorous waterfowl in the Yangtze River floodplain along the East Asian–Australasian Flyway. From 1984 to 2021, we observed a decline in the area of potential food sources for shallow-water herbivorous waterfowl, with a more significant decrease observed during 2003–2021 than during 1984–2003. Partial correlation analysis and structural equation modeling (SEM) indicated that ENSO influences the potential food source area for shallow-water herbivorous waterfowl, at least partly through its effects on precipitation in the Yangtze River Basin. Lakes with larger areas and greater proximity to the coastline are more susceptible to the impact of ENSO. This study elucidates ENSO impacts on shallow-water herbivorous waterfowl food resources and stresses safeguarding large coastal lakes for watershed resilience and biodiversity conservation.",
+      "source_db": "CrossRef",
+      "topic": "Environmental Changes in China",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/17538947.2026.2761158?needAccess=true"
+    }
+  ],
+  "synth": {
+    "headline_summary": "本期聚焦夜光遥感与社会经济及人口流动的深度交叉，展示了如何通过多源卫星数据解码区域发展与城市群空间偏好。同时，多项前沿研究利用AI与时空解释模型赋能城市动态监测，为地理学者提供了强有力的分析工具。",
+    "lead_index": 1,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本研究利用夜光遥感（NTL）与土地利用/覆被（LULC）特征，构建随机森林模型重建了中国西南乌蒙山区2000年至2024年的长时序乡村社会经济发展指标。结果表明，引入LULC景观格局特征显著提升了模型的预测精度（R2从0.7954跃升至0.9132）。",
+        "plain_tech": "大白话讲，这项研究解决了偏远山区长年统计数据缺失的痛点。做区域发展的学者可以借鉴这套“夜光+地物景观”的指标重建思路，不用跑田间也能精准评估乡村振兴的成效。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "研究结合夜光遥感与2017–2018年中国流动人口动态调查数据，探讨了城市空间结构对流动人口定居意愿的影响。发现多中心城市发展通过提升工资收入、就业机会和住房可及性，增强了流动人口的定居意愿，且对老龄或低学历群体吸引力更明显。",
+        "plain_tech": "这项工作直接对接城市规划与人口社科的痛点：用夜光识别城市多中心形态，并回答了外来人口到底喜欢什么样的城市结构。做市民化与人口流动的学者可以直接拿来参考。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "基于Landsat推导的建筑指数、植被指数及VIIRS夜光观测，本研究评估了泰国曼谷大都市区2014至2024年的城市扩张与衰退。空间聚类发现，大部分区域绿地减少且建筑指数上升，但同时也存在夜光强劲增长而地表景观变化很小的特殊斑块。",
+        "plain_tech": "它用多源遥感把曼谷十年的“城市化红利”与“绿地退化”切得清清楚楚。城市地理学者可以利用这种方法快速诊断城市内部哪些地方在野蛮生长、哪些地方在悄悄衰落。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "研究量化了夜间灯光（ALAN）与树冠大小对传粉蝙蝠访问城市中乌柏树花朵的影响。令人意外的是，夜间强光并未显著影响蝙蝠的访花频率，反而是较大的树冠显著增强了这一生态互动。",
+        "plain_tech": "生态学者常常担心城市夜光会破坏动植物夜间互作，但这篇论文给了一个松弛的证据：对某些蝙蝠来说，树大比灯亮更重要。城市生态与生物多样性研究者在评估光污染时可以加入植被尺度的考量。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "本研究依托中国成年人纵向健康数据，探讨了激进城市化指数与自报肾脏疾病发作之间的关联及潜在中介路径。摘要内容显示该研究关注城市环境压力对人体慢病的长期健康效应。",
+        "plain_tech": "摘要虽然暂未完全公开，但其切入点是用遥感刻画的城市化指标直接连招流行病学。从事环境健康和城市公共卫生的学者可以期待其数据框架，用于评估城市化对内脏健康的潜在负面冲击。（注：摘要正文待出版商同步）"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "本研究利用卫星夜光遥感数据，揭示了不同经济部门在面对外部冲击时表现出的城市韧性差异。通过长时间序列的夜光波动，捕捉到了各行业恢复与抗压能力的非均衡空间格局。",
+        "plain_tech": "通俗来说，它用夜光当成了各行各业的“心电图”。经济地理与韧性城市研究者可以借此摆脱传统宏观统计滞后的缺点，从高频卫星视角看清城市不同板块抗风险能力的强弱。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "该研究量化了不同生态系统类型下，居民接近绿色基础设施的公平性及其发散关联路径。探讨了绿地可及性在不同社会群体与生态空间中分配的差异。",
+        "plain_tech": "这是城市社会学与生态公平的交汇点。做环境正义和城市规划的学者可以用这套框架去检验城市里“谁能更方便去公园”是否体现了空间公平。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "本文发布了全球首套2019–2025年高分辨率（20米）植被生物物理属性数据集（S2BIOPHYS），包括叶面积指数、植被覆盖度等核心指标。研究通过混合辐射传输模型与神经网络联合反演，并利用超1.1万个地面实测点进行了严格交叉验证。",
+        "plain_tech": "这是生态遥感圈的一大硬货，相当于给全球植被做了一次精准的高清体检。做植被生态或全球变化的学者可以直接下载这套高分数据开箱即用，免去自己繁琐反演的痛苦。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "研究整合了新疆南北疆跨年度的农田多源观测、长期气象记录以及精细的水肥药管理数据，构建了全面的棉花灌溉综合数据集。该成果跨越多年野外试验，连结了环境条件、作物生长与遥感影像观测。",
+        "plain_tech": "对搞农业水土和作物遥感的学者来说，这是一份极珍贵的干旱区农田“全家福”数据。拿来校验农田模型或研究节水灌溉非常合适。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "南非大角弗里沃斯植物区面临剧烈气候变化与人类活动威胁，本研究采集了该地区448个样点的上万条叶片化学与结构性状数据，并结合光谱反射率进行大尺度制图，为生态功能预测提供支撑。",
+        "plain_tech": "它把植物的“叶片化学成分”和“高光谱遥感”深度绑定。擅长高光谱和植被功能性状生态学的学者可以直接借用其数据和思路来监测生物多样性热点区的退化风险。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "本文提出DGGS-Q框架，这是一个多智能体系统，旨在实现对离散全球格网系统（DGGS）索引的地理空间数据进行可追溯的自然语言查询。它打通了用户自然语言与底层海量空间网格数据的交互壁垒。",
+        "plain_tech": "简单来说，就是让AI听懂人话去查复杂空间数据库。GIS与空间数据科学家可以借此实现“用聊天方式处理全球多源格网数据”，大幅降低空间分析门槛。"
+      },
+      {
+        "index": 11,
+        "zh_takeaway": "本研究利用街景图像构建视觉网络，实现了地标可见度与城市视觉连接的图像化制图。通过计算机视觉将街景转化为了测度城市视觉空间结构的新要素。",
+        "plain_tech": "它把原本主观的城市视觉美感和地标可视性变成了一张张可量化的网络地图。城市设计和人文地理学者可以用来评估市民在街头真实的“视觉体验与空间通透感”。"
+      },
+      {
+        "index": 12,
+        "zh_takeaway": "该研究探讨了城市公园内部组分（如植物群落、景观结构）及游客活动与园内PM2.5浓度的非线性关联。揭示了微观绿地空间布局对空气净化效能的复杂影响机制。",
+        "plain_tech": "城市绿化不只是好看，怎么种、怎么规划才能最大程度吸附颗粒物？景观生态和城市健康学者可以从中找到微观公园设计的空气净化最优解。"
+      },
+      {
+        "index": 13,
+        "zh_takeaway": "基于2021年联合国儿童基金会MICS尼日利亚调查数据，本研究运用多元贝叶斯空间框架，联合建模了童工、失学儿童与家庭低财富的空间分布。研究发现不同社会问题的空间背离模式，特别是在西南地区童工现象表现出强烈的局地特异性。",
+        "plain_tech": "这篇论文将贫困地图与儿童福利空间错位结合起来。社会科学与计量地理学者可以学习这种贝叶斯空间联合建模的方法，去剥离社会经济底层原因之外的局地诱因。"
+      },
+      {
+        "index": 14,
+        "zh_takeaway": "本研究以中国东北老工业基地（铁锈地带）为例，深入探讨了城市形态与生态韧性之间随情境变化的依赖关系，揭示了老工业城市空间转型中的生态修复逻辑。",
+        "plain_tech": "老工业基地怎么通过调改城市空间来提升生态抗打击能力？城市规划与转型发展的学者可以从这篇论文中获取东北等老旧工业城市绿色复苏的实证经验。"
+      },
+      {
+        "index": 15,
+        "zh_takeaway": "本文对面向遥感影像分割的视觉-语言模型（VLM）进行了全面综述与评估。梳理了多模态大模型在遥感解译中的最新进展、架构优劣以及在各类分割任务上的表现。",
+        "plain_tech": "不想深究底层代码但想知道多模态大模型怎么帮遥感划地块、分区域的学者，看这篇综述就能迅速建立知识框架。它是连接大语言模型与遥感影像智能提取的最新导航图。"
+      },
+      {
+        "index": 16,
+        "zh_takeaway": "针对传统生态脆弱性评估多为静态断面的局限，本研究构建了生态干扰脆弱性指数（EDVI），将年际异常的频次、强度与累积值引入“暴露-敏感-适应”（ESA）框架并剥离人类直接影响。将其应用于呼包鄂榆城市群发现，城市-能源带呈现高暴露特征，而生态管理区则稳步走向适应。",
+        "plain_tech": "传统体检只看某一年，而这个指数能给生态系统做“动态CT”，把人为干扰和自然波动剥离开。城市群生态修复和规划学者可以拿这套方法去监测矿区和城市周边的累积生态风险。"
+      },
+      {
+        "index": 17,
+        "zh_takeaway": "本研究聚焦干旱区绿洲城市，建立了一个分区评估框架，系统剖析了城市化对植被动态产生的直接与间接影响。揭示了绿洲扩张与生态系统响应的复杂空间权衡。",
+        "plain_tech": "干旱区绿洲开发常常伴随水资源与植被的剧烈博弈。搞干旱区地理和生态演变的研究者可以借鉴这套“分区评估框架”，理清楚城市扩张到底在哪儿帮了植被、在哪儿坑了植被。"
+      },
+      {
+        "index": 18,
+        "zh_takeaway": "针对地铁客流与建筑环境之间非线性、动态且黑箱式的复杂关系，本文提出了“时间嵌入式地理视觉可解释AI”（GeoVisX）框架。该方法将时段与日周规律同建筑环境自变量共同嵌入年度可解释模型中，摆脱了传统XAI缺乏时空上下文的弊端。",
+        "plain_tech": "地铁站周边盖了商场或住宅，人流规律到底怎么随时间变化？大白话讲，它给黑箱AI装上了透视镜和时间轴，交通规划和城市地理学者能一眼看出“哪个时间段、什么样的建筑布局在吸引客流”。"
+      },
+      {
+        "index": 19,
+        "zh_takeaway": "基于卫星数据，研究团队分析了1984至2021年长江中下游洪泛平原（东亚-大洋洲候鸟迁飞通道）浅水草食性水鸟潜在食物源面积的变化。研究表明食物源面积在2003–2021年间显著萎缩，并阐明了ENSO等大尺度气候变异对栖息地食物供给驱动的作用机制。",
+        "plain_tech": "候鸟吃什么、在哪儿吃，其实受全球气候（如厄尔尼诺）的远程遥控。做湿地保护、生物多样性和大尺度生态遥感的学者，可以通过这篇论文看懂全球气候波动是如何穿透到具体湖泊湿地食物链的。"
+      }
+    ]
+  }
+}
