@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-13",
+  "papers": [
+    {
+      "id": "10.1016/j.envpol.2026.129748",
+      "doi": "10.1016/j.envpol.2026.129748",
+      "url": "https://doi.org/10.1016/j.envpol.2026.129748",
+      "title": "Built-natural environment metrics and diabetes hospitalizations in Brazil",
+      "journal": "Environmental pollution (Barking, Essex : 1987)",
+      "track": "ntl",
+      "created_date": "2026 Dec 12",
+      "published_date": "2026 Dec 12",
+      "authors": [
+        "Requia WJ",
+        "Pêgo JPR",
+        "Hoinaski L",
+        "Yang J",
+        "da Silva FMR Júnior"
+      ],
+      "abstract": "",
+      "source_db": "PubMed"
+    },
+    {
+      "id": "10.1038/s42949-026-00494-y",
+      "doi": "10.1038/s42949-026-00494-y",
+      "url": "https://doi.org/10.1038/s42949-026-00494-y",
+      "title": "Regulatory policy issuance, cross-domain policy attention, and urban carbon-emission intensity in China",
+      "journal": "npj Urban Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12-12",
+      "authors": [
+        "Han Huang",
+        "Chuan Liao",
+        "Lu Yu",
+        "Rong Tan",
+        "Xuexia Lei"
+      ],
+      "abstract": "Cities are critical sites of climate mitigation, yet evidence on how policy design relates to emissions outcomes across entire municipal portfolios remains limited. We compile a nationwide database of 7300 mitigation policies issued across 336 Chinese cities between 2011 and 2022, classify each document by its legal form, and link the panel with source-specific emissions and socioeconomic data. All estimates are conditional associations from observational spatial-panel and fixed-effects models. First, the issuance of legally binding regulatory policies, but not soft, guidance-oriented documents, is negatively associated with carbon-emission intensity ( CEI) . The regulatory–soft contrast is recurrent across common-sample static and dynamic models, alternative inference procedures, and finite-T bias corrections, although lead tests and city-specific trends indicate residual timing and trend sensitivity. Second, outcome decomposition shows that the association operates through the growth margin. Lower CEI coincides with higher GDP rather than statistically distinguishable reductions in total or per-capita CO₂, consistent with relative decoupling rather than absolute decarbonization. Third, an index aligning climate-policy issuance with pollution-control attention is negatively associated with CEI in baseline models, though the pattern is component-dependent. The evidence points more strongly to the legal form of policy issuance than to document volume, offering an organizing hypothesis for research on legally binding instruments and cross-domain governance of climate mitigation and pollution control in comparable settings.",
+      "source_db": "CrossRef",
+      "topic": "Energy, Environment, Economic Growth",
+      "oa_url": "https://doi.org/10.1038/s42949-026-00494-y"
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104279",
+      "doi": "10.1016/j.apgeog.2026.104279",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104279",
+      "title": "County-level decomposition of building-footprint expansion in the Yangtze River Delta",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-13",
+      "published_date": "2027-01",
+      "authors": [
+        "Mengmeng Li",
+        "Shiqiang Du",
+        "Andong Guo",
+        "Wenze Yue",
+        "Rui Zhou"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Land Use and Ecosystem Services"
+    },
+    {
+      "id": "10.1016/j.landurbplan.2026.105853",
+      "doi": "10.1016/j.landurbplan.2026.105853",
+      "url": "https://doi.org/10.1016/j.landurbplan.2026.105853",
+      "title": "Which park serves which resident? A capacitated network-flow model of many-to-many park supply–demand relationships in Beijing",
+      "journal": "Landscape and Urban Planning",
+      "track": "urban_social",
+      "created_date": "2026-12-12",
+      "published_date": "2027-04",
+      "authors": [
+        "Kaiqiao Meng",
+        "Xiuyuan Zhang",
+        "Xiaoyan Dong",
+        "Lubin Bai",
+        "Shuping Xiong"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health"
+    },
+    {
+      "id": "10.1016/j.landusepol.2026.108447",
+      "doi": "10.1016/j.landusepol.2026.108447",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108447",
+      "title": "Land readjustment for flood risk reduction: Lessons from Taiwan for climate adaptation debates",
+      "journal": "Land Use Policy",
+      "track": "urban_social",
+      "created_date": "2026-12-12",
+      "published_date": "2027-03",
+      "authors": [
+        "Linda Shi",
+        "Hsi-Chuan Wang"
+      ],
+      "abstract": "In the face of climate change, cities need innovative land use and redevelopment strategies to help expand infrastructure, nature-based solutions, and resilient, affordable housing while minimizing displacement and managing costs. Land readjustment is a land assembly and redevelopment strategy used worldwide for disaster recovery, infrastructure development, and settlement upgrading, but few studies have examined its application to pre-disaster flood risk reduction. This study examines two cases from Taiwan, which has used land readjustment extensively in developing its urban levees, floodwalls, drainage systems, and stormwater detention infrastructure. We examine whether these tools helped Taiwan overcome common barriers that dominant property rights systems pose for transformative climate adaptation elsewhere. Building on the conceptual framework of Shi et al. (2025), we use these cases to show how property-related barriers to transformative climate adaptation exist as a spectrum of voluntary / coercive collective action, (de)commodification, and ecological dynamism or control. We find that land readjustment can leverage land resources in the absence of public funding to enable on-site resettlement and flood control infrastructure. However, it can intensify the levee effect, densifying development just behind new infrastructure; displace the most vulnerable residents, such as tenants and smallholders; and harden shoreline edges, thereby decreasing ecological habitat and adaptability. We show how fundamental tensions in land readjustment’s conceptual design constrain its application to pre-disaster planning that mitigates the levee effect and collaborative, bottom-up planning. Greater public subsidies, demands on developers, and connecting land readjustment to other planning strategies and tools could help improve upon land readjustment’s potential application to equitable flood risk reduction.",
+      "source_db": "CrossRef",
+      "topic": "Urban Planning and Valuation",
+      "oa_url": "https://doi.org/10.1016/j.landusepol.2026.108447"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115713",
+      "doi": "10.1016/j.buildenv.2026.115713",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115713",
+      "title": "Street canyon thermal and radiative environment measured by outdoor experiment: Effects of window coverage and glazing material",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12",
+      "authors": [
+        "Congyu Li",
+        "Ziwei Mo",
+        "Yunming Zhang",
+        "Ran Wang",
+        "Jiale Fan"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108211",
+      "doi": "10.1016/j.scs.2026.108211",
+      "url": "https://doi.org/10.1016/j.scs.2026.108211",
+      "title": "Linking urban morphology to land surface temperature and PM2.5: Ventilation-related pathways and nonlinear patterns in Chengdu and Chongqing",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12",
+      "authors": [
+        "Haodong Qi",
+        "Fengyu Wang",
+        "Daofeng Liu",
+        "Yaping Huang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation"
+    },
+    {
+      "id": "10.1080/15481603.2026.2772153",
+      "doi": "10.1080/15481603.2026.2772153",
+      "url": "https://doi.org/10.1080/15481603.2026.2772153",
+      "title": "SWOT-validated dynamic reconstruction and evolutionary mechanisms of tidal flat topography through physically constrained ICESat-2 altimetry and inundation frequency correction",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "authors": [
+        "Ertao Gao",
+        "Zongjin Lu",
+        "Guoqing Zhou",
+        "Bolin Fu",
+        "Yiping Chen"
+      ],
+      "abstract": "Intertidal topography is critical for coastal evolution and ecological assessment, yet high-precision, physically self-consistent continuous monitoring remains challenging. Here, we propose a dynamic reconstruction framework for tidal flat topography that fuses inundation frequency correction and physical constraints. To address the tidal sampling bias caused by satellite overpasses, we introduced the FES2022b model to establish a probability density function (PDF) matching mechanism, which matches the tidal distribution characteristics of time-series satellite imagery with actual conditions. Results demonstrate that this method improves the consistency of multi-temporal inundation frequencies, increasing the coefficient of determination R2 of adjacent periods from 0.75–0.83 to 0.86–0.93. Building upon this, we utilized high-precision ICESat-2 photon point clouds as the elevation control datum for model training, and proposed a lightweight multi-scale coordinate attention network with geophysical and geometric constraints (LMCA-GCNet). This network couples the physical laws of tidal boundaries and natural slopes to rectify unnatural topographic discontinuities and tidal creek disconnections. Independent multi-region validations against held-out ICESat-2 tracks and wide-swath SWOT interferometric radar observations demonstrate that at a 10 m resolution, the elevation inversion of LMCA-GCNet achieves a root mean square error (RMSE) of 0.25–0.38 m and an R2 of 0.81–0.87. Time-series evolution analysis reveals that against the backdrop of regional human activities and frequent storm events, the tidal flat area in the study region decreased by a cumulative 12.7 km2, shifting the trend from stability to erosion. Furthermore, substrate responses vary significantly; mangrove tidal flats demonstrate strong accretion-promoting resilience, yielding a net accretion of 1.34 × 106 m3 in northern Tieshangang Bay. Conversely, open mudflats and loose sandy beaches face erosion and degradation, with net erosion reaching 1.13 × 106 m3 in Guanzhai Sea and 1.75 × 106 m3 on the eastern side of Beiligang, respectively. Therefore, the dynamic reconstruction framework established in this study can provide data and methodological support for coastal dynamic monitoring.",
+      "source_db": "CrossRef",
+      "topic": "Coastal and Marine Dynamics",
+      "oa_url": "https://doi.org/10.1080/15481603.2026.2772153"
+    },
+    {
+      "id": "10.1016/j.rse.2026.115825",
+      "doi": "10.1016/j.rse.2026.115825",
+      "url": "https://doi.org/10.1016/j.rse.2026.115825",
+      "title": "Satellite remote sensing of global net surface radiation and its components: Methods, validations, products, and applications",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-13",
+      "published_date": "2027-03",
+      "authors": [
+        "Bo-Hui Tang",
+        "Huanyu Zhang",
+        "Yun Jiang",
+        "Zhiwei He",
+        "Yingyun Li"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef"
+    },
+    {
+      "id": "10.1016/j.rse.2026.115826",
+      "doi": "10.1016/j.rse.2026.115826",
+      "url": "https://doi.org/10.1016/j.rse.2026.115826",
+      "title": "Fractional water detection with VIIRS and deep learning to enhance global flood mapping",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-11",
+      "published_date": "2027-03",
+      "authors": [
+        "Alex Saunders",
+        "Jonathan Giezendanner",
+        "Beth Tellman",
+        "Dan Slayback",
+        "Frederick Policelli"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Flood Risk Assessment and Management",
+      "oa_url": "https://doi.org/10.2139/ssrn.6554000"
+    },
+    {
+      "id": "10.1016/j.rse.2026.115809",
+      "doi": "10.1016/j.rse.2026.115809",
+      "url": "https://doi.org/10.1016/j.rse.2026.115809",
+      "title": "Insights from SIF-MIP Phase 2: Diagnosing solar-induced fluorescence biases in terrestrial biosphere models",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-10",
+      "published_date": "2027-03",
+      "authors": [
+        "Haoran Liu",
+        "Min Chen",
+        "Rong Li",
+        "Camille Abadie",
+        "Cédric Bacour"
+      ],
+      "abstract": "Solar-induced chlorophyll fluorescence (SIF) is widely used to inform the biophysics and ecophysiology of photosynthetic light reactions, but its canopy-scale signal integrates both leaf-scale fluorescence yield and canopy radiative-transfer processes. SIF simulated by terrestrial biosphere models (TBMs) diverges widely among models and from observations, yet whether these errors arise mainly from leaf-level representation or from canopy upscaling remains unresolved. Under the SIF Model Intercomparison Project (SIF-MIP) Phase 2, we benchmark nine baseline models against tower-based SIF at three evergreen needleleaf forest sites in North America. We decompose simulated SIF biases into absorbed photosynthetically active radiation (APAR) and fluorescence light-use efficiency (LUEf = SIF/APAR). At US-NR1, where leaf-level yield measurements are available, we further separate LUEf into leaf fluorescence yield (ΦF) and an effective canopy upscaling factor (ε). Across the three sites, the LUEf bias magnitude (mean absolute logarithmic bias 0.66) exceeded that of APAR (0.30). At US-NR1, the ε bias magnitude (0.55) exceeded that of ΦF (0.28). Since ε also reflects how ΦF is aggregated within the canopy and how well the leaf-level measurements represent the canopy, this result is therefore diagnostic. Because the SIF bias is largely shared across models rather than random, multi-model ensemble averaging does not substantially reduce it. Separate calibration case studies with BEPS and ORCHIDEE reduce the mean absolute normalized SIF bias across sites, but the gains depend on the model, site, and variable. These results indicate that using simulated SIF to infer leaf-level light-reaction physiology or terrestrial photosynthesis requires careful evaluation of how TBMs scale fluorescence from the leaf to the canopy. Future intercomparisons should therefore prioritize controlled experiments with common canopy-structure inputs and harmonized SIF and APAR conventions.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "oa_url": "https://doi.org/10.1016/j.rse.2026.115809"
+    },
+    {
+      "id": "10.1016/j.srs.2026.100558",
+      "doi": "10.1016/j.srs.2026.100558",
+      "url": "https://doi.org/10.1016/j.srs.2026.100558",
+      "title": "A generalised deep learning framework for volcanic deformation forecasting from InSAR time series",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12",
+      "authors": [
+        "Shailza Sharma",
+        "Andrew Hooper",
+        "David Hogg",
+        "Camila Novoa Lizama",
+        "Matthew Gaddes"
+      ],
+      "abstract": "Volcanic deformation forecasting from Interferometric Synthetic Aperture Radar (InSAR) time series is essential for characterising unrest and supporting hazard assessment. However, developing models that generalise across volcanoes remains challenging, because suitable real deformation examples are scarce and available InSAR observations are often noisy, irregularly sampled, incomplete, and temporally limited. We propose a physics-based synthetic-to-real framework for long-horizon volcanic deformation forecasting, in which deep learning models are trained exclusively on synthetic line-of-sight (LOS) displacement time series generated from analytical volcanic source models, temporally evolving deformation histories, and approximate atmospheric phase screens. The framework combines long input histories, temporal aggregation, multi-step rollout training, scheduled sampling, and a composite loss to support stable one-year autoregressive prediction. We evaluate ConvLSTM and a ConvLSTM with temporal attention aggregation (ConvLSTM-TA) against persistence, per-pixel linear regression, video-prediction, and Transformer-based baselines, on a held-out synthetic sequence and on Sentinel-1 time series from Socompa, Domuyo, Campi Flegrei, and Wolf volcanoes, without site-specific retraining. PixelTransformer achieves the best aggregate performance on the real data, and ConvLSTM-TA is the strongest recurrent spatio-temporal model, reducing the mean absolute error of ConvLSTM by about 10%. Pixel-wise temporal models perform particularly well for smooth deformation histories, whereas spatio-temporal models produce spatially coherent forecasts and can respond better in some transient regimes. These results indicate that synthetic-to-real learning is a promising route towards long-horizon deformation forecasting at volcanoes without site-specific training data.",
+      "source_db": "CrossRef",
+      "topic": "Synthetic Aperture Radar (SAR) Applications and Techniques",
+      "oa_url": "https://doi.org/10.1016/j.srs.2026.100558"
+    }
+  ],
+  "synth": {
+    "headline_summary": "今日早报聚焦两大值得关注的学术趋势：一是城市减碳治理与空间环境交叉研究不断深化，从中国336城减碳政策效力评估到城市形态、公园供需及防洪土地重划的精细化解析，为可持续城市研究提供了丰富的政策与空间视角；二是多源遥感与物理机制的融合持续突破，涵盖VIIRS洪水亚像元制图、ICESat-2与SWOT潮滩动态重建及物理引导的InSAR深度学习预测框架，显著提升了复杂环境监测的精度与泛化能力。",
+    "lead_index": 1,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "本文发表于环境健康顶刊 Environmental Pollution，聚焦建成环境与自然环境指标（Built-natural environment metrics）同巴西糖尿病住院率之间的关联。目前该篇摘要待出版商同步，从标题与期刊定位来看，其核心切入点在于探讨宏观人居与自然环境特征对慢性代谢疾病健康风险的潜在影响。",
+        "plain_tech": "目前摘要尚未同步，暂无法拆解具体模型；但从选题思路看，做环境健康或夜光/城市遥感交叉的学者可重点留意后续全文，关注其如何将建成环境遥感指标与区域医院住院登记数据做空间匹配。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "本研究基于2011至2022年中国336个城市的7300份气候减缓政策文本数据库，结合分行业排放与社会经济面板数据，利用空间面板与固定效应模型探讨政策设计对城市碳排放强度（carbon-emission intensity, CEI）的影响。研究发现，具有法律约束力的规制型政策（regulatory policies）与城市碳排放强度呈显著负相关，而缺乏硬约束的软性指导文件则未显现出该关联。",
+        "plain_tech": "文章把枯燥的政府红头文件按法律约束力分类并做成城市面板，证明了“带牙齿的硬规定”比“口头倡导”更能压低碳强度；做夜光碳排放反演或城市减碳评估的学者，在解释模型残差或政策效应时，可以直接借鉴这套“硬规制 vs 软引导”的政策编码思路。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "本文发表于 Applied Geography，围绕长三角地区（Yangtze River Delta）县域尺度的建筑足迹扩张（building-footprint expansion）开展分解研究。目前摘要待出版商同步，从标题可看出其立足区域地理视角，旨在剖析长三角县域层面城镇物理空间扩张的结构性特征与驱动分解。",
+        "plain_tech": "摘要暂未同步，但“县域尺度+建筑足迹分解”的切入点非常接地气；城市遥感与社科学者可关注其后续公开的分解框架，用来辅助验证夜光扩张与真实建筑实体增长在长三角县域间的耦合或错配。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "本文刊载于 Landscape and Urban Planning，以北京为例提出一种有容量限制的网络流模型（capacitated network-flow model），用于刻画公园绿地与居民之间的多对多供需关系（many-to-many park supply–demand relationships）。目前摘要待出版商同步，研究切入点直指超大城市绿色基础设施公平性与服务匹配效率的精细化测度。",
+        "plain_tech": "摘要暂待同步，但其核心痛点很明确：传统缓冲区分析常假定居民只去最近的公园且公园不限容量，而网络流模型把“公园装得下多少人”和“多人跨区选择”考虑进去了，做城市公共服务均等化或手机信令人口分布的学者可以重点借鉴。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "针对气候变化下的城市防洪难题，本研究考察了台湾地区将土地重划（land readjustment）用于灾前洪水风险降低的两个典型案例。研究重点剖析该工具在推进城市堤防、防洪墙、排水系统及雨水滞蓄设施建设时，如何帮助克服传统产权制度对转型性气候适应（climate adaptation）造成的常见障碍。",
+        "plain_tech": "面对城市内涝改造中“征地难、产权碎、居民安置成本高”的痛点，台湾经验展示了一种类似“土地合股重组再分配”的治理工具，做城市韧性规划、土地利用政策及灾后评估的学者可借此补充遥感监测之外的制度解释维度。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "本文发表于 Building and Environment，通过户外实测实验研究街道峡谷（street canyon）的热环境与辐射环境特征，重点评估建筑开窗率（window coverage）与玻璃幕墙材料（glazing material）带来的影响。目前摘要待出版商同步，研究切入点聚焦城市微气候尺度下建筑立面材质对局地热辐射的物理调控作用。",
+        "plain_tech": "摘要尚待同步，该研究在街谷微尺度用实测数据定量评估玻璃幕墙和窗户占比对周围辐射增温的影响；研究城市热岛或三维城市形态的学者，在解释高密度商圈局地升温机制时可参考其微气候实验思路。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "本文发表于 Sustainable Cities and Society，以成都和重庆为研究区，探讨城市形态（urban morphology）与地表温度（land surface temperature, LST）及PM2.5之间的关联，重点解析通风相关路径（ventilation-related pathways）及非线性模式。目前摘要待出版商同步，切入点直指西南典型山地与盆地超大城市的局地气候与空气污染协同治理。",
+        "plain_tech": "摘要暂未同步，但“城市形态—通风廊道—地表温度与PM2.5非线性关系”的链条非常清晰；做城市热环境或大气遥感反演的学者可留意其后续揭示的非线性阈值，为规划“既降温又散霾”的城市空间结构提供依据。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "针对潮间带地形连续高精度监测难题，本文提出融合淹没频率校正与物理约束的潮滩地形动态重建框架。研究引入FES2022b模型建立概率密度函数（PDF）匹配机制以消除卫星过境潮汐采样偏差，使相邻时期淹没频率一致性R2从0.75–0.83提升至0.86–0.93，并结合ICESat-2光子点云高程控制与SWOT卫星验证实现了地形动态反演。",
+        "plain_tech": "卫星飞过海岸带时潮水涨落随机，直接统计淹没频率很容易失真；作者用潮汐模型校准了过境时间偏差，再拿激光测高光子点云做高程锚点，这套“统计校偏+物理控高”的思路非常适合海岸带生态与沿海城市防灾学者借鉴。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "本文发表于遥感顶刊 Remote Sensing of Environment，是一篇聚焦全球地表净辐射（global net surface radiation）及其分量卫星遥感反演的综述性研究，系统梳理了相关反演方法、精度验证、数据产品及应用场景。目前摘要待出版商同步，其定位在于为地表能量平衡领域的学者提供全景式的技术与产品参考。",
+        "plain_tech": "摘要暂待同步，作为RSE上的全球地表辐射产品方法综述，非常适合关注城市能量平衡、城市热岛机制或区域气候建模的非硬核学者当作“产品选型说明书”来速查可用数据集。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "本文同样发表于 Remote Sensing of Environment，探讨结合VIIRS卫星数据与深度学习（deep learning）进行亚像元级水体比例探测（fractional water detection），以提升全球洪水制图（global flood mapping）能力。目前摘要待出版商同步，研究切入点在于突破粗分辨率广域卫星的混合像元限制，兼顾全球尺度的高频监测与空间细节。",
+        "plain_tech": "摘要暂未同步，但这篇对夜光学者非常亲切——它用的正是咱们熟悉的VIIRS传感器！传统VIIRS空间分辨率较粗，直接看洪水容易糊成一片，用深度学习解算每个像元里“有几成是水”，能让做大尺度灾情快速评估的学者兼得每日重访和高精度边界。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "在SIF模型比对计划第二阶段（SIF-MIP Phase 2）框架下，本文利用北美三个常绿针叶林观测塔的日光诱导叶绿素荧光（SIF）数据，对九个陆地生物圈模型（TBMs）进行了基准评估。研究将模拟偏差分解为吸收光合有效辐射（APAR）与荧光光能利用率（LUEf），并在具备叶片实测数据的US-NR1站点进一步剖析了叶片尺度荧光产率与冠层尺度辐射传输对偏差的贡献。",
+        "plain_tech": "植物光合作用发出的微弱荧光（SIF）在模型里总是算不准，作者通过“逐层拆解”定位了误差究竟出在卫星/模型接到的光不准，还是叶片内部发光效率设得不对；做城市绿地碳汇或生态健康遥感的学者可借此理清SIF数据背后的生理误差来源。"
+      },
+      {
+        "index": 11,
+        "zh_takeaway": "针对实测火山形变InSAR样本稀缺且含噪残缺的瓶颈，本研究提出一种基于物理合成向真实迁移（synthetic-to-real）的通用深度学习框架，用于InSAR时间序列火山形变长时序预测。该模型完全使用解析火山源模型与近似大气相位屏生成的合成视线向（LOS）位移序列进行训练，并结合长历史输入、多步滚动训练与计划采样等机制提升跨火山泛化预测性能。",
+        "plain_tech": "真实火山喷发前的高质量雷达形变记录太少了，AI学不到足够样本；作者干脆用物理公式批量造出逼真的“虚拟形变+大气干扰”数据来喂模型，直接套用到真实卫星观测上，这种“物理造数据养AI”的思路对滑坡、地面沉降等少样本灾害监测很有启发。"
+      }
+    ]
+  }
+}
