@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-14",
+  "papers": [
+    {
+      "id": "10.1038/s41598-026-82949-x",
+      "doi": "10.1038/s41598-026-82949-x",
+      "url": "https://doi.org/10.1038/s41598-026-82949-x",
+      "title": "A probability-based loss framework for assessing ecological risks from land use change with nonlinear threshold mechanisms",
+      "journal": "Scientific Reports",
+      "track": "ntl",
+      "created_date": "2026-12-13",
+      "published_date": "2026-12-13",
+      "authors": [
+        "Shihao Liu",
+        "Jinchuan Huang"
+      ],
+      "abstract": "Ecosystem services (ESs) constitute a critical nexus linking human well-being to ecosystem processes, while land use change (LUC) directly alters ES supply by modifying ecosystem structure and function. The Yangtze River Economic Belt (YREB), as one of China’s most economically dynamic regions, has experienced substantial LUC and associated ecological pressures, underscoring the need for systematic ecological risk assessment (ERA). In this study, an integrated framework was developed to quantify LUC-induced ecological risk (ER) by combining LUC probability with associated ES losses. Specifically, the Land Change Modeler (LCM) was used to simulate land use transitions and estimate future LUC probabilities, the InVEST model was employed to quantify changes in key ESs and associated losses, and XGBoost coupled with SHAP analysis was applied to identify dominant drivers and characterize their nonlinear effects and threshold responses. From 2000 to 2020, cropland declined to 29.79% of the YREB, while forest increased to 46.49% and built-up land expanded rapidly. Future LUC probabilities were generally high, with Class III and Class IV change areas accounting for 44.37% and 43.66% of the region, respectively. ER exhibited pronounced spatial heterogeneity, with higher-risk areas concentrated in the eastern and central regions and lower-risk areas in the west. Driver analysis identified nighttime light index (NTL), elevation (DEM), population density (PD), and normalized difference vegetation index (NDVI) as the four most influential factors, contributing 24.52%, 12.32%, 8.93%, and 8.92%, respectively, and revealed significant nonlinear threshold effects. These findings demonstrate the effectiveness of integrating LUC probability, ES losses, and nonlinear driver analysis for regional ER assessment and provide scientific support for ecological risk management, land use optimization, and sustainable development planning in the YREB.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1080/15487733.2026.2771356",
+      "doi": "10.1080/15487733.2026.2771356",
+      "url": "https://doi.org/10.1080/15487733.2026.2771356",
+      "title": "Governing in the dark: municipal LED streetlighting under decentralized governance",
+      "journal": "Sustainability Science Practice and Policy",
+      "track": "ntl",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12-12",
+      "authors": [
+        "Avri Eitan",
+        "Lihi Barkan",
+        "Itay Aner",
+        "Inna Nisenbaum",
+        "Camille Labrousse"
+      ],
+      "abstract": "Municipalities and energy-efficiency programs promote light-emitting diode (LED) streetlighting to reduce energy use and maintenance costs, yet the environmental consequences depend on how lighting is configured and governed. LED systems can differ in intensity, spectrum, shielding, spatial coverage, and operating schedule, producing markedly different levels of artificial light at night (ALAN). Where binding national limits on ALAN are absent, municipalities nevertheless act within a plural regulatory field of road-safety standards, technical norms, voluntary guidance, and local rules. This article asks how local governance configurations shape the material outcomes of LED streetlighting transitions. A comparative case study of three deliberately contrasting Israeli localities combines qualitative analysis of documents and interviews with street-level and satellite observations of nighttime illumination. The analysis identifies three configurations: (1) procurement-led standardization supported by strong operational capacity but limited environmental analytical capacity and participatory access; (2) institutionally embedded stewardship combining formal local guidelines and expert routines; and (3) negotiated adaptation in which community mobilization assembled new analytical and political capacity during implementation. The findings show that local-government discretion is neither inherently environmentally harmful nor sufficient for environmentally attentive outcomes. Its effects depend on how municipal authorities and other local actors frame lighting, organize authority and expertise, and translate environmental knowledge into procurement and implementation. The study contributes a governance-centered account of how a common efficiency technology is configured into divergent nighttime environments across contrasting local settings.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1038/s43247-026-04261-w",
+      "doi": "10.1038/s43247-026-04261-w",
+      "url": "https://doi.org/10.1038/s43247-026-04261-w",
+      "title": "Near real time reconstruction of multilevel tropical cyclone wind fields at hurricane resolving scales",
+      "journal": "Communications Earth & Environment",
+      "track": "nature",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12-12",
+      "authors": [
+        "Xinhai Han",
+        "Xiaohui Li",
+        "Jingsong Yang",
+        "Guoqi Han",
+        "Zeyi Niu"
+      ],
+      "abstract": "Tropical cyclone wind fields span a broad circulation and a compact inner core, whose multilevel structure is poorly resolved in coarse global analyses. We present QiFeng-NRT, trained on Hurricane Analysis and Forecast System (HAFS) analyses to reconstruct five-level horizontal vector wind fields on a 3 km grid from Global Forecast System (GFS) analyses and contemporaneous storm intensity and size. Across 991 samples from 33 unseen storms, HAFS-referenced mean absolute errors in maximum wind speed and radius of maximum wind decrease by 46% and 35% relative to GFS. Dropsonde and independent synthetic aperture radar (SAR) comparisons show reduced strong-wind underestimation and improved inner-core radial structure. SAR-referenced inner-core radial-profile error decreases by 56% to 7.40 m s −1, close to HAFS (6.31 m s −1). Second-scale network inference supports historical and near-real-time reconstruction. Combining global circulation information with storm intensity and size constraints enables reconstruction of unresolved inner-core structure, providing a basis for investigating the spatial distribution and structural diversity of multilevel tropical cyclone winds.",
+      "source_db": "OpenAlex"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115716",
+      "doi": "10.1016/j.buildenv.2026.115716",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115716",
+      "title": "Prototyping High-Rise Office buildings with Multi-Source Open Data: A Local Data-Driven Approach",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-13",
+      "published_date": "2026-12",
+      "authors": [
+        "Jinchen Lin",
+        "Mingyue Xu",
+        "Hao Wang",
+        "Shaobo Chen",
+        "Shangjie He"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "3D Modeling in Geospatial Applications"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108208",
+      "doi": "10.1016/j.scs.2026.108208",
+      "url": "https://doi.org/10.1016/j.scs.2026.108208",
+      "title": "Beyond canopy cover: Vertical building–tree relationships and neighborhood PM₁₀ across South Korea",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-13",
+      "published_date": "2026-12",
+      "authors": [
+        "Jinhee PARK",
+        "Hyungkyoo KIM",
+        "Jongho WON"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health"
+    },
+    {
+      "id": "10.1016/j.scs.2026.108198",
+      "doi": "10.1016/j.scs.2026.108198",
+      "url": "https://doi.org/10.1016/j.scs.2026.108198",
+      "title": "From generic landscapes to sustainable urban infrastructure: physical saturation thresholds and organ-specific health benefits in older adults",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-13",
+      "published_date": "2027-01",
+      "authors": [
+        "Yu Chen",
+        "Gengyuan Liu",
+        "Qing Yang",
+        "Francesco Gonella",
+        "Zhifeng Yang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115708",
+      "doi": "10.1016/j.buildenv.2026.115708",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115708",
+      "title": "2D and 3D structures of vegetation and buildings impact air temperature: Diurnal and seasonal variations in Changsha, China",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12",
+      "authors": [
+        "Yuyao Liao",
+        "Wei Liao",
+        "Xin Li",
+        "Yang Li",
+        "Xiaoma Li"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation"
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115707",
+      "doi": "10.1016/j.buildenv.2026.115707",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115707",
+      "title": "Pedestrian-height microclimate associated with urban vitality after built-environment control: Evidence from Hefei, China",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12",
+      "authors": [
+        "Wei Xuan",
+        "Juntao Shu",
+        "Li Zhang",
+        "Yufang Ma"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105719",
+      "doi": "10.1016/j.jag.2026.105719",
+      "url": "https://doi.org/10.1016/j.jag.2026.105719",
+      "title": "Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-13",
+      "published_date": "2027-02",
+      "authors": [
+        "Bruno K. Cardenas Morales",
+        "Saríah Fanny Oré Gálvez",
+        "Walter V. Castro Aponte",
+        "Rubén Ñaupari Molina",
+        "Solón Dante Carhuallanqui Ibarra"
+      ],
+      "abstract": "Andean dry forests are highly fragmented and climatically variable ecosystems, yet their patch-level temporal dynamics remain poorly understood. We assessed vegetation change across 152 dry-forest patches in Huanta, Peru, using 12 semiannual Sentinel-2 observations from 2018 to 2024 and four vegetation indices (NDVI, SAVI, MSAVI, and EVI). We integrated patch-level Sen slopes, population and spatial-block inference, linear mixed-effects models, semiannual vegetation contrast analysis, patch-level clustering, and spatially validated machine learning. Although individual Mann–Kendall tests provided little evidence of significant patch-level trends after multiple-testing correction, 71–75% of patches exhibited negative Sen slopes across indices, and population-level bootstrap inference supported a consistent directional shift toward decline. Mixed-effects models provided complementary evidence of negative temporal effects after accounting for seasonality, semiannual precipitation, and patch-level environmental covariates. The strongest signal involved seasonal dynamics: 92–96% of patches showed declining calendar-based semiannual vegetation contrasts, with negative mean and median trends remaining robust under 2-, 3-, and 4-km spatial-block resampling, although this pattern was strongly sensitive to the inclusion of 2023. Clustering identified two descriptive patch typologies, separating relatively stable/lower-variability patches from declining/higher-variability patches. Temporally matched precipitation analyses revealed an exploratory, non-monotonic pattern of precipitation–vegetation associations across semiannual lags. Spatial cross-validation substantially reduced machine-learning performance relative to random partitioning, but Random Forest retained modest predictive skill for SAVI, MSAVI, and EVI (mean spatial R 2 = 0.161–0.174); held-out permutation importance consistently identified elevation as the strongest predictive contributor. These results reveal that Andean dry-forest change is expressed through both a population-level shift in vegetation trajectories and a spatially robust but temporally sensitive contraction of semiannual spectral contrasts, while remaining heterogeneous among forest patches. The study provides a reproducible patch-level framework for detecting and spatially validating subtle vegetation change in fragmented dryland landscapes.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105719"
+    },
+    {
+      "id": "10.1080/15481603.2026.2775695",
+      "doi": "10.1080/15481603.2026.2775695",
+      "url": "https://doi.org/10.1080/15481603.2026.2775695",
+      "title": "A dual-reference dynamic fitting sea target transformation (DSTT) method for spaceborne one-dimensional L-band microwave interferometric radiometer",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12-12",
+      "authors": [
+        "Bingxu Li",
+        "Hao Liu",
+        "Xing Tong",
+        "Donghao Han",
+        "Cheng Zhang"
+      ],
+      "abstract": "Spaceborne one-dimensional L-band microwave interferometric radiometers provide wide-swath ocean brightness temperature (TB) observations, but their reconstruction accuracy is limited by ill-posed inversion, antenna-pattern uncertainty, and Faraday-rotation-induced TB variability. For Microwave Imager Combined Active and Passive (MICAP) onboard the Chinese Ocean Salinity Mission (COSM), conventional fixed reference target transformation is insufficient because a fixed ocean reference scene cannot represent the global antenna-frame TB distribution under varying ionospheric conditions. Here, we propose a dual-reference dynamic fitting sea target transformation (DSTT) method, which dynamically combines two stable ocean reference regions from the Northern and Southern Hemispheres to construct a synthetic reference scene for each target observation. In MICAP L-radiometer ideal simulation, DSTT reduces the average single-polarization TB RMSE by approximately 42% and the polarization-averaged TB RMSE by 40% compared with STT. For MICAP in-orbit observations, DSTT reduces the corresponding RMSEs by approximately 25% and 20%, respectively. These results show that DSTT improves the representativeness of the differential reference region, reduces the residual visibility entering the ill-posed inversion, and provides a robust reconstruction approach with lower reconstruction errors for spaceborne one-dimensional L-band microwave interferometric radiometers.",
+      "source_db": "CrossRef",
+      "topic": "Soil Moisture and Remote Sensing",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2775695?needAccess=true"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.12.005",
+      "doi": "10.1016/j.isprsjprs.2026.12.005",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.005",
+      "title": "A vegetation-snow model to map meter-scale snow depth in interior Alaska",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-12",
+      "published_date": "2027-02",
+      "authors": [
+        "Caiyun Zhang",
+        "Thomas A. Douglas",
+        "David Brodylo",
+        "Dragos A. Vas",
+        "Lauren Bosche"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Cryospheric studies and observations"
+    },
+    {
+      "id": "10.1016/j.jag.2026.105730",
+      "doi": "10.1016/j.jag.2026.105730",
+      "url": "https://doi.org/10.1016/j.jag.2026.105730",
+      "title": "Performance and limitations of hyperspectral data for chlorophyll-a retrieval with random forest modeling across optical water types",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-11",
+      "published_date": "2027-02",
+      "authors": [
+        "Bruno Rech",
+        "Cláudio Clemente Faria Barbosa",
+        "Astrid Bracher",
+        "Júlio César Pimenta dos Santos",
+        "Áurea Maria Ciotti"
+      ],
+      "abstract": "Hyperspectral imagery may improve chlorophyll-a (Chla) retrieval, but its benefits over multispectral sensors across optical regimes remain unclear. We assessed how spectral information content affects random forest (RF) Chla retrievals using an in situ bio-optical database from globally distributed inland and coastal waters (N = 4,611) classified into eight optical water types (OWTs). We compared multispectral and hyperspectral models across OWTs: M1A, based on Sentinel-2 Multispectral Imager (MSI); M1B, based on Sentinel-3 Ocean and Land Colour Instrument (OLCI); M2, based on z-scored Environmental Mapping and Analysis Program’s (EnMAP) bands; and M3, based on EnMAP hyperspectral attributes. We also evaluated Chla retrievals from EnMAP imagery using 44 match-ups from Brazilian waters, representing six of the eight OWTs, and compared results based on remote-sensing reflectance ( R r s ) corrected with the Modular Inversion Program (MIP) and ACOLITE. The results show that higher atmospheric-correction accuracy does not necessarily yield more accurate Chla retrievals, as for the EnMAP match-ups, overall spectral MdSA was lower for R r s corrected with MIP (18.7%) than with ACOLITE (26.7%), but Chla MdSA was lower with ACOLITE (48–57%) than with MIP (60–73%). We found that the benefit of hyperspectral information depended on optical complexity, feature engineering, and the multispectral baseline: the best overall improvement was of M2 over M1A (16%), with the greatest OWT-based improvements in OWT 1 (the clearest waters); the worst overall result was of M3 over M1B (−10%), with the greatest OWT-based error increase in OWT 6 (the most eutrophic waters). The results suggest that EnMAP hyperspectral data add value for Chla monitoring by improving retrieval accuracy in clearer, oligotrophic coastal and inland waters and offering richer spectral sampling than sensors with limited Chla-related bands such as Sentinel-2 MSI. Compared to sensors with dedicated Chla bands such as Sentinel-3 OLCI, hyperspectral gains are generally significant for clearer, oligotrophic waters (OWTs 1–3), but only marginally better (or not) for eutrophic waters (OWTs 4–8). Furthermore, fine-scale spectral features (model M3) suffered from R r s noise, and atmospheric correction remains an important source of uncertainty.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105730"
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.043",
+      "doi": "10.1016/j.isprsjprs.2026.11.043",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.043",
+      "title": "PhysTID: Physically-Motivated Spatio-Temporal Infrastructure Disaster Assessment from multi-temporal remote sensing imagery",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-11",
+      "published_date": "2027-02",
+      "authors": [
+        "Yidan Zhang",
+        "Tianqi Wang",
+        "Yingchao Feng",
+        "Xianghao Zhang",
+        "Wenhui Diao"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Infrastructure Maintenance and Monitoring"
+    }
+  ],
+  "synth": {
+    "headline_summary": "本期早报聚焦于城市与生态遥感的交叉融合，亮点包括利用多源数据与模型评估长江经济带生态风险，以及探索分散治理下地方LED路灯转换对夜间灯光（ALAN）环境的影响。这些研究展现了遥感技术在人居环境与可持续发展管理中的前沿应用。",
+    "lead_index": 1,
+    "items": [
+      {
+        "index": 0,
+        "zh_takeaway": "该研究构建了一个基于概率的损失框架，用于评估长江经济带（YREB）土地利用变化（LUC）引起的生态风险。研究结合了Land Change Modeler（LCM）模拟、InVEST生态系统服务评估以及XGBoost和SHAP可解释性分析，定量揭示了生态风险及其驱动机制。",
+        "plain_tech": "【非硬核白话拆解】这项研究帮环保和规划学者理清了“土地怎么变、生态损失在哪里、谁是幕后黑手”。你可以借用这套“模拟+评估+归因”的组合拳，来科学预测区域开发中的生态红线问题。"
+      },
+      {
+        "index": 1,
+        "zh_takeaway": "本文关注地方分权治理下市镇LED路灯改造对夜间人工光（ALAN）的影响。通过对三个以色列城市进行定性访谈、文件分析并结合街景及卫星观测，揭示了缺乏国家级标准时，多中心地方规则如何塑造实际的光环境结果。",
+        "plain_tech": "【非硬核白话拆解】夜光遥感研究者经常面对LED改造带来的亮度与光谱变化迷思。这篇论文用社会科学与卫星观测相结合的视角告诉你：光污染不仅仅是技术问题，更是地方治理和制度规划的产物。"
+      },
+      {
+        "index": 2,
+        "zh_takeaway": "文章介绍了QiFeng-NRT模型，它基于飓风分析与预报系统（HAFS）进行训练，能够在3公里网格上从全球预报系统（GFS）分析及风暴强度中实时重建五层水平矢量风场。对比验证表明，该方法显著减少了强风低估并改善了核心结构。",
+        "plain_tech": "【非硬核白话拆解】气象与灾害应急学者可以用它来快速获取高分辨率的台风三维风场结构，从而更精准地评估灾害风险。"
+      },
+      {
+        "index": 3,
+        "zh_takeaway": "本研究利用多源开放数据提出了高层办公建筑原型的本地数据驱动构建方法（注：详细摘要待出版商同步）。",
+        "plain_tech": "【非硬核白话拆解】城市建筑学者可以通过这篇论文学习如何利用开源数据快速摸清城市高层写字楼的“底细”，为城市体检和能耗研究提供底层支撑。"
+      },
+      {
+        "index": 4,
+        "zh_takeaway": "该研究探讨了韩国全境超越传统树冠覆盖度的垂直建筑与树木关系及其对邻里PM10浓度的影响（注：详细摘要待出版商同步）。",
+        "plain_tech": "【非硬核白话拆解】城市环境学者能借此思考3D城市形态（高楼与树木的立体组合）是如何影响局部空气质量的，跳出单纯看绿化面积的局限。"
+      },
+      {
+        "index": 5,
+        "zh_takeaway": "本文研究了从通用景观向可持续城市基础设施转变过程中，物理饱和阈值对老年人特定器官健康收益的影响（注：详细摘要待出版商同步）。",
+        "plain_tech": "【非硬核白话拆解】健康地理学和城市规划学者可以参考它来评估社区绿地建多少才够、对老年人健康是否有边际效应递减的现象。"
+      },
+      {
+        "index": 6,
+        "zh_takeaway": "研究以中国长沙为例，分析了植被与建筑的2D和3D结构对气温日变化和季节变化的影响（注：详细摘要待出版商同步）。",
+        "plain_tech": "【非硬核白话拆解】城市气候学者可以利用该研究的立体空间视角，去解释为什么不同街区在不同季节“热得不一样”。"
+      },
+      {
+        "index": 7,
+        "zh_takeaway": "基于中国合肥的实证证据，研究探讨了内置环境调控后与城市活力相关联的行人高度微气候（注：详细摘要待出版商同步）。",
+        "plain_tech": "【非硬核白话拆解】城市社会与微气候学者可以从中寻找“街道设计如何同时让人感到舒适又充满烟火气”的科学依据。"
+      },
+      {
+        "index": 8,
+        "zh_takeaway": "研究评估了秘鲁万塔152个安第斯干旱森林斑块的植被变化，利用2018至2024年的12期Sentinel-2观测及四种植被指数。结果显示，71%至75%的斑块表现出负向Sen斜率，表明生态系统存在隐藏的退化趋势。",
+        "plain_tech": "【非硬核白话拆解】生态遥感学者可以借鉴这套多指数结合、从斑块尺度挖掘森林细微退化信号的方法，用于脆弱生态系统的早期监测。"
+      },
+      {
+        "index": 9,
+        "zh_takeaway": "针对中国海洋盐度任务（COSM）搭载的MICAP辐射计，本研究提出了双参考动态拟合海洋目标转换（DSTT）方法。该方法动态组合南北半球两个稳定的海洋参考区合成目标参考场景，克服了固定参考场景的局限。",
+        "plain_tech": "【非硬核白话拆解】微波遥感和海洋遥感研究者可以学习这套创新的定标校正思路，用动态组合的参考目标来提升空间载荷的数据重建精度。"
+      },
+      {
+        "index": 10,
+        "zh_takeaway": "本文构建了一个植被-雪模型来绘制阿拉斯加内陆米级分辨率的雪深（注：详细摘要待出版商同步）。",
+        "plain_tech": "【非硬核白话拆解】寒区水文与生态学者可以关注这套高分辨率填图模型，用来精细化估算高纬度地区的积雪分布及其生态效应。"
+      },
+      {
+        "index": 11,
+        "zh_takeaway": "本研究利用全球4611个内陆和沿海原位生物光学数据库，评估了不同光学水体类型（OWTs）下，高光谱数据（如EnMAP）与多光谱数据（如Sentinel-2/3）在随机森林叶绿素-a反演中的性能与局限。",
+        "plain_tech": "【非硬核白话拆解】水色遥感学者可以看清高光谱到底在哪些水体里比传统多光谱更有优势，为水质监测卫星的数据源选择提供决策参考。"
+      },
+      {
+        "index": 12,
+        "zh_takeaway": "文章提出了PhysTID方法，用于多时相遥感影像的物理驱动时空基础设施灾害评估（注：详细摘要待出版商同步）。",
+        "plain_tech": "【非硬核白话拆解】灾害应急与城市韧性学者可以了解这种结合物理机制的灾害评估框架，更准确地用卫星图评估灾后基础设施损毁情况。"
+      }
+    ]
+  }
+}
