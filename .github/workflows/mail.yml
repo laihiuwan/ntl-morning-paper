@@ -1,0 +1,65 @@
+name: Mail the new issue
+
+# Only sends mail. Claude's scheduled task writes the issue and pushes it to main.
+on:
+  push:
+    branches: [main]
+    paths: ["archive/*.json"]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Issue to send, YYYY-MM-DD"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mail
+
+jobs:
+  mail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Find the issue to send
+        id: issue
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # On a push, only a newly added issue is mailed; corrections to an old one are not.
+          if [ -n "$INPUT_DATE" ]; then
+            day="$INPUT_DATE"
+          else
+            day=$(git diff --name-only --diff-filter=A "$BEFORE" "$GITHUB_SHA" -- 'archive/*.json' | sort | tail -1 | xargs -r basename -s .json)
+          fi
+          if [ -n "$day" ] && ! [[ "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "Not a date: $day"; exit 1
+          fi
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          echo "Issue: ${day:-none}"
+
+      - name: Wait until the web page is live
+        if: steps.issue.outputs.day != ''
+        env:
+          DAY: ${{ steps.issue.outputs.day }}
+        run: |
+          for _ in $(seq 1 24); do
+            curl -sfo /dev/null "https://laihiuwan.github.io/ntl-morning-paper/$DAY.html" && exit 0
+            sleep 10
+          done
+          echo "::warning::The page is not live yet; sending anyway."
+
+      - name: Send
+        if: steps.issue.outputs.day != ''
+        env:
+          DAY: ${{ steps.issue.outputs.day }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_TO: ${{ secrets.GMAIL_TO }}
+        run: python3 paper.py mail --date "$DAY" | tee out.txt && grep -q MAIL_OK out.txt

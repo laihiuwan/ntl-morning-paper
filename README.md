@@ -11,7 +11,7 @@
 3. Claude 读完候选，选出 10 到 16 篇，写导读和白话解读，规范见 [CLAUDE.md](CLAUDE.md)。
 4. `paper.py publish` 核对稿件（导读里的每个数字都必须出现在原文标题或摘要里），存档并重建网页。
 
-由 Claude 的定时任务每天早上运行，不再使用 GitHub Actions。
+由 Claude 的定时任务每天早上运行。新一期推送到 `main` 后，`.github/workflows/mail.yml` 把它寄到邮箱；在 Actions 页手动运行它并填日期，可以补发任意一期。
 
 ## 网页
 
@@ -27,7 +27,7 @@
 python paper.py prepare    # 抓取候选
 python paper.py publish    # 校验 work/notes.json 并出刊
 python paper.py rebuild    # 改了样式后重排全部往期
-python paper.py mail       # 发送今天这期，需先按 .env.example 配置 .env
+python paper.py mail       # 从本机发送今天这期（平时自动寄出，无需运行），需先配置 .env
 ```
 
 改关注的期刊和关键词：编辑 `fetch_papers.py` 开头的 `NTL_REGEX`、`RS_URBAN_REGEX`、`JOURNAL_TRACK_BY_ISSN`。
