@@ -1,0 +1,494 @@
+{
+  "date": "2026-12-17",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.3390/land15122457",
+      "doi": "10.3390/land15122457",
+      "url": "https://doi.org/10.3390/land15122457",
+      "title": "Dynamic Evolution and Driving Factors of Spatial Correlation Networks for County-Level Carbon Emissions in the Tianshan North Slope Urban Agglomeration",
+      "journal": "Land",
+      "track": "ntl",
+      "created_date": "2026-12-15",
+      "published_date": "2026-12-15",
+      "authors": [
+        "Jing Liu",
+        "Shuiqing Yu",
+        "Jiawei Zhang"
+      ],
+      "abstract": "Accurately identifying the structural characteristics and evolutionary mechanisms of spatial carbon emissions correlation networks is essential for promoting coordinated emission reduction and green, low-carbon development in urban agglomerations. Focusing on 27 counties in the Tianshan North Slope Urban Agglomeration, this study estimates county-level carbon emissions from nighttime light data (2004–2021), constructs a potential carbon-association network using a modified gravity model, and applies social network analysis and a Stochastic Actor-Oriented Model to examine network structure, dynamics, and associated factors. Four results emerge. (1) The network is sparse and cyclical: density peaks at 0.2607 in 2009, and scale follows expansion, contraction and recovery around a persistent core–periphery structure. (2) Core counties are net receivers of potential association ties and peripheral counties are net senders. (3) No stable bidirectional-spillover block has formed; ties follow a net-sending → broker → net-receiving gradient. (4) Transitions are associated mainly with out-degree (21.7%) and transitivity (14.1%) among endogenous factors, and with exogenous attributes (53.2% in total), economic development and urbanization being the strongest. These results locate the nodes and phases at which coordinated intervention is most likely to be effective, while the constructed nature of the network limits inference to structural description rather than actual potential association ties.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3390/agriculture16242764",
+      "doi": "10.3390/agriculture16242764",
+      "url": "https://doi.org/10.3390/agriculture16242764",
+      "title": "Urban Shrinkage and Agricultural Economic Resilience in China: Empirical Evidence from Double Machine Learning",
+      "journal": "Agriculture",
+      "track": "ntl",
+      "created_date": "2026-12-15",
+      "published_date": "2026-12-15",
+      "authors": [
+        "Chuanzeng Jiang",
+        "Yanhong Feng",
+        "Huijiao Hu",
+        "Liming Chen"
+      ],
+      "abstract": "Changes in population mobility and regional development patterns have drawn growing attention to the agricultural implications of urban shrinkage. Using balanced panel data for 290 prefecture-level cities in China from 2012 to 2023, this paper applies double machine learning (DML) to examine the relationship between urban shrinkage and agricultural economic resilience. Urban shrinkage is measured by the average annual proportional decline in nighttime light intensity relative to the base year, while agricultural economic resilience is measured using a dimensionless entropy-weighted composite index covering resistance, recovery, and innovation. Higher values of the two indices indicate greater urban shrinkage and stronger underlying resilience capacity, respectively. The baseline results reveal a positive conditional association between urban shrinkage and agricultural economic resilience, with an estimated coefficient of 0.0081 that is statistically significant at the 5% level. This positive association generally persists across alternative specifications, although its magnitude varies. Mechanism analyses provide evidence consistent with agricultural production services and environmental improvement as potential transmission channels rather than establishing causal mediation. Subgroup estimates suggest possible regional variation in this relationship. These findings extend the understanding of agricultural economic resilience in the context of urban–rural restructuring and provide a reference for optimizing resource allocation and developing differentiated agricultural support policies amid population decline.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s44304-026-00315-3",
+      "doi": "10.1038/s44304-026-00315-3",
+      "url": "https://doi.org/10.1038/s44304-026-00315-3",
+      "title": "Nightlights after the disaster: a synthetic-data proof of concept for flood recovery monitoring in Somalia",
+      "journal": "npj natural hazards.",
+      "track": "ntl",
+      "created_date": "2026-12-14",
+      "published_date": "2026-12-14",
+      "authors": [
+        "Mohamed Muhudin Ali"
+      ],
+      "abstract": "Recovery from flood disasters in Somalia is tracked through periodic field assessments that arrive weeks after the event, leaving no high-frequency, town-level recovery signal for anticipatory and post-disaster financing decisions. This paper asks whether daily VIIRS Day-Night Band radiance can serve as such an indicator for six flood-affected Somali towns, Beletweyne, Jowhar, Afgooye, Baardheere, Luuq, and Bu’aale. Because the operational NASA Black Marble, IOM Displacement Tracking Matrix, and FAO Markets Information Program feeds were not accessible for this study, the analysis instead uses calibrated synthetic time series reproducing documented statistical properties of these four data streams; the results are a methodological proof of concept, not empirical evidence of how these towns recovered. Three change-point algorithms, PELT, binary segmentation, and CUSUM, detect flood onset, an exponential model estimates recovery half-life, and k-means clustering groups seventeen town-event combinations into a three-tier typology. On the synthetic panel, PELT recovers all four documented Beletweyne events but at a precision of only 0.25, the online CUSUM detector reaches a precision of 0.10 and a recall of 0.50, the median recovery half-life is 61 days, interquartile range 50 to 83, and lights, displacement, and market activity move together around a single canonical 2018 event. A prototype dashboard illustrates the operational endpoint, with validation on real data the essential next step.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "https://openalex.org/w7252516544",
+      "doi": "",
+      "url": "https://openalex.org/W7252516544",
+      "title": "Myopia in Children and Adolescents: Associated Factors and Prevention Strategies",
+      "journal": "CIPEEX",
+      "track": "ntl",
+      "created_date": "2026-12-14",
+      "published_date": "2026-12-14",
+      "authors": [
+        "Layla Mendonça Rios",
+        "Dannielly Lorena Dias Silva De Morais",
+        "Eduardo Felipe Martins",
+        "Izadora de Oliveira Leite",
+        "Rayanne Andrade Rezende"
+      ],
+      "abstract": "INTRODUCTION: Myopia represents a growing public health problem in childhood and adolescence, associated with behavioral, environmental, and familial factors, in addition to an increased risk of severe ocular complications later in life. OBJECTIVES: Given this context, the objective of this study was to identify, through an integrative literature review, the factors associated with the development and progression of myopia in children and adolescents, as well as strategies that may contribute to its prevention and control. METHODOLOGY: This is an integrative review conducted in the Virtual Health Library (VHL) and LILACS databases, using the search strategy “Myopia AND (Child OR Adolescent) AND (Risk Factors OR Disease Prevention)”, restricted to the last five years, resulting in the selection of nine studies. RESULTS: The results showed that older age, female sex, parental myopia, greater screen time, longer reading and near-work time, and lower hyperopic reserve were associated with a higher risk of myopia, whereas greater time spent in outdoor activities was consistently and dose-dependently associated with a lower risk, with a protective interaction observed between outdoor time and reading time. Exposure to outdoor artificial light at night was also associated with a higher incidence of myopia, particularly among older children. Among interventions, racket sports and visual tracking exercises stood out for controlling axial length and spherical equivalent, and increased outdoor time proved more effective in younger children. Parental knowledge about myopia was associated with greater willingness to adopt preventive measures, but this often failed to translate into effective behavioral change, revealing an intention-behavior gap that was worsened by cost-related barriers. CONCLUSION: It is concluded that myopia in childhood and adolescence results from the interaction of genetic, behavioral, and environmental factors, with outdoor time, reduced screen and near-work time, physical activities with dynamic visual demands, and strengthened parental engagement representing relevant strategies for its prevention and control.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.ufug.2026.129830",
+      "doi": "10.1016/j.ufug.2026.129830",
+      "url": "https://doi.org/10.1016/j.ufug.2026.129830",
+      "title": "What urban trees can and cannot do for land surface temperature: Day–night evidence from four Mediterranean cities",
+      "journal": "Urban Forestry & Urban Greening",
+      "track": "urban_social",
+      "created_date": "2026-12-12",
+      "published_date": "2026-12-12",
+      "authors": [
+        "David Hidalgo García",
+        "Hamed Rezapouraghdam",
+        "Mounia Tahiri",
+        "Antonio Espínola Jiménez",
+        "Nicolás Alfredo López Wood"
+      ],
+      "abstract": "The evidence on urban tree cooling comes almost entirely from daytime observations. Heat-related health risk, however, also peaks on warm nights. This study asked whether tree canopy is associated with land surface temperature (LST) in the same way by day and by night. Seville, Cordoba, Malaga and Granada (southern Spain) were analysed on a 100 m grid in June and August 2025, with about 15,000 cells per condition. Daytime LST came from Landsat 8 and 9 and nighttime LST from ECOSTRESS, without downscaling. Airborne LiDAR separated the amount of tree canopy from its height. These two variables and five descriptors of surface and urban form, seven predictors in total, were modelled with XGBoost and SHAP in the four conditions. Canopy cover was the strongest daytime cooling factor, with a difference of almost 2 °C in median SHAP contributions between the least and most wooded 10% of cells in June. At night its contribution was close to zero and it ranked last in both months. The sky view factor (SVF) led both nighttime conditions. It was positively associated with LST by day and negatively at night, also when trees were removed from its calculation. Canopy height had small effects, of opposite sign by day and at night. The predictors explained 71–75% of daytime and 29–30% of nighttime variation (67–71% and 21–23% under spatial block validation), and nighttime models did not transfer between cities. Stored heat in urban materials may also help explain the nighttime pattern.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.scs.2026.108218",
+      "doi": "10.1016/j.scs.2026.108218",
+      "url": "https://doi.org/10.1016/j.scs.2026.108218",
+      "title": "From Hotspots to Networks: Mapping Thermal-Risk Pinch Points, Corridors, and Long-Term Social-Health Vulnerability",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-14",
+      "published_date": "2026-12",
+      "authors": [
+        "Di Li",
+        "Conghai Wang",
+        "Yixuan Cai",
+        "Zimeng Li",
+        "Qiuyan Qin"
+      ],
+      "abstract": "Climate change and urbanization are intensifying urban heat and cold extremes, yet most thermal-risk assessments remain hotspot-centric, often overlooking spatial bottlenecks where thermal networks intersect with vulnerable populations. To address this gap, this study develops a morphology-based thermal-risk connectivity framework to examine how modeled seasonal thermal networks spatially align with long-term social-health thermal vulnerability in Denton, Texas, USA. Integrating ground-level air-temperature estimates, LiDAR-derived 3D morphology, minimum cumulative resistance modeling, and circuit theory, we identified seasonal heat/cold sources, corridors, pinch-points and networks. We also developed a localized Thermal Risk Vulnerability Index (TRVI) from 31 socio-demographic and health variables to establish a baseline of long-term social-health vulnerability and adaptive capacity under seasonal thermal stress. Results reveal strong seasonal asymmetry. At the block level, the summer heat network showed the strongest vulnerability concentration (mean TRVI = 54.35; 1.53 times the citywide baseline) and exceeded heat sources alone (52.41; 1.48 times), whereas winter network enrichment was weaker (41.77; 1.18 times) and winter cold sources fell slightly below baseline (31.81; 0.90 times). The stronger summer network signal suggests that source-only screening may miss vulnerable block groups located along modeled corridors and pinch-points. These network features provide a season-sensitive basis for field verification and site-specific assessment, though they are interpreted as spatial planning diagnostics rather than direct representations of physical heat flow. Overall, the framework extends urban thermal-risk screening from conventional hotspots to season-specific thermal-risk networks.",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2210670726010930/pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.107977",
+      "doi": "10.1016/j.cities.2026.107977",
+      "url": "https://doi.org/10.1016/j.cities.2026.107977",
+      "title": "Neighborhood environment, activity duration in public spaces, and loneliness among older adults in a high-density urban context",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-15",
+      "published_date": "2027-02",
+      "authors": [
+        "Yongchen Zou",
+        "Melvin Wong",
+        "Pauline E.W. van den Berg",
+        "Astrid D.A.M. Kemperman"
+      ],
+      "abstract": "Creating age-friendly neighborhood environments and public spaces that support older adults' outdoor activities is increasingly recognized as a key strategy for achieving healthy aging. Meanwhile, loneliness has emerged as a growing health concern in recent decades. Yet, the associations between the subjective neighborhood environment, outdoor activity in public spaces, and loneliness among older adults remain insufficiently understood. This study estimated a structural equation model on 7-day diary data and surveys collected from 228 older adults in Xi'an, China. The results revealed that community gardens, parks, and streets are the primary outdoor public spaces where older adults spent time engaging in various activities. A visually appealing neighborhood environment was associated with more time spent on physical activity in community gardens and parks, and less time spent on leisure activity in community gardens. Perceived safety was associated with longer walking duration in parks. Walkability was associated with shorter walking and physical activity durations in the community gardens and lower feelings of loneliness. Moreover, longer walking in parks and longer leisure activity in community gardens were directly related to lower loneliness. In addition, living with children, age, and gender were associated with outdoor activity duration in public spaces and loneliness. The findings of this study can inform planners, designers, and policymakers in designing and managing neighborhood environments and public spaces in high-density cities to support older adults' outdoor activities and create healthier cities and communities.",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.107977",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115721",
+      "doi": "10.1016/j.buildenv.2026.115721",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115721",
+      "title": "A method for measuring nighttime environmental luminance in cities based on drone imagery",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-16",
+      "published_date": "2026-12",
+      "authors": [
+        "Shiya Zhao",
+        "Mingyu Zhang",
+        "Yue Yu",
+        "Yifan Zhang",
+        "Guixin Zhang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.landurbplan.2026.105869",
+      "doi": "10.1016/j.landurbplan.2026.105869",
+      "url": "https://doi.org/10.1016/j.landurbplan.2026.105869",
+      "title": "When can street-view imagery support reliable urban greenery assessment? evidence from 29 Chinese cities",
+      "journal": "Landscape and Urban Planning",
+      "track": "urban_social",
+      "created_date": "2026-12-16",
+      "published_date": "2027-04",
+      "authors": [
+        "Dongwei Liu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.compenvurbsys.2026.102582",
+      "doi": "10.1016/j.compenvurbsys.2026.102582",
+      "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102582",
+      "title": "Self-governed or neighbor-dependent? A theory-guided graph neural network for parcel-level urban land surface temperature prediction",
+      "journal": "Computers, Environment and Urban Systems (CEUS)",
+      "track": "urban_social",
+      "created_date": "2026-12-15",
+      "published_date": "2027-04",
+      "authors": [
+        "Dailuo Zhang",
+        "Minwei Zhao",
+        "Stephen Law",
+        "Jiawang Du",
+        "Cai Wu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1080/15481603.2026.2772147",
+      "doi": "10.1080/15481603.2026.2772147",
+      "url": "https://doi.org/10.1080/15481603.2026.2772147",
+      "title": "Spatiotemporal patterns of crop landscape fragmentation in China from 2001 to 2024",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-15",
+      "published_date": "2026-12-15",
+      "authors": [
+        "Yangyang Fu",
+        "Chaoqing Song",
+        "Xiaojuan Huang",
+        "Wenping Yuan",
+        "Xiuzhi Chen"
+      ],
+      "abstract": "Agricultural landscapes across China exhibit pronounced spatial heterogeneity; however, the long-term dynamics of crop landscape fragmentation remain insufficiently quantified. Using a 30-m resolution dataset encompassing major crops and crop rotation systems nationwide, we mapped the spatial distribution of crop landscape fragmentation and examined its evolution from 2001 to 2024. Our results reveal a largely stable fragmentation regime across space and time. Crop landscape fragmentation index (CLFI) values are largely concentrated between 0.3 and 0.5, and more than 70% of grid cells show no statistically significant change over the past two decades. Further analysis identifies crop area (CA) as the principal factor of spatiotemporal variation in CLFI. A two-dimensional framework integrating CA and CLFI trends indicates that stable CA–CLFI pattern characterize approximately 66% of crop types and rotation systems, underscoring strong structural persistence in China’s crop landscapes. Moreover, CLFI exhibits a nonlinear, threshold-dependent response to CA. CLFI increases with expanding CA, but this effect weakens once CA exceeds approximately one-third of the landscape, indicating a clear threshold. Collectively, this crop-scale assessment provides a systematic and quantitative characterization of agricultural landscape fragmentation in China and establishes a scientific basis for sustainable agricultural planning.",
+      "source_db": "CrossRef",
+      "topic": "Land Use and Ecosystem Services",
+      "oa_url": "https://doi.org/10.1080/15481603.2026.2772147",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/jstars.2026.3762587",
+      "doi": "10.1109/jstars.2026.3762587",
+      "url": "https://doi.org/10.1109/jstars.2026.3762587",
+      "title": "Evaluating Semantic and Spatial Guidance for Foundation Model Segmentation of Small-Scale PV in Remote Sensing Imagery",
+      "journal": "IEEE JSTARS",
+      "track": "top_rs",
+      "created_date": "2026-12-14",
+      "published_date": "2026",
+      "authors": [
+        "Roni Blushtein-Livnon",
+        "Tal Svoray",
+        "Osher Rafaeli",
+        "Michael Dorman",
+        "Itay Fischhendler"
+      ],
+      "abstract": "Spatio-temporal PV data are essential for understanding adoption processes in off-grid regions, yet such data remain largely unavailable. Automated segmentation of remote sensing (RS) imagery offers a promising solution; yet, residential PV systems remain challenging targets because of their small size and sparse distribution, resulting in severe target-background imbalance. Vision-language foundation models (FMs) provide a data-efficient paradigm through prompt-based semantic and spatial guidance, but the relative contribution of different prompt types remains unclear. We systematically evaluate SAM3 for small-scale PV segmentation in RS imagery by comparing textual, geometric, and hybrid prompting, under varying supervision levels, training strategies, spatial resolutions, and imaging conditions. Multi-temporal aerial imagery from a large off-grid rural region serves as a study site, with findings validated across three additional datasets. Prompting strategy emerged as the dominant factor governing model behavior. Textual prompting consistently produced the lowest performance and showed the greatest sensitivity to supervision and imaging conditions. In contrast, spatial guidance substantially improved both segmentation accuracy and robustness. Hybrid prompting achieved the highest accuracy and stability, indicating that semantic and spatial guidance provide complementary information. Most performance gains were achieved with only a few hundred annotated samples, demonstrating strong data efficiency. Transfer learning had limited overall impact, with only modest improvements observed for textual prompting under limited supervision. Overall, our findings establish prompting strategy as a key determinant of SAM3 adaptation, robustness, and generalization, highlighting the potential of promptable FMs for scalable PV mapping in data-constrained off-grid regions.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "oa_url": "https://doi.org/10.1109/jstars.2026.3762587",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/tgrs.2026.3764350",
+      "doi": "10.1109/tgrs.2026.3764350",
+      "url": "https://doi.org/10.1109/tgrs.2026.3764350",
+      "title": "Building Extraction from Remote Sensing Imagery under Hazy and Low-Light Conditions: Benchmark and Baseline",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-15",
+      "published_date": "2026",
+      "authors": [
+        "Feifei Sang",
+        "Wei Lu",
+        "Hongruixuan Chen",
+        "Ye Wang",
+        "Sibao Chen"
+      ],
+      "abstract": "Building extraction from optical Remote Sensing (RS) imagery suffers from performance degradation under real-world hazy and low-light conditions. However, existing optical methods and benchmarks focus primarily on ideal clear-weather conditions. While SAR offers all-weather sensing, its side-looking geometry causes geometric distortions. To address these challenges, we introduce HaLoBuilding, the first optical benchmark specifically designed for building extraction under hazy and low-light conditions. By leveraging a same-scene multitemporal pairing strategy, we ensure pixel-level label alignment and high fidelity even under extreme degradation. Building upon this benchmark, we propose HaLoBuild-Net, a novel end-to-end framework for building extraction in adverse RS scenarios. At its core, we develop a Spatial-Frequency Focus Module (SFFM) to effectively mitigate meteorological interference on building features by coupling large receptive field attention with frequency-aware channel reweighting guided by stable low-frequency anchors. Additionally, a Global Multi-scale Guidance Module (GMGM) provides global semantic constraints to anchor building topologies, while a Mutual-Guided Fusion Module (MGFM) implements bidirectional semantic-spatial calibration to suppress shallow noise and sharpen weather-induced blurred boundaries. Extensive experiments demonstrate that HaLoBuild-Net significantly outperforms state-of-the-art methods and conventional cascaded restoration-segmentation paradigms on the HaLoBuilding dataset, while maintaining robust generalization on WHU, INRIA, and LoveDA datasets. The source code and datasets are publicly available at: https://github.com/AeroVILab-AHU/HaLoBuilding.",
+      "source_db": "CrossRef",
+      "topic": "Automated Road and Building Extraction",
+      "oa_url": "https://arxiv.org/pdf/2604.15088",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/17538947.2026.2772172",
+      "doi": "10.1080/17538947.2026.2772172",
+      "url": "https://doi.org/10.1080/17538947.2026.2772172",
+      "title": "Seasonally resolved mapping of local climate zones with foundation model embeddings and probabilistic temporal inference",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "authors": [
+        "Chongyang Li",
+        "Meiqin Che",
+        "Jieqiong Luo",
+        "Yueqian Cao",
+        "Zhenda Sun"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    }
+  ],
+  "synth": {
+    "headline_summary": "夜光今天有两篇值得细读：天山北坡城市群用夜光估算县级碳排放并构建关联网络，核心县是净接收方、外围县是净发送方；另一篇用双重机器学习发现，中国 290 个地级市中夜光衰退越明显，农业经济韧性反而略高。此外西班牙四城的研究提醒我们，树冠白天能降温，夜里作用接近于零。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "天山北坡城市群：夜光估算的县级碳排放关联网络呈核心—外围结构",
+        "zh_takeaway": "研究问题是 27 个县的碳排放空间关联网络如何演变。作者用 nighttime light data（2004–2021）估算县级碳排放，以 modified gravity model 构建潜在关联网络，再用社会网络分析和 Stochastic Actor-Oriented Model 分析。网络稀疏且呈周期性，density 在 2009 年达到峰值 0.2607；核心县是净接收方，外围县是净发送方，外生属性合计占 53.2%，经济发展和城镇化影响最强。",
+        "plain_tech": "想做区域协同减排的人，可以借这套“夜光估排放、再做网络”的流程看县与县之间谁在带谁。局限是网络本身是构建出来的，只能描述结构，不能当作真实的关联。",
+        "places": [
+          {
+            "name": "天山北坡城市群",
+            "evidence": "Tianshan North Slope Urban Agglomeration",
+            "lat": 43.8,
+            "lon": 87.6,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "夜光衰退的“收缩城市”，农业经济韧性反而略高",
+        "zh_takeaway": "研究问题是城市收缩与农业经济韧性的关系。数据为 290 个地级市 2012 至 2023 年的面板，用 double machine learning 估计，城市收缩以夜光强度的年均下降比例衡量。基准结果显示两者呈正向条件关联，系数为 0.0081，在 5% 水平显著；机制分析中农业生产性服务和环境改善可能是渠道，但作者强调并非因果中介。",
+        "plain_tech": "这是把夜光当作“城市收缩”代理变量的社科用法，做区域经济的人可以直接参考其指标构造。结果只是条件相关，不要读成收缩有利于农业。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "夜光能否追踪索马里洪灾恢复？仅是合成数据的概念验证",
+        "zh_takeaway": "研究问题是每日 VIIRS Day-Night Band radiance 能否作为洪灾后城镇恢复的高频指标。因无法获取 Black Marble 等真实数据，作者用校准过的 synthetic time series，以 PELT、binary segmentation、CUSUM 检测洪水起点，并用指数模型估计恢复半衰期。PELT 找回四次已记录的 Beletweyne 事件，但 precision 仅 0.25；恢复半衰期中位数为 61 天。作者明确说这只是方法验证，不是实证证据。",
+        "plain_tech": "想做灾后恢复监测的人可借其变点加半衰期的流程，但结论要等真实数据验证。目前还不能说明这些城镇真实的恢复情况。",
+        "places": [
+          {
+            "name": "贝莱特文",
+            "evidence": "Beletweyne",
+            "lat": 4.74,
+            "lon": 45.2,
+            "scope": "point"
+          },
+          {
+            "name": "乔哈尔",
+            "evidence": "Jowhar",
+            "lat": 2.78,
+            "lon": 45.5,
+            "scope": "point"
+          },
+          {
+            "name": "阿夫戈耶",
+            "evidence": "Afgooye",
+            "lat": 2.14,
+            "lon": 45.12,
+            "scope": "point"
+          },
+          {
+            "name": "巴尔德雷",
+            "evidence": "Baardheere",
+            "lat": 2.34,
+            "lon": 42.28,
+            "scope": "point"
+          },
+          {
+            "name": "卢格",
+            "evidence": "Luuq",
+            "lat": 3.8,
+            "lon": 42.55,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title_zh": "儿童青少年近视：相关因素与预防，综述提到夜间户外人工光与更高发病有关",
+        "zh_takeaway": "研究问题是儿童青少年近视的相关因素与防控。这是对 VHL 和 LILACS 数据库的 integrative review，纳入九项研究。户外时间越长近视风险越低，呈剂量依赖；夜间户外 artificial light at night 暴露与更高的发病率相关，在较大儿童中更明显。",
+        "plain_tech": "关心夜光与健康的人可当作线索：夜间人工光与近视有关联，但这只是九项研究的综述，不是因果证据。",
+        "places": []
+      },
+      {
+        "index": 4,
+        "title_zh": "树冠白天降温明显，夜里几乎无用：西班牙四城的昼夜对比",
+        "zh_takeaway": "研究问题是树冠与地表温度（LST）的关系白天和夜里是否一致。作者在四座南西班牙城市的 100 m 网格上，用 Landsat 8/9 的白天 LST、ECOSTRESS 的夜间 LST 和机载 LiDAR，以 XGBoost 与 SHAP 建模。树冠覆盖是白天最强的降温因子，六月最疏与最密 10% 网格的 SHAP 中位数相差近 2 °C；夜间其贡献接近零，sky view factor 居首。预测变量解释了白天 71–75%、夜间 29–30% 的变化。",
+        "plain_tech": "做热风险和绿化规划的人要注意，白天的降温证据不能直接搬到夜里。夜间模型在城市之间也迁移不了，换城市得重新建。",
+        "places": [
+          {
+            "name": "塞维利亚",
+            "evidence": "Seville",
+            "lat": 37.39,
+            "lon": -5.99,
+            "scope": "point"
+          },
+          {
+            "name": "科尔多瓦",
+            "evidence": "Cordoba",
+            "lat": 37.89,
+            "lon": -4.78,
+            "scope": "point"
+          },
+          {
+            "name": "马拉加",
+            "evidence": "Malaga",
+            "lat": 36.72,
+            "lon": -4.42,
+            "scope": "point"
+          },
+          {
+            "name": "格拉纳达",
+            "evidence": "Granada",
+            "lat": 37.18,
+            "lon": -3.6,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "从热点到网络：德州丹顿的热风险廊道与社会健康脆弱性",
+        "zh_takeaway": "研究问题是热/冷风险的空间网络与社会健康脆弱人群如何重叠。作者在 Denton 整合气温估计、LiDAR 三维形态、minimum cumulative resistance 和 circuit theory，并用 31 个社会人口与健康变量构建 TRVI。夏季热网络的脆弱性最集中，平均 TRVI 为 54.35，是全市基线的 1.53 倍，高于仅看热源的 52.41；冬季富集较弱，为 1.18 倍。作者认为只筛热点可能漏掉位于廊道上的脆弱街区。",
+        "plain_tech": "做热风险评估的人可以看到，除了热点，连接热点的廊道和瓶颈也值得标出。这是单个城市的结果，推广要谨慎。",
+        "places": [
+          {
+            "name": "丹顿",
+            "evidence": "Denton",
+            "lat": 33.21,
+            "lon": -97.13,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title_zh": "西安老年人：邻里环境与公共空间活动时长同孤独感相关",
+        "zh_takeaway": "研究问题是邻里环境、公共空间活动时间与老年人孤独感的关系。作者对西安 228 位老人做了 7 天日记和问卷，用 structural equation model 分析。社区花园、公园和街道是主要活动空间；步行性与更低的孤独感相关，在公园走得更久、在社区花园休闲更久都与更低孤独感直接相关。",
+        "plain_tech": "做适老城市设计的人可借用其“日记加问卷”的活动时长测法。样本只有 228 人，且是相关而非因果。",
+        "places": [
+          {
+            "name": "西安",
+            "evidence": "Xi'an",
+            "lat": 34.34,
+            "lon": 108.94,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title_zh": "用无人机影像测量城市夜间环境亮度的方法",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 8,
+        "title_zh": "街景图像何时能可靠评估城市绿化？29 个中国城市的证据",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 9,
+        "title_zh": "理论引导的图神经网络：地块级城市地表温度预测",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 10,
+        "title_zh": "2001–2024 年中国作物景观破碎度大体稳定，作物面积是主因",
+        "zh_takeaway": "研究问题是中国作物景观破碎化的长期变化。作者用覆盖主要作物和轮作系统的 30-m 数据集，绘制 2001 至 2024 年的 crop landscape fragmentation index（CLFI）。CLFI 多在 0.3 到 0.5 之间，超过 70% 的格网无显著变化；作物面积是主要因素，超过景观的约三分之一后影响减弱。",
+        "plain_tech": "做农业规划或土地利用的人可拿到一个全国尺度的破碎度基准。结论是总体稳定，不是持续碎化。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title_zh": "SAM3 分割屋顶光伏：空间提示比文字提示更管用",
+        "zh_takeaway": "研究问题是视觉语言基础模型 SAM3 的哪类提示最适合分割小型光伏。作者比较 textual、geometric 和 hybrid prompting，并考察监督量、训练策略和分辨率，在大型离网农村地区的多时相航拍影像上测试，并用另外三个数据集验证。文字提示表现最差，空间提示明显提升精度与稳健性，hybrid 最好；多数收益只需几百个标注样本。",
+        "plain_tech": "想补全离网地区光伏分布的人，可以用少量标注加点或框提示就起步。这是方法比较，不涉及用电结论。",
+        "places": []
+      },
+      {
+        "index": 12,
+        "title_zh": "雾霾弱光下的建筑提取：HaLoBuilding 基准",
+        "zh_takeaway": "研究问题是光学遥感在雾霾和低光下的建筑提取退化。作者提出首个针对该情形的光学基准 HaLoBuilding，用同场景多时相配对保证标签对齐，并提出 HaLoBuild-Net，含 Spatial-Frequency Focus Module 等模块。实验称其明显优于现有方法及先复原再分割的级联方案。",
+        "plain_tech": "做城市建成区制图的人遇到多雾或夜间弱光影像时可参考这个基准。主要是算法贡献，摘要未给具体数字。",
+        "places": []
+      },
+      {
+        "index": 13,
+        "title_zh": "基础模型嵌入与概率时序推断：局地气候区的季节性制图",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      }
+    ]
+  }
+}
