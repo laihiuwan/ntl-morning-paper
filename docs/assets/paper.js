@@ -70,6 +70,21 @@
   paintSaved();
   $$(".rs-scroll").forEach(n => { n.scrollLeft = n.scrollWidth; }); // newest days first on small screens
 
+  // ---- archive: one chart at a time ----
+  const views = $(".views");
+  if (views) {
+    const pick = id => {
+      $$("[data-view]", views).forEach(b => {
+        b.setAttribute("aria-pressed", b.dataset.view === id);
+        $("#" + b.dataset.view).hidden = b.dataset.view !== id;
+      });
+      $$(".rs-scroll").forEach(n => { n.scrollLeft = n.scrollWidth; });
+    };
+    views.hidden = false;
+    views.addEventListener("click", e => { const b = e.target.closest("[data-view]"); if (b) pick(b.dataset.view); });
+    pick("view-map");
+  }
+
   // ---- archive search ----
   const q = $("#q");
   if (!q) return;
@@ -84,10 +99,13 @@
     const issue = el("a", "", p.issue + " 期"); issue.href = `${p.issue}.html#p${p.n}`;
     const b = el("button", "save"); b.type = "button"; b.dataset.save = p.id;
     meta.append(issue, b);
-    const h = el("h3"), link = el("a", "", p.title);
+    const h = el("h3"), link = el("a", "", p.title_zh || p.title);
     if (/^https?:\/\//.test(p.url)) link.href = p.url;
-    link.target = "_blank"; link.rel = "noopener"; h.lang = "en"; h.append(link);
-    copy.append(h, el("p", "authors", p.authors.join(", ")), el("p", "takeaway", p.takeaway));
+    link.target = "_blank"; link.rel = "noopener"; h.append(link);
+    copy.append(h);
+    if (p.title_zh) copy.append(el("p", "orig", p.title)); else h.lang = "en";
+    copy.append(el("p", "authors", p.authors.join(", ")));
+    if (p.takeaway) copy.append(el("p", "takeaway", p.takeaway));
     if (p.plain) { const d = el("div", "plain"); d.append(el("span", "plain-label", "白话"), el("p", "", p.plain)); copy.append(d); }
     a.append(meta, copy);
     return a;
@@ -102,13 +120,14 @@
     if (!papers) {
       try { papers = await (await fetch("papers.json")).json(); }
       catch { $("#res-count").textContent = "论文索引没有加载成功，请刷新重试。"; return; }
-      papers.forEach(p => { p.hay = [p.title, p.journal, p.authors.join(" "), p.takeaway, p.plain].join(" ").toLowerCase(); });
+      papers.forEach(p => { p.hay = [p.title, p.title_zh, p.journal, p.places.join(" "), p.authors.join(" "), p.takeaway, p.plain].join(" ").toLowerCase(); });
     }
     saved = load();
     const seen = new Set();
     hits = papers.filter(p => {
       if (seen.has(p.id) || (track.value && p.track !== track.value) || (only.checked && !saved.has(p.id))) return false;
-      if (!words.every(w => p.hay.includes(w))) return false;
+      // "地点：成都" comes from the map and matches study areas only, so counts agree with the map.
+      if (!words.every(w => w.startsWith("地点：") ? p.places.some(x => x.toLowerCase() === w.slice(3)) : p.hay.includes(w))) return false;
       return seen.add(p.id);
     });
     $("#res-count").textContent = hits.length
@@ -140,8 +159,8 @@
   track.addEventListener("change", run);
   only.addEventListener("change", run);
   document.addEventListener("click", e => {
-    const j = e.target.closest("[data-journal]");
-    if (j) { q.value = j.dataset.journal; run(); q.form.scrollIntoView({ block: "start" }); }
+    const j = e.target.closest("[data-search]");
+    if (j) { q.value = j.dataset.search; run(); q.form.scrollIntoView({ block: "start" }); }
   });
   const fromHash = () => { if (location.hash === "#saved") { only.checked = true; run(); } };
   window.addEventListener("hashchange", fromHash);

@@ -117,15 +117,21 @@ def check_notes(brief: dict, notes: dict) -> list[str]:
     bare = sum(1 for i in ids if i in by_id and not has_abstract(by_id[i]))
     if bare * 3 > len(items):
         errors.append(f"{bare} of {len(items)} items have no abstract, at most a third may")
+    lead = by_id.get(notes.get("lead_id"))
+    if lead and not has_abstract(lead):
+        errors.append("the lead must have an abstract")
     for it in items:
         p = by_id.get(it.get("id"))
         if not p:
             continue
-        for field in ("takeaway", "plain"):
+        errors += check_places(p, it)
+        if len(it.get("title_zh") or "") > 40:
+            errors.append(f"{it['id']}: title_zh is longer than 40 characters")
+        for field in ("title_zh", "takeaway", "plain"):
             text = (it.get(field) or "").strip()
             if not text:
-                if field == "plain" and not has_abstract(p):
-                    continue  # nothing useful to add from a title alone
+                if field != "title_zh" and not has_abstract(p):
+                    continue  # shown as a one-line brief
                 errors.append(f"{it['id']}: {field} is empty")
                 continue
             # A figure in the Chinese copy has to exist in the record it describes.
@@ -134,6 +140,22 @@ def check_notes(brief: dict, notes: dict) -> list[str]:
             for num in re.findall(r"\d+(?:\.\d+)?", text.replace(",", "")):
                 if num not in known:
                     errors.append(f"{it['id']}: {field} says {num}, which is not in the title or abstract")
+    return errors
+
+
+def check_places(p: dict, item: dict) -> list[str]:
+    """A light on the map needs its place name in the record itself."""
+    errors = []
+    source = f"{p['title']} {p.get('abstract', '')}"
+    for pl in item.get("places") or []:
+        where = f"{item['id']}: place {pl.get('name') or pl}"
+        if not pl.get("name") or not pl.get("evidence") or pl["evidence"] not in source:
+            errors.append(f"{where}: evidence must be copied exactly from the title or abstract")
+        if pl.get("scope") not in ("point", "country"):
+            errors.append(f"{where}: scope must be point or country")
+        lat, lon = pl.get("lat"), pl.get("lon")
+        if not (isinstance(lat, (int, float)) and isinstance(lon, (int, float)) and -57 <= lat <= 78 and -180 <= lon <= 180):
+            errors.append(f"{where}: lat must be -57..78 and lon -180..180")
     return errors
 
 
@@ -155,7 +177,13 @@ def cmd_publish(_: argparse.Namespace) -> None:
             "headline_summary": notes["headline"].strip(),
             "lead_index": [it["id"] for it in items].index(notes["lead_id"]),
             "items": [
-                {"index": i, "zh_takeaway": it["takeaway"].strip(), "plain_tech": (it.get("plain") or "").strip()}
+                {
+                    "index": i,
+                    "title_zh": it["title_zh"].strip(),
+                    "zh_takeaway": (it.get("takeaway") or "").strip(),
+                    "plain_tech": (it.get("plain") or "").strip(),
+                    "places": it.get("places") or [],
+                }
                 for i, it in enumerate(items)
             ],
         },

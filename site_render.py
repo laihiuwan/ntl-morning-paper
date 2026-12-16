@@ -7,6 +7,7 @@ from datetime import date, datetime, timedelta
 import hashlib
 from html import escape
 import json
+import math
 from pathlib import Path
 import re
 
@@ -21,6 +22,8 @@ TRACKS = {
 }
 TRACKS_SHORT = {"ntl": "夜光", "nature": "综合刊", "urban_social": "城市社科", "top_rs": "遥感"}
 WEEKDAYS = "一二三四五六日"
+# World map canvas. docs/assets/world.svg is drawn on exactly this grid; change both or neither.
+MAP_W, MAP_H, MAP_LON0 = 1080, 442, 11.0
 RASTER_DAYS = 45
 RASTER_JOURNALS = 16
 
@@ -28,7 +31,7 @@ FONTS = (
     '<link rel="preconnect" href="https://fonts.googleapis.com">'
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900'
-    '&amp;family=Newsreader:opsz,wght@6..72,800&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">'
+    '&amp;family=Newsreader:opsz,wght@6..72,800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">'
 )
 
 
@@ -85,6 +88,8 @@ def rows_of(issue: dict) -> list[dict]:
     rows = []
     for i, p in enumerate(issue["papers"]):
         note = notes.get(i, {})
+        # A note written from the title alone only restates it, so those papers run as one-line briefs.
+        brief = title_only(p) and i != lead
         rows.append(
             {
                 "n": i + 1,
@@ -97,8 +102,11 @@ def rows_of(issue: dict) -> list[dict]:
                 "authors": [a for a in p.get("authors") or [] if a],
                 "online": online_date(p, issue["date"]),
                 "title_only": title_only(p),
-                "takeaway": (note.get("zh_takeaway") or "").strip(),
-                "plain": re.sub(r"^\s*【[^】]{2,12}】\s*", "", note.get("plain_tech") or "").strip(),
+                "brief": brief,
+                "title_zh": (note.get("title_zh") or "").strip(),
+                "places": note.get("places") or [],
+                "takeaway": "" if brief else (note.get("zh_takeaway") or "").strip(),
+                "plain": "" if brief else re.sub(r"^\s*【[^】]{2,12}】\s*", "", note.get("plain_tech") or "").strip(),
                 "lead": i == lead,
             }
         )
@@ -166,8 +174,8 @@ def lights(rows: list[dict]) -> str:
             continue
         dots = "".join(
             f'<a class="light{" is-lead" if r["lead"] else ""}{" is-ring" if r["title_only"] else ""}" '
-            f'href="#p{r["n"]}" data-tip="{escape(r["title"])}" data-sub="{escape(r["journal"])}" '
-            f'aria-label="{escape(r["title"])}"><i></i></a>'
+            f'href="#p{r["n"]}" data-tip="{escape(r["title_zh"] or r["title"])}" data-sub="{escape(r["journal"])}" '
+            f'aria-label="{escape(r["title_zh"] or r["title"])}"><i></i></a>'
             for r in group
         )
         out.append(
@@ -191,9 +199,22 @@ def save_button(r: dict) -> str:
     )
 
 
+def titles(r: dict, tag: str = "h3") -> str:
+    """Chinese line first with the original title under it; the original alone where no Chinese line exists."""
+    link = f'<a href="{escape(r["url"])}" target="_blank" rel="noopener">'
+    if not r["title_zh"]:
+        return f'<{tag} lang="en">{link}{escape(r["title"])}</a></{tag}>'
+    return f'<{tag}>{link}{escape(r["title_zh"])}</a></{tag}><p class="orig" lang="en">{escape(r["title"])}</p>'
+
+
 def article(r: dict) -> str:
-    badge = '<span class="badge">仅据标题</span>' if r["title_only"] else ""
     when = f'<time datetime="{r["online"]}">{r["online"]}</time>' if r["online"] else "<span>待刊</span>"
+    if r["brief"]:
+        return (
+            f'<article class="paper is-brief" id="p{r["n"]}"><div class="meta"><span class="journal">'
+            f'{escape(r["journal"])}</span>{when}</div><div class="copy">{titles(r, "h4")}</div>{save_button(r)}</article>'
+        )
+    badge = '<span class="badge">仅据标题</span>' if r["title_only"] else ""
     lead_tag = '<p class="lead-tag">头版</p>' if r["lead"] else ""
     plain = (
         f'<div class="plain"><span class="plain-label">白话</span><p>{escape(r["plain"])}</p></div>' if r["plain"] else ""
@@ -201,10 +222,87 @@ def article(r: dict) -> str:
     return (
         f'<article class="paper{" is-lead" if r["lead"] else ""}" id="p{r["n"]}">'
         f'<div class="meta"><span class="journal">{escape(r["journal"])}</span>{when}{badge}{save_button(r)}</div>'
-        f'<div class="copy">{lead_tag}<h3 lang="en"><a href="{escape(r["url"])}" target="_blank" rel="noopener">'
-        f'{escape(r["title"])}</a></h3>'
+        f'<div class="copy">{lead_tag}{titles(r)}'
         f'<p class="authors" lang="en">{escape(author_line(r["authors"]))}</p>'
         f'<p class="takeaway">{escape(r["takeaway"])}</p>{plain}</div></article>'
+    )
+
+
+def section_body(group: list[dict]) -> str:
+    full = "".join(article(r) for r in group if not r["brief"])
+    briefs = "".join(article(r) for r in group if r["brief"])
+    return full + (f'<h3 class="briefs-head">暂时没有摘要，先列在这里</h3>{briefs}' if briefs else "")
+
+
+# ---------- study-area map ----------
+
+def project(lat: float, lon: float) -> tuple[float, float]:
+    """Equal Earth (Savric et al. 2018), fitted to the MAP_W x MAP_H canvas and cropped to 78N-57S."""
+    a1, a2, a3, a4 = 1.340264, -0.081106, 0.000893, 0.003796
+
+    def raw_y(phi: float) -> tuple[float, float]:
+        t = math.asin(math.sqrt(3) / 2 * math.sin(math.radians(phi)))
+        return t, a4 * t**9 + a3 * t**7 + a2 * t**3 + a1 * t
+
+    t, y = raw_y(lat)
+    lam = math.radians((lon - MAP_LON0 + 180) % 360 - 180)
+    x = 2 * math.sqrt(3) * lam * math.cos(t) / (3 * (9 * a4 * t**8 + 7 * a3 * t**6 + 3 * a2 * t**2 + a1))
+    top, bottom = raw_y(78)[1], raw_y(-57)[1]
+    scale = MAP_H / (top - bottom)
+    return MAP_W / 2 + x * scale, (top - y) * scale
+
+
+def world_map(rows: list[dict], searchable: bool) -> str:
+    """Study areas as lights: a point for a city or region, a wide glow for a whole country or continent."""
+    spots: dict[str, dict] = {}
+    for r in rows:
+        for pl in r["places"]:
+            spot = spots.setdefault(pl["name"], {**pl, "rows": []})
+            spot["rows"].append(r)
+    marks = ""
+    # Glows first so that points stay on top and clickable.
+    for name, sp in sorted(spots.items(), key=lambda kv: (kv[1]["scope"] != "country", -len(kv[1]["rows"]))):
+        x, y = project(sp["lat"], sp["lon"])
+        n = len(sp["rows"])
+        cls = f'spot {"is-wide" if sp["scope"] == "country" else "is-point"} s{1 if n == 1 else 2 if n < 4 else 3}'
+        pos = f'style="left:{x / MAP_W:.2%};top:{y / MAP_H:.2%}"'
+        first = sp["rows"][0]
+        sub = f"{n} 篇，点击查看" if searchable else (first["title_zh"] or first["title"] if n == 1 else f"{n} 篇")
+        info = f'data-tip="{escape(name)}" data-sub="{escape(sub)}" aria-label="{escape(name)}：{escape(sub)}"'
+        if searchable:
+            marks += f'<button type="button" class="{cls}" {pos} {info} data-search="地点：{escape(name)}"><i></i></button>'
+        else:
+            marks += f'<a class="{cls}" {pos} {info} href="#p{first["n"]}"><i></i></a>'
+    return f'<div class="world"><img src="assets/world.svg" alt="" width="{MAP_W}" height="{MAP_H}">{marks}</div>'
+
+
+MAP_KEY = (
+    '<span><i class="k-point"></i>城市或区域</span><span><i class="k-wide"></i>全国或大洲</span>'
+)
+
+
+def today_map(rows: list[dict]) -> str:
+    placed = sum(1 for r in rows if r["places"])
+    if not placed:
+        return ""
+    rest = f"另有 {len(rows) - placed} 篇没有具体研究区" if placed < len(rows) else ""
+    return (
+        f'<figure class="today-map"><figcaption>今日研究区</figcaption>{world_map(rows, False)}'
+        f'<div class="map-key">{MAP_KEY}<span>{rest}</span></div></figure>'
+    )
+
+
+def archive_map(issues: list[dict]) -> str:
+    rows = [r for i in issues for r in rows_of(i)]
+    count: Counter = Counter(pl["name"] for r in rows for pl in r["places"])
+    table = "".join(f"<tr><td>{escape(k)}</td><td>{v}</td></tr>" for k, v in count.most_common())
+    placed = sum(1 for r in rows if r["places"])
+    return (
+        f'<figure class="raster" id="view-map"><figcaption><h2>研究区夜光图</h2><p>{placed} 篇写明了研究地点的论文，'
+        f"分布在 {len(count)} 个地方。越大越亮，研究越多；点一下查看论文。</p></figcaption>{world_map(rows, True)}"
+        f'<div class="map-key">{MAP_KEY}</div>'
+        f'<details><summary>以表格查看全部 {len(count)} 个地点</summary><div class="rs-table"><table><thead><tr>'
+        f"<th>地点</th><th>篇数</th></tr></thead><tbody>{table}</tbody></table></div></details></figure>"
     )
 
 
@@ -217,7 +315,7 @@ def issue_page(issue: dict, number: int, prev: str, nxt: str, ver: str, latest: 
         # The lead sits above the sections, but its track label in the masthead must still land somewhere.
         if group:
             sections.append(
-                f'<section id="{key}"><h2>{escape(label)}</h2>' + "".join(article(r) for r in group) + "</section>"
+                f'<section id="{key}"><h2>{escape(label)}</h2>' + section_body(group) + "</section>"
             )
     anchor = "" if any(r["track"] == lead["track"] and not r["lead"] for r in rows) else f' id="{lead["track"]}"'
     pager = '<nav class="pager" aria-label="相邻各期">'
@@ -228,7 +326,7 @@ def issue_page(issue: dict, number: int, prev: str, nxt: str, ver: str, latest: 
     body = (
         f'<header class="night">{nav("today" if latest else "")}<div class="mast"><div class="mast-copy">'
         f'<h1 lang="en">NTL &amp; Urban-RS<br>Morning Paper</h1><p class="scope">{SCOPE}</p><p class="dateline">{long_date(issue["date"])}　第 {number} 期</p>'
-        f'<p class="headline">{escape(headline)}</p></div>{lights(rows)}</div></header>'
+        f'<p class="headline">{escape(headline)}</p></div><div class="mast-side">{today_map(rows)}{lights(rows)}</div></div></header>'
         f'<main class="sheet"><div{anchor}>{article(lead)}</div>{"".join(sections)}{pager}</main>{FOOTER}'
     )
     return page(f"{NAME} · {issue['date']}", headline, body, ver)
@@ -258,7 +356,7 @@ def raster(issues: list[dict]) -> str:
     body = ""
     for j in shown:
         body += (
-            f'<button type="button" class="rs-label" data-journal="{escape(j)}" title="{escape(j)}">'
+            f'<button type="button" class="rs-label" data-search="{escape(j)}" title="{escape(j)}">'
             f"{escape(journal_short(j))}</button>"
         )
         for d in days:
@@ -275,7 +373,7 @@ def raster(issues: list[dict]) -> str:
     )
     key = "".join(f'<span><i class="rs-cell l{n}"></i>{n if n < 4 else "4+"}</span>' for n in range(1, 5))
     return (
-        '<figure class="raster"><figcaption><h2>期刊夜光影像</h2>'
+        '<figure class="raster" id="view-journals"><figcaption><h2>期刊夜光影像</h2>'
         f"<p>一行一种期刊，一列一天，越亮表示当天入选越多。显示最活跃的 {len(shown)} 种。</p></figcaption>"
         f'<div class="rs-scroll" tabindex="0" role="group" aria-label="期刊与日期栅格，可横向滚动">'
         f'<div class="rs-grid" style="--days:{len(days)}">{head}{body}</div></div>'
@@ -297,14 +395,16 @@ def archive_page(issues: list[dict], ver: str) -> str:
         entries.append(
             f'<li><a href="{issue["date"]}.html"><span class="ar-date">{d.month} 月 {d.day} 日'
             f"<small>星期{WEEKDAYS[d.weekday()]}</small></span>"
-            f'<span class="ar-lead"><span lang="en">{escape(lead["title"])}</span>'
+            f'<span class="ar-lead"><span>{escape(lead["title_zh"] or lead["title"])}</span>'
             f"<small>{mix}</small></span></a></li>"
         )
     options = "".join(f'<option value="{k}">{escape(v)}</option>' for k, v in TRACKS.items())
     body = (
         f'<header class="night">{nav("archive")}<div class="mast is-archive"><h1>往期与检索</h1>'
         f'<p class="dateline">{issues[0]["date"]} 起，共 {len(issues)} 期、{total} 篇论文</p></div>'
-        f"{raster(issues)}</header>"
+        '<div class="views" role="group" aria-label="切换图表" hidden><button type="button" data-view="view-map" '
+        'aria-pressed="true">研究区</button><button type="button" data-view="view-journals" aria-pressed="false">期刊</button></div>'
+        f"{archive_map(issues)}{raster(issues)}</header>"
         '<main class="sheet"><form class="tools" role="search">'
         '<input type="search" id="q" placeholder="搜索标题、期刊、作者或导读" aria-label="搜索全部论文" autocomplete="off">'
         f'<select id="track" aria-label="板块"><option value="">全部板块</option>{options}</select>'
@@ -330,11 +430,14 @@ def issue_markdown(issue: dict) -> str:
         out += [f"## {label}", ""]
         for r in group:
             meta = " · ".join(x for x in (f"*{r['journal']}*", r["online"] or "待刊", author_line(r["authors"])) if x)
-            out += [f"### {'[头版] ' if r['lead'] else ''}{r['title']}", "", meta, "", r["takeaway"], ""]
+            out += [f"### {'[头版] ' if r['lead'] else ''}{r['title_zh'] or r['title']}", ""]
+            out += [r["title"], ""] if r["title_zh"] else []
+            out += [meta, ""]
+            out += [r["takeaway"], ""] if r["takeaway"] else []
             if r["plain"]:
                 out += [f"**白话**：{r['plain']}", ""]
             if r["title_only"]:
-                out += ["（仅据标题，摘要尚未公开）", ""]
+                out += ["（暂时没有摘要）", ""]
             out += [r["url"], ""]
     return "\n".join(out)
 
@@ -348,7 +451,9 @@ def issue_email(issue: dict, site: str = "https://laihiuwan.github.io/ntl-mornin
     rows = rows_of(issue)
     link = f"{site}/{issue['date']}.html"
     blocks = []
-    ordered = [r for r in rows if r["lead"]] + [r for k in TRACKS for r in rows if r["track"] == k and not r["lead"]]
+    ordered = [r for r in rows if r["lead"]] + [
+        r for k in TRACKS for b in (False, True) for r in rows if r["track"] == k and r["brief"] == b and not r["lead"]
+    ]
     section = None
     for r in ordered:
         name = "头版" if r["lead"] else TRACKS[r["track"]]
@@ -359,20 +464,27 @@ def issue_email(issue: dict, site: str = "https://laihiuwan.github.io/ntl-mornin
                 f'color:#8a5200;">{escape(name)}</div>'
             )
         note = "　仅据标题" if r["title_only"] else ""
-        blocks.append(
-            f'<div style="padding:18px 0;border-bottom:1px solid #e6e9ef;font-family:{MAIL_SANS};">'
-            f'<div style="font-size:12px;color:#5c6579;">{escape(r["journal"])}　{r["online"] or "待刊"}{note}</div>'
-            f'<a href="{escape(r["url"])}" style="display:block;margin:5px 0 9px;font:700 {"21px" if r["lead"] else "17px"}/1.4 '
-            f'{MAIL_SERIF};color:#141a2b;text-decoration:none;">{escape(r["title"])}</a>'
-            f'<div style="font-size:15px;line-height:1.75;color:#2a3246;">{escape(r["takeaway"])}</div>'
-            + (
-                f'<div style="margin-top:10px;padding:10px 13px;background:#fdf3e1;border-radius:6px;font-size:14px;'
-                f'line-height:1.7;color:#4a3410;"><b>白话</b>　{escape(r["plain"])}</div>'
-                if r["plain"]
-                else ""
-            )
-            + "</div>"
+        size = "22px" if r["lead"] else "16px" if r["brief"] else "18px"
+        orig = (
+            f'<div style="margin-top:3px;font:{"15px" if r["lead"] else "13px"}/1.45 {MAIL_SERIF};color:#5c6579;">{escape(r["title"])}</div>'
+            if r["title_zh"]
+            else ""
         )
+        block = (
+            f'<div style="padding:{"12px" if r["brief"] else "18px"} 0;border-bottom:1px solid #e6e9ef;font-family:{MAIL_SANS};">'
+            f'<div style="font-size:12px;color:#5c6579;">{escape(r["journal"])}　{r["online"] or "待刊"}{note}</div>'
+            f'<a href="{escape(r["url"])}" style="display:block;margin-top:4px;font:700 {size}/1.4 {MAIL_SANS};'
+            f'color:#141a2b;text-decoration:none;">{escape(r["title_zh"] or r["title"])}</a>{orig}'
+        )
+        if r["takeaway"]:
+            block += f'<div style="margin-top:9px;font-size:15px;line-height:1.75;color:#2a3246;">{escape(r["takeaway"])}</div>'
+        if r["plain"]:
+            box = "padding:10px 13px;background:#fdf3e1;border-radius:6px;" if r["lead"] else ""
+            block += (
+                f'<div style="margin-top:9px;{box}font-size:14px;line-height:1.7;color:#4a3410;">'
+                f'<b style="color:#8a5200;">白话</b>　{escape(r["plain"])}</div>'
+            )
+        blocks.append(block + "</div>")
     return (
         '<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"></head>'
         f'<body style="margin:0;background:#eef0f4;font-family:{MAIL_SANS};"><div style="max-width:660px;margin:0 auto;background:#fff;">'
@@ -393,7 +505,7 @@ def issue_email(issue: dict, site: str = "https://laihiuwan.github.io/ntl-mornin
 
 def build_site(issues: list[dict], docs: Path) -> int:
     assets = docs / "assets"
-    ver = hashlib.sha256(b"".join((assets / f).read_bytes() for f in ("paper.css", "paper.js"))).hexdigest()[:8]
+    ver = hashlib.sha256(b"".join((assets / f).read_bytes() for f in ("paper.css", "paper.js", "world.svg"))).hexdigest()[:8]
 
     def put(name: str, text: str) -> None:
         (docs / name).write_text(text, encoding="utf-8", newline="\n")
@@ -408,7 +520,8 @@ def build_site(issues: list[dict], docs: Path) -> int:
     put("archive.html", archive_page(issues, ver))
     index = [
         {**{k: r[k] for k in ("id", "doi", "n", "track", "title", "url", "journal", "authors", "online", "title_only",
-                              "takeaway", "plain")}, "issue": issue["date"]}
+                              "takeaway", "plain", "title_zh", "brief")},
+         "places": [pl["name"] for pl in r["places"]], "issue": issue["date"]}
         for issue in reversed(issues)
         for r in rows_of(issue)
     ]
