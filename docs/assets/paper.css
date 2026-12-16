@@ -1,4 +1,4 @@
-/* 夜光早报: a night masthead over a daylight sheet. One accent, the sodium-lamp amber. */
+/* NTL & Urban-RS Morning Paper: a night masthead over a daylight sheet. One accent, the sodium-lamp amber. */
 :root {
   color-scheme: light dark;
   --sheet: #f6f7f9; --ink: #141a2b; --ink-2: #566077; --rule: #dde1e9; --accent: #8a5200;
@@ -32,9 +32,10 @@ a { color: inherit; }
 .topnav a:hover, .topnav a[aria-current] { color: var(--lamp); }
 .mast { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 32px 64px; align-items: end; padding-top: 28px; }
 .mast.is-archive { display: block; padding-top: 12px; }
-.night h1 { font: 900 clamp(46px, 7.2vw, 82px)/1.08 "Noto Serif SC", var(--sans); letter-spacing: .02em; color: var(--lamp); }
-.is-archive h1 { font-size: clamp(32px, 4.4vw, 46px); }
-.dateline { margin-top: 12px; font-size: 14px; color: var(--n-ink-2); }
+.night h1 { font: 600 clamp(40px, 5.6vw, 68px)/1.04 var(--serif); letter-spacing: -.015em; color: var(--lamp); }
+.is-archive h1 { font: 900 clamp(32px, 4.4vw, 46px)/1.1 "Noto Serif SC", var(--sans); letter-spacing: .02em; }
+.scope { margin-top: 16px; font-size: 15px; }
+.dateline { margin-top: 4px; font-size: 14px; color: var(--n-ink-2); }
 .headline { margin-top: 24px; max-width: 34em; font-size: 17px; line-height: 1.85; }
 
 /* one light per paper */

@@ -1,4 +1,4 @@
-"""Render the 夜光早报 site, Markdown and email from archive/*.json. Pure functions plus build_site()."""
+"""Render the NTL & Urban-RS Morning Paper site, Markdown and email from archive/*.json. Pure functions plus build_site()."""
 
 from __future__ import annotations
 
@@ -9,6 +9,9 @@ from html import escape
 import json
 from pathlib import Path
 import re
+
+NAME = "NTL & Urban-RS Morning Paper"
+SCOPE = "夜光遥感、城市与 GIScience、遥感新方法，每天早上一期"
 
 TRACKS = {
     "ntl": "夜光遥感",
@@ -210,11 +213,11 @@ def issue_page(issue: dict, number: int, prev: str, nxt: str, ver: str, latest: 
     headline = issue["synth"].get("headline_summary") or ""
     body = (
         f'<header class="night">{nav("today" if latest else "")}<div class="mast"><div class="mast-copy">'
-        f'<h1>夜光早报</h1><p class="dateline">{long_date(issue["date"])}　第 {number} 期</p>'
+        f'<h1 lang="en">NTL &amp; Urban-RS<br>Morning Paper</h1><p class="scope">{SCOPE}</p><p class="dateline">{long_date(issue["date"])}　第 {number} 期</p>'
         f'<p class="headline">{escape(headline)}</p></div>{lights(rows)}</div></header>'
         f'<main class="sheet"><div{anchor}>{article(lead)}</div>{"".join(sections)}{pager}</main>{FOOTER}'
     )
-    return page(f"夜光早报 {issue['date']}", headline, body, ver)
+    return page(f"{NAME} · {issue['date']}", headline, body, ver)
 
 
 # ---------- archive page ----------
@@ -298,14 +301,14 @@ def archive_page(issues: list[dict], ver: str) -> str:
         '<div id="res-list"></div></div>'
         f'<ol class="issues" id="issues">{"".join(entries)}</ol></main>{FOOTER}'
     )
-    return page("往期与检索 · 夜光早报", f"夜光早报全部 {len(issues)} 期", body, ver)
+    return page(f"往期与检索 · {NAME}", f"{NAME} 全部 {len(issues)} 期", body, ver)
 
 
 # ---------- markdown & email ----------
 
 def issue_markdown(issue: dict) -> str:
     rows = rows_of(issue)
-    out = [f"# 夜光早报 {issue['date']}", "", f"> {issue['synth'].get('headline_summary', '')}", ""]
+    out = [f"# {NAME} {issue['date']}", "", f"> {issue['synth'].get('headline_summary', '')}", ""]
     for key, label in TRACKS.items():
         group = [r for r in rows if r["track"] == key]
         if not group:
@@ -355,7 +358,8 @@ def issue_email(issue: dict, site: str = "https://laihiuwan.github.io/ntl-mornin
         '<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"></head>'
         f'<body style="margin:0;background:#eef0f4;font-family:{MAIL_SANS};"><div style="max-width:660px;margin:0 auto;background:#fff;">'
         f'<div style="background:#0a0f20;padding:30px 28px 26px;color:#e9ecf5;">'
-        f'<div style="font:700 30px {MAIL_SERIF};color:#ffd98a;">夜光早报</div>'
+        f'<div style="font:700 28px/1.2 {MAIL_SERIF};color:#ffd98a;">{escape(NAME)}</div>'
+        f'<div style="margin-top:6px;font-size:13px;color:#e9ecf5;">{SCOPE}</div>'
         f'<div style="margin-top:6px;font-size:13px;color:#a3adc6;">{long_date(issue["date"])}　{len(rows)} 篇</div>'
         f'<div style="margin-top:16px;font-size:15px;line-height:1.8;">{escape(issue["synth"].get("headline_summary") or "")}</div>'
         f'<a href="{link}" style="display:inline-block;margin-top:18px;padding:9px 18px;background:#f0a93c;border-radius:6px;'

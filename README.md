@@ -1,4 +1,4 @@
-# 夜光早报
+# NTL & Urban-RS Morning Paper
 
 每天早上一期的中文学术早报，关注夜光遥感（NTL）、城市与 GIScience、社科与健康交叉遥感。
 

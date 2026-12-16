@@ -1,4 +1,4 @@
-# 夜光早报
+# NTL & Urban-RS Morning Paper
 
 每天早上由 Claude 编一期中文学术早报，读者是一位研究夜光遥感（NTL）、城市与社科交叉遥感的学者。网页在 https://laihiuwan.github.io/ntl-morning-paper/ ，由 `main` 分支的 `docs/` 发布。
 
@@ -6,7 +6,7 @@
 
 在仓库根目录依次执行：
 
-1. `git pull --ff-only`
+1. `git pull --ff-only origin main`
 2. `python paper.py prepare`
    - 输出 `ALREADY_PUBLISHED`：今天已出刊，停止，不要重出。
    - 输出 `NO_NEW_PAPERS`：停止并如实说明。

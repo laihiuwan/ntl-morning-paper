@@ -1,4 +1,4 @@
-"""夜光早报 pipeline. Claude is the editor; this script does everything mechanical.
+"""NTL & Urban-RS Morning Paper pipeline. Claude is the editor; this script does everything mechanical.
 
     python paper.py prepare            fetch, rank, write work/brief.json for the editor
     python paper.py publish            validate work/notes.json, archive it, rebuild the site
@@ -194,8 +194,8 @@ def cmd_mail(args: argparse.Namespace) -> None:
         return
     issue = read_json(ARCHIVE_DIR / f"{day}.json")
     msg = EmailMessage()
-    msg["Subject"] = f"夜光早报 {day}｜{issue['papers'][site_render.lead_index(issue)]['title'][:80]}"
-    msg["From"] = f"夜光早报 <{user}>"
+    msg["Subject"] = f"Morning Paper {day}｜{issue['papers'][site_render.lead_index(issue)]['title'][:80]}"
+    msg["From"] = f"NTL & Urban-RS Morning Paper <{user}>"
     msg["To"] = ", ".join(to)
     msg.set_content(site_render.issue_markdown(issue))
     msg.add_alternative(site_render.issue_email(issue), subtype="html")
