@@ -114,6 +114,9 @@ def check_notes(brief: dict, notes: dict) -> list[str]:
             errors.append(f"{pid}: not in work/brief.json")
     for pid in set(ids) & set(notes.get("skip") or []):
         errors.append(f"{pid}: both in items and skip")
+    bare = sum(1 for i in ids if i in by_id and not has_abstract(by_id[i]))
+    if bare * 3 > len(items):
+        errors.append(f"{bare} of {len(items)} items have no abstract, at most a third may")
     for it in items:
         p = by_id.get(it.get("id"))
         if not p:
@@ -121,6 +124,8 @@ def check_notes(brief: dict, notes: dict) -> list[str]:
         for field in ("takeaway", "plain"):
             text = (it.get(field) or "").strip()
             if not text:
+                if field == "plain" and not has_abstract(p):
+                    continue  # nothing useful to add from a title alone
                 errors.append(f"{it['id']}: {field} is empty")
                 continue
             # A figure in the Chinese copy has to exist in the record it describes.
@@ -150,7 +155,7 @@ def cmd_publish(_: argparse.Namespace) -> None:
             "headline_summary": notes["headline"].strip(),
             "lead_index": [it["id"] for it in items].index(notes["lead_id"]),
             "items": [
-                {"index": i, "zh_takeaway": it["takeaway"].strip(), "plain_tech": it["plain"].strip()}
+                {"index": i, "zh_takeaway": it["takeaway"].strip(), "plain_tech": (it.get("plain") or "").strip()}
                 for i, it in enumerate(items)
             ],
         },

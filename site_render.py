@@ -351,8 +351,13 @@ def issue_email(issue: dict, site: str = "https://laihiuwan.github.io/ntl-mornin
             f'<a href="{escape(r["url"])}" style="display:block;margin:5px 0 9px;font:700 {"21px" if r["lead"] else "17px"}/1.4 '
             f'{MAIL_SERIF};color:#141a2b;text-decoration:none;">{escape(r["title"])}</a>'
             f'<div style="font-size:15px;line-height:1.75;color:#2a3246;">{escape(r["takeaway"])}</div>'
-            f'<div style="margin-top:10px;padding:10px 13px;background:#fdf3e1;border-radius:6px;font-size:14px;'
-            f'line-height:1.7;color:#4a3410;"><b>白话</b>　{escape(r["plain"])}</div></div>'
+            + (
+                f'<div style="margin-top:10px;padding:10px 13px;background:#fdf3e1;border-radius:6px;font-size:14px;'
+                f'line-height:1.7;color:#4a3410;"><b>白话</b>　{escape(r["plain"])}</div>'
+                if r["plain"]
+                else ""
+            )
+            + "</div>"
         )
     return (
         '<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"></head>'
