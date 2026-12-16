@@ -26,6 +26,29 @@
   });
   window.addEventListener("storage", e => { if (e.key === KEY) { saved = load(); paintSaved(); } });
 
+  // ---- light / dark: follows the system until the reader picks one ----
+  const THEME = "ntl-morning-paper:theme", root = document.documentElement;
+  const systemDark = matchMedia("(prefers-color-scheme: dark)"), themeBtn = $("[data-theme-toggle]");
+  const paintTheme = () => {
+    const to = (root.dataset.theme || (systemDark.matches ? "dark" : "light")) === "dark" ? "light" : "dark";
+    const label = to === "dark" ? "深色模式" : "浅色模式";
+    themeBtn.dataset.to = to;
+    themeBtn.setAttribute("aria-label", "切换到" + label);
+    themeBtn.title = "切换到" + label;
+    $("span", themeBtn).textContent = label;
+    themeBtn.hidden = false;
+  };
+  themeBtn.addEventListener("click", () => {
+    root.dataset.theme = themeBtn.dataset.to;
+    try { localStorage.setItem(THEME, root.dataset.theme); } catch { /* private mode: lasts for this page only */ }
+    paintTheme();
+  });
+  systemDark.addEventListener("change", paintTheme);
+  window.addEventListener("storage", e => {
+    if (e.key === THEME && (e.newValue === "dark" || e.newValue === "light")) { root.dataset.theme = e.newValue; paintTheme(); }
+  });
+  paintTheme();
+
   // ---- tooltip for lights and raster cells ----
   let tip;
   const showTip = el => {

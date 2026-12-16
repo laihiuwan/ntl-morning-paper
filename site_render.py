@@ -28,7 +28,21 @@ FONTS = (
     '<link rel="preconnect" href="https://fonts.googleapis.com">'
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900'
-    '&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">'
+    '&amp;family=Newsreader:opsz,wght@6..72,800&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">'
+)
+
+
+# Applied before first paint so a saved theme never flashes the other one.
+THEME_BOOT = (
+    '<script>try{const t=localStorage.getItem("ntl-morning-paper:theme");'
+    'if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch{}</script>'
+)
+THEME_BUTTON = (
+    '<button class="theme" type="button" data-theme-toggle hidden>'
+    '<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>'
+    '<svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/>'
+    '<path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>'
+    "<span></span></button>"
 )
 
 
@@ -117,7 +131,7 @@ def page(title: str, desc: str, body: str, ver: str, script_data: str = "") -> s
         f'<meta name="description" content="{escape(desc)}">\n'
         '<meta name="theme-color" content="#0a0f20">\n'
         '<link rel="icon" href="assets/icon.svg" type="image/svg+xml">\n'
-        f'{FONTS}\n<link rel="stylesheet" href="assets/paper.css?v={ver}">\n</head>\n<body>\n'
+        f'{THEME_BOOT}\n{FONTS}\n<link rel="stylesheet" href="assets/paper.css?v={ver}">\n</head>\n<body>\n'
         f'{body}\n{script_data}<script src="assets/paper.js?v={ver}" defer></script>\n</body>\n</html>\n'
     )
 
@@ -131,7 +145,7 @@ def nav(current: str) -> str:
         '<nav class="topnav" aria-label="主导航">'
         + link("index.html", "今日", "today")
         + link("archive.html", "往期与检索", "archive")
-        + '<a href="archive.html#saved">收藏 <span data-saved-count></span></a></nav>'
+        + '<a href="archive.html#saved">收藏 <span data-saved-count></span></a>' + THEME_BUTTON + "</nav>"
     )
 
 
