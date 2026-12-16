@@ -2,7 +2,7 @@
 
 Queries CrossRef (newly deposited DOIs), OpenAlex (abstract & metadata enrichment + NTL search),
 PubMed (NTL & health/epidemiology), and arXiv (latest RS/NTL preprints), deduplicating against
-seen_papers.json. Respects API rate limits and loads optional OPENALEX_API_KEY from ~/.env safely.
+seen_papers.json. Standard library only. OPENALEX_API_KEY may be set in the environment or .env.
 """
 
 from __future__ import annotations
@@ -15,17 +15,32 @@ import os
 from pathlib import Path
 import re
 import time
+import urllib.error
+import urllib.parse
+import urllib.request
 import xml.etree.ElementTree as ET
-
-import dotenv
-import requests
 
 BASE_DIR = Path(__file__).resolve().parent
 SEEN_PATH = BASE_DIR / "seen_papers.json"
 OUT_PATH = BASE_DIR / "latest_candidates.json"
 
-_CONTACT = os.environ.get("CONTACT_EMAIL") or os.environ.get("GMAIL_USER") or "https://github.com"
-USER_AGENT = os.environ.get("MORNING_PAPER_UA", f"NTLMorningPaper/1.0 (Academic Literature Digest; +{_CONTACT})")
+# Deliberately carries no personal address: these headers go to four outside services.
+USER_AGENT = os.environ.get("MORNING_PAPER_UA", "NTLMorningPaper/2.0 (academic literature digest)")
+
+# One entry per request that still failed after retries, so a thin issue can be told from a broken fetch.
+FAILURES: list[str] = []
+
+
+def load_env() -> None:
+    """Read KEY=value lines from the repo's .env without overriding the real environment."""
+    path = BASE_DIR / ".env"
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        key, sep, value = line.strip().partition("=")
+        if sep and key and not key.startswith("#"):
+            os.environ.setdefault(key.strip(), value.strip().strip("'\""))
+
 
 NTL_REGEX = re.compile(
     r"\b(night[-\s]?time\s+lights?|artificial\s+light\s+at\s+night|"
@@ -47,6 +62,12 @@ RS_URBAN_REGEX = re.compile(
     r"urban\s+vitality|human\s+mobility|gridded\s+population|slum|informal\s+settlement|"
     r"solar\s+rooftop|light\s+pollution|"
     r"(geospatial|earth|remote\s+sensing|urban|spatial|vision[-\s]language)\s+(?:\w+\s+){0,2}foundation\s+models?)\b",
+    re.IGNORECASE,
+)
+
+NOT_A_PAPER_RE = re.compile(
+    r"\W*((retraction|withdrawal|expression of concern|correction|corrigendum|erratum|addendum)\b|"
+    r"(publisher|author)s? correction|retracted|editorial board|issue information)",
     re.IGNORECASE,
 )
 
@@ -153,21 +174,40 @@ def reconstruct_abstract(inv_idx: dict[str, list[int]] | None) -> str:
     return " ".join(w for _, w in words)
 
 
-def get_json(session: requests.Session, url: str, params: dict, pause: float = 0.25) -> dict:
+def http_get(url: str, params: dict | None = None, pause: float = 0.25, body: dict | None = None) -> bytes:
+    """GET (or POST JSON when body is given) with retries; returns b"" and records the host on failure."""
+    full = url + ("?" + urllib.parse.urlencode(params) if params else "")
+    headers = {"User-Agent": USER_AGENT}
+    data = None
+    if body is not None:
+        data = json.dumps(body).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+    err = ""
     for attempt in range(3):
         try:
-            resp = session.get(url, params=params, timeout=15)
-            if resp.status_code == 429 and attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
-                continue
-            resp.raise_for_status()
+            with urllib.request.urlopen(urllib.request.Request(full, data=data, headers=headers), timeout=25) as resp:
+                raw = resp.read()
             time.sleep(pause)
-            return resp.json()
-        except Exception:
-            if attempt == 2:
-                return {}
-            time.sleep(1.0)
-    return {}
+            return raw
+        except urllib.error.HTTPError as exc:
+            err = f"HTTP {exc.code}"
+            if exc.code not in (429, 500, 502, 503, 504):
+                break
+        except Exception as exc:  # timeouts, DNS, resets
+            err = type(exc).__name__
+        if attempt < 2:
+            time.sleep(2.0 * (attempt + 1))
+    FAILURES.append(f"{urllib.parse.urlsplit(url).netloc}: {err}")
+    return b""
+
+
+def get_json(url: str, params: dict | None = None, pause: float = 0.25, body: dict | None = None):
+    raw = http_get(url, params, pause, body)
+    try:
+        return json.loads(raw) if raw else {}
+    except ValueError:
+        FAILURES.append(f"{urllib.parse.urlsplit(url).netloc}: invalid JSON")
+        return {}
 
 
 def parse_crossref_item(item: dict, default_track: str) -> dict | None:
@@ -176,7 +216,7 @@ def parse_crossref_item(item: dict, default_track: str) -> dict | None:
     if not doi or not titles:
         return None
     title = strip_xml_tags(titles[0])
-    if not title or title.lower() in {"editorial board", "corrigendum", "erratum", "issue information"}:
+    if not title or NOT_A_PAPER_RE.match(title):
         return None
     issns = item.get("ISSN") or []
     track = default_track
@@ -226,7 +266,7 @@ def parse_crossref_item(item: dict, default_track: str) -> dict | None:
 def parse_openalex_work(w: dict, default_track: str) -> dict | None:
     doi_raw = w.get("doi") or w.get("id") or ""
     title = (w.get("display_name") or "").strip()
-    if not doi_raw or not title:
+    if not doi_raw or not title or NOT_A_PAPER_RE.match(title):
         return None
     cid = norm_id(doi_raw)
     src_obj = (w.get("primary_location") or {}).get("source") or {}
@@ -277,7 +317,7 @@ def main() -> None:
     parser.add_argument("--days", type=int, default=5, help="Lookback window in days for newly indexed works")
     args = parser.parse_args()
 
-    dotenv.load_dotenv(Path.home() / ".env")
+    load_env()
     openalex_key = os.environ.get("OPENALEX_API_KEY", "").strip()
 
     now = datetime.now(timezone.utc)
@@ -285,8 +325,6 @@ def main() -> None:
     since_ntl = (now - timedelta(days=max(args.days, 10))).strftime("%Y-%m-%d")
 
     seen = load_seen()
-    session = requests.Session()
-    session.headers.update({"User-Agent": USER_AGENT})
 
     candidates: dict[str, dict] = {}
 
@@ -320,7 +358,6 @@ def main() -> None:
         "SDGSAT-1 Luojia-1 Black Marble DMSP-OLS",
     ]:
         data = get_json(
-            session,
             "https://api.crossref.org/works",
             {
                 "query": q,
@@ -335,7 +372,6 @@ def main() -> None:
 
     # 2a. CrossRef: 100% Urban Nature Subjournals (Nature Cities, npj Urban Sustainability)
     data = get_json(
-        session,
         "https://api.crossref.org/works",
         {
             "filter": f"issn:2731-9997,issn:2661-8001,from-created-date:{since_ntl},type:journal-article",
@@ -349,7 +385,6 @@ def main() -> None:
 
     # 2b. CrossRef: Sustainability / Climate / Energy / Human Behaviour Flagships (Nature Sust, One Earth, NCC, NE, NHB)
     data = get_json(
-        session,
         "https://api.crossref.org/works",
         {
             "filter": (
@@ -370,7 +405,6 @@ def main() -> None:
 
     # 3. CrossRef: Multidisciplinary & Earth Data Mega/Flagships (Nature, Nat Comm, Comm Earth Env, Sci Data, Sci Adv, PNAS)
     data = get_json(
-        session,
         "https://api.crossref.org/works",
         {
             "query": "remote sensing satellite urban nighttime geospatial street view earth observation",
@@ -411,7 +445,6 @@ def main() -> None:
     ]
     for issn_filter, since_dt, rows in urban_ISSN_tiers:
         data = get_json(
-            session,
             "https://api.crossref.org/works",
             {
                 "filter": f"{issn_filter},from-created-date:{since_dt},type:journal-article",
@@ -443,13 +476,12 @@ def main() -> None:
     }
     if openalex_key:
         oa_urban_params["api_key"] = openalex_key
-    oa_urban = get_json(session, "https://api.openalex.org/works", oa_urban_params)
+    oa_urban = get_json("https://api.openalex.org/works", oa_urban_params)
     for w in oa_urban.get("results") or []:
         add_candidate(parse_openalex_work(w, "urban_social"), require_rs=True)
 
     # 5a. CrossRef: Core Flagship RS, Digital Earth & Review Journals (RSE, ISPRS, JAG, Sci RS, GIScience & RS, IJDE, GSIS, IEEE GRSM)
     data = get_json(
-        session,
         "https://api.crossref.org/works",
         {
             "filter": (
@@ -467,7 +499,6 @@ def main() -> None:
 
     # 5b. CrossRef: High-volume IEEE TGRS & IEEE JSTARS (filtered for urban / NTL / foundation-model / multimodal topics)
     data = get_json(
-        session,
         "https://api.crossref.org/works",
         {
             "query": "urban nighttime foundation model multimodal building land use socioeconomic street",
@@ -495,40 +526,12 @@ def main() -> None:
     }
     if openalex_key:
         oa_params["api_key"] = openalex_key
-    oa_ntl = get_json(session, "https://api.openalex.org/works", oa_params)
+    oa_ntl = get_json("https://api.openalex.org/works", oa_params)
     for w in oa_ntl.get("results") or []:
         add_candidate(parse_openalex_work(w, "ntl"), require_ntl=True)
 
-    # 7. Enrich missing abstracts via 1-2 cheap OpenAlex batch DOI filter calls
-    missing_dois = [
-        c["doi"] for c in candidates.values() if c.get("doi") and len(c.get("abstract", "")) < 60
-    ]
-    for i in range(0, len(missing_dois), 40):
-        batch = missing_dois[i : i + 40]
-        p = {
-            "filter": "doi:" + "|".join(batch),
-            "per-page": 50,
-            "select": "doi,abstract_inverted_index,open_access,primary_topic",
-        }
-        if openalex_key:
-            p["api_key"] = openalex_key
-        enriched = get_json(session, "https://api.openalex.org/works", p)
-        for w in enriched.get("results") or []:
-            d = norm_id(w.get("doi") or "")
-            if d in candidates:
-                abst = reconstruct_abstract(w.get("abstract_inverted_index"))
-                if abst and len(abst) > len(candidates[d].get("abstract", "")):
-                    candidates[d]["abstract"] = abst
-                topic = ((w.get("primary_topic") or {}).get("display_name") or "")
-                if topic:
-                    candidates[d]["topic"] = topic
-                oa_url = ((w.get("open_access") or {}).get("oa_url") or "")
-                if oa_url:
-                    candidates[d]["oa_url"] = oa_url
-
-    # 8. PubMed: NTL & Public Health / Epidemiology
+    # 7. PubMed: NTL & Public Health / Epidemiology
     pm_search = get_json(
-        session,
         "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
         {
             "db": "pubmed",
@@ -543,7 +546,6 @@ def main() -> None:
     pm_ids = ((pm_search.get("esearchresult") or {}).get("idlist") or [])
     if pm_ids:
         pm_sum = get_json(
-            session,
             "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi",
             {"db": "pubmed", "id": ",".join(pm_ids), "retmode": "json"},
             pause=0.35,
@@ -575,20 +577,19 @@ def main() -> None:
                 require_ntl=False,
             )
 
-    # 9. arXiv: Latest NTL & Remote Sensing Foundation Model / Urban RS preprints
+    # 8. arXiv: Latest NTL & Remote Sensing Foundation Model / Urban RS preprints
     try:
-        arxiv_resp = session.get(
+        arxiv_raw = http_get(
             "https://export.arxiv.org/api/query",
-            params={
+            {
                 "search_query": 'ti:"nighttime light" OR abs:"nighttime light" OR (ti:"remote sensing" AND (ti:"foundation model" OR ti:"urban" OR ti:"multimodal"))',
                 "sortBy": "submittedDate",
                 "sortOrder": "descending",
                 "max_results": 12,
             },
-            timeout=15,
         )
-        if arxiv_resp.status_code == 200:
-            root = ET.fromstring(arxiv_resp.text)
+        if arxiv_raw:
+            root = ET.fromstring(arxiv_raw)
             ns = {"a": "http://www.w3.org/2005/Atom"}
             cutoff_str = (now - timedelta(days=max(args.days * 2, 10))).strftime("%Y-%m-%d")
             for entry in root.findall("a:entry", ns):
@@ -620,8 +621,49 @@ def main() -> None:
                         "source_db": "arXiv",
                     }
                 )
-    except Exception:
-        pass
+    except ET.ParseError:
+        FAILURES.append("export.arxiv.org: invalid XML")
+
+    # 9. Enrich missing abstracts (after every source has reported, so PubMed records are covered too)
+    missing_dois = [
+        c["doi"] for c in candidates.values() if c.get("doi") and len(c.get("abstract", "")) < 60
+    ]
+    for i in range(0, len(missing_dois), 40):
+        batch = missing_dois[i : i + 40]
+        p = {
+            "filter": "doi:" + "|".join(batch),
+            "per-page": 50,
+            "select": "doi,abstract_inverted_index,open_access,primary_topic",
+        }
+        if openalex_key:
+            p["api_key"] = openalex_key
+        enriched = get_json("https://api.openalex.org/works", p)
+        for w in enriched.get("results") or []:
+            d = norm_id(w.get("doi") or "")
+            if d in candidates:
+                abst = reconstruct_abstract(w.get("abstract_inverted_index"))
+                if abst and len(abst) > len(candidates[d].get("abstract", "")):
+                    candidates[d]["abstract"] = abst
+                topic = ((w.get("primary_topic") or {}).get("display_name") or "")
+                if topic:
+                    candidates[d]["topic"] = topic
+                oa_url = ((w.get("open_access") or {}).get("oa_url") or "")
+                if oa_url:
+                    candidates[d]["oa_url"] = oa_url
+
+    # 9b. Semantic Scholar often has abstracts that publishers withhold from CrossRef/OpenAlex (best effort)
+    still = [c["doi"] for c in candidates.values() if c.get("doi") and len(c.get("abstract", "")) < 60]
+    if still:
+        before = len(FAILURES)
+        rows = get_json(
+            "https://api.semanticscholar.org/graph/v1/paper/batch",
+            {"fields": "abstract"},
+            body={"ids": [f"DOI:{d}" for d in still[:400]]},
+        )
+        del FAILURES[before:]  # optional source: never worth a warning
+        for doi, row in zip(still, rows if isinstance(rows, list) else []):
+            if row and row.get("abstract"):
+                candidates[doi]["abstract"] = re.sub(r"\s+", " ", row["abstract"]).strip()
 
     # Group and sort by created_date descending
     grouped: dict[str, list[dict]] = {"ntl": [], "nature": [], "urban_social": [], "top_rs": []}
@@ -640,12 +682,15 @@ def main() -> None:
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "lookback_days": args.days,
         "watched_explicit_journals": len({v[1] for v in JOURNAL_TRACK_BY_ISSN.values()}),
+        "failures": FAILURES,
         "counts": {k: len(v) for k, v in grouped.items()},
         "tracks": grouped,
     }
     assert payload["watched_explicit_journals"] >= 35, "Expected >=35 explicit journals mapped"
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print("FETCH_OK", json.dumps({"journals": payload["watched_explicit_journals"], **payload["counts"]}, ensure_ascii=False))
+    for failure in FAILURES:
+        print("FETCH_WARN", failure)
 
 
 if __name__ == "__main__":

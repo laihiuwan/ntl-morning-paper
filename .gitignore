@@ -1,7 +1,5 @@
 __pycache__/
 *.py[cod]
 .env
+work/
 latest_candidates.json
-dry_run_preview.html
-today_artifact.html
-latest.html
