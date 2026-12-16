@@ -66,8 +66,9 @@ RS_URBAN_REGEX = re.compile(
 )
 
 NOT_A_PAPER_RE = re.compile(
-    r"\W*((retraction|withdrawal|expression of concern|correction|corrigendum|erratum|addendum)\b|"
-    r"(publisher|author)s? correction|retracted|editorial board|issue information)",
+    r"\W*((retraction|withdrawal|removal|correction)( (notice|note))?( to\b|:|$)|(retraction|withdrawal) (notice|note)\b|"
+    r"(expression of concern|corrigendum|erratum|addendum)\b|(publisher|author)s? correction|temporary removal|"
+    r"(retracted|withdrawn)( article)?[:\]]|editorial board|issue information)",
     re.IGNORECASE,
 )
 
@@ -216,7 +217,7 @@ def parse_crossref_item(item: dict, default_track: str) -> dict | None:
     if not doi or not titles:
         return None
     title = strip_xml_tags(titles[0])
-    if not title or NOT_A_PAPER_RE.match(title):
+    if not title:
         return None
     issns = item.get("ISSN") or []
     track = default_track
@@ -266,7 +267,7 @@ def parse_crossref_item(item: dict, default_track: str) -> dict | None:
 def parse_openalex_work(w: dict, default_track: str) -> dict | None:
     doi_raw = w.get("doi") or w.get("id") or ""
     title = (w.get("display_name") or "").strip()
-    if not doi_raw or not title or NOT_A_PAPER_RE.match(title):
+    if not doi_raw or not title:
         return None
     cid = norm_id(doi_raw)
     src_obj = (w.get("primary_location") or {}).get("source") or {}
@@ -329,7 +330,7 @@ def main() -> None:
     candidates: dict[str, dict] = {}
 
     def add_candidate(rec: dict | None, require_rs: bool = False, require_ntl: bool = False) -> None:
-        if not rec:
+        if not rec or NOT_A_PAPER_RE.match(rec["title"]):
             return
         cid = rec["id"]
         if cid in seen:
