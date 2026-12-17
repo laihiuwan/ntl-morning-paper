@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-18",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.3390/land15122470",
+      "doi": "10.3390/land15122470",
+      "url": "https://doi.org/10.3390/land15122470",
+      "title": "Spatial Differentiation of Urban Vitality and Its Associated Factors in the Beijing–Tianjin–Hebei Urban Agglomeration",
+      "journal": "Land",
+      "track": "ntl",
+      "created_date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "authors": [
+        "Enze Bao",
+        "Rongfeng Qiao",
+        "Xiankang Li"
+      ],
+      "abstract": "This study examines urban vitality in Beijing–Tianjin–Hebei through spatial patterns, regional disparities, and associated factors. Nighttime lights, ambient population, and third-place POIs represent economic activity intensity, population presence, and social and recreational place provision in 2012, 2017, and 2022. Composite economic, social, and cultural vitality was measured on a 5 km grid and analyzed using spatial autocorrelation, weighted centroids and dispersion ellipses, Dagum Gini decomposition, and an optimal parameters-based geographical detector. Mean vitality increased by 40.07%. Beijing–Tianjin retained its core advantage, Hebei nodes strengthened, and moderate-to-high vitality areas became more continuous. High-vitality spaces differed markedly in their three-dimensional composition. Overall clustering remained stable as high–high clusters expanded around Hebei nodes. The centroid shifted 11.92 km southwestward, with Hebei’s 11 cities accounting for 76.92% of the net displacement; the northeast–southwest principal axis remained stable. The Gini coefficient declined from 0.8459 to 0.7963. Relative disparities between Beijing–Tianjin and Hebei narrowed, absolute gaps widened, and the main inequality source shifted from between-region to within-region differences. Impervious surface proportion consistently had the greatest explanatory power. Development-zone kernel density and distance to prefecture-level city centers generally gained explanatory power; their joint stratification with development also explained substantial spatial variation. Persistent core concentration, strengthening local nodes, and relative convergence coexisted, with built-up development, industrial development zones, and local centrality as important spatial correlates.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3389/fpubh.2026.1958681",
+      "doi": "10.3389/fpubh.2026.1958681",
+      "url": "https://doi.org/10.3389/fpubh.2026.1958681",
+      "title": "Outdoor artificial light at night and cardiometabolic health in children: a cross-sectional study",
+      "journal": "Frontiers in Public Health",
+      "track": "ntl",
+      "created_date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "authors": [
+        "Mussammat Snigdha Sowrin",
+        "Lexi O’Donnell",
+        "Ethan C. Hill",
+        "Rachel Granzow",
+        "Jasmine Hernández"
+      ],
+      "abstract": "Introduction Artificial light at night (ALAN) can disrupt circadian rhythms and impact cardiovascular health. We explored the relationship between residential satellite-based ALAN and cardiometabolic markers in a decedent pediatric population in New Mexico. Methods We described participant characteristics according to levels of International Space Station (ISS) -derived photopic- and melanopic-weighted spectral-radiance indicators from high-quality images of 5 areas in New Mexico taken between 2012–2015. We examined relationships between exposures and outcomes including adipose tissue [epicardial (EAT), subcutaneous (SAT) and visceral (VAT), liver density, body mass index (BMI), overweight and cardiovascular disease (CVD)]. Adjusted linear (continuous) and logistic (binary) regression models were used. Estimates are presented per doubling of radiance. Results The cohort (N = 407) had a mean age of death of 12.98 years (SD 6.62) and was 39.8% female. While none of the associations in primary models reached statistical significance, we found a doubling of photopic-weighted spectral radiance was associated with higher odds of overweight (OR = 1.13 95% CI 0.94, 1.37) and slightly higher adiposity measures (EAT, SAT, BMI, liver fat) and lower VAT. Higher melanopic-weighted spectral radiance was also associated with higher odds of overweight (OR = 1.13, 95% CI, 0.93, 1.37) higher EAT and zBMI, liver fat and lower VAT. In age-restricted sensitivity analyses (≥12 years), estimates suggested higher odds of overweight for both photopic (OR = 1.25; 95% CI 0.97, 1.62) and melanopic-weighted spectral radiance (OR = 1.24, 95% CI 0.96, 1.58), although neither association was statistically significant. Conclusion Estimates suggested possible associations between higher ALAN and cardiometabolic markers, but confidence intervals included the null and the findings remain inconclusive.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1111/btp.70309",
+      "doi": "10.1111/btp.70309",
+      "url": "https://doi.org/10.1111/btp.70309",
+      "title": "Diverse Moth Assemblages Show Little Response to Light Pollution in Highly Urbanized Hong Kong",
+      "journal": "Biotropica",
+      "track": "ntl",
+      "created_date": "2026-12-15",
+      "published_date": "2026-12-15",
+      "authors": [
+        "Victoria E. Amaral",
+        "Michael J. W. Boyle",
+        "Roger C. Kendrick",
+        "Martha J. Ledger",
+        "Tsz Chun So"
+      ],
+      "abstract": "Artificial light at night (ALAN) is a well‐documented driver of insect declines in temperate regions, but its effect on tropical ecosystems remains poorly understood. In this study, we assessed the impact of both direct ALAN and skyglow on moth assemblages in Hong Kong, a highly urbanized tropical city with long‐term light pollution exposure. Using both light and bait traps, we captured 725 moth species across 9 sites that experienced direct ALAN and varied in their exposure to skyglow. After accounting for skyglow and spatial effects, direct ALAN slightly reduced moth abundance and richness in light traps. Skyglow had no detectable effect on moth abundance, species richness, or assemblage composition. Null results were consistent across bait traps, despite each method catching distinct moth assemblages. Though there were no overall assemblage differences driven by direct ALAN, we did identify a single species, Anisoneura salebrosa, as an indicator of dark habitats. We suggest that in regions with a long history of urbanization, community filtering from long‐term ALAN exposure and intensive land use may have already taken place. Consequently, cities like Hong Kong could offer a preview of future insect biodiversity in the developing tropics.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3390/ani16244020",
+      "doi": "10.3390/ani16244020",
+      "url": "https://doi.org/10.3390/ani16244020",
+      "title": "Melatonin Supplementation Counteracts Night Lighting-Induced Intestinal Microbiome Alterations and Organ Inflammation in Zebra Finches",
+      "journal": "Animals",
+      "track": "ntl",
+      "created_date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "authors": [
+        "Qing Wang",
+        "Rongmiao Zhang",
+        "Guanghua Song",
+        "Shuping Zhang"
+      ],
+      "abstract": "Artificial light at night disrupts the circadian rhythms of birds residing in urban environments, yet the physiological mechanisms that link circadian disruption to avian health remain elusive. We hypothesized that night lighting would suppress melatonin secretion, alter the intestinal microbiome, and induce organ inflammation in birds, and that melatonin supplementation would counteract these effects. Using Zebra finches (Taeniopygia guttata) as an avian model, we compared three treatments: dark at night (LD), light at night (LAN), and light at night with melatonin supplementation (MT). We measured nocturnal melatonin levels, the intestinal microbiota metagenome, intestinal goblet cells, and inflammatory cytokine levels (IL-1β, IL-6, and TNF-α) in multiple organs. Compared with LD treatment, LAN birds showed significantly reduced melatonin, decreased Ligilactobacillus abundance, and increased opportunistic pathogens in the intestine. Functional metagenomics revealed upregulation of phosphotransferase and lipopolysaccharide biosynthesis pathways and downregulation of pathways such as the bacterial secretion system and quorum sensing in LAN birds. Intestinal villi of LAN birds contained fewer goblet cells and exhibited focal lymphocyte aggregation in the lamina propria. Inflammatory cytokine levels were elevated in the brain, liver, and heart of LAN birds. Notably, melatonin supplementation largely restored these parameters to levels comparable to those in LD birds. Collectively, these findings demonstrate that night lighting suppresses melatonin, thereby adversely affecting the intestinal microbiome and immune homeostasis in multiple organs of birds.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s42949-026-00496-w",
+      "doi": "10.1038/s42949-026-00496-w",
+      "url": "https://doi.org/10.1038/s42949-026-00496-w",
+      "title": "Walls support urban biodiversity through contrasting pathways",
+      "journal": "npj Urban Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "authors": [
+        "Jingren Zhou",
+        "Yue Tan",
+        "Zhiyuan Li",
+        "Wenwu Du"
+      ],
+      "abstract": "Traditional green spaces are often costly and space-constrained in dense cities, yet walls have emerged as an unconventional complement, where biodiversity thrives unintentionally. Masonry and concrete dominate urban walls worldwide, but whether their spontaneous floras assemble through shared or distinct pathways remains unclear. Here, we assessed herbaceous, climbing, and woody plants on 429 masonry and concrete walls in Chongqing, a dense subtropical megacity. Concrete walls alone supported 166 species, challenging their perceived inhospitability. Although masonry walls were richer, species turnover, not nestedness, accounted for most compositional differences. Climbing species were more often consistently associated with concrete, and herbaceous species with masonry. Notably, sensitivities to the same environmental factors differed among growth forms, with herbaceous and climbing plants responding in opposite directions to wall structure. We further found that the dominant drivers of each growth form differed qualitatively between substrates. From herbaceous to woody to climbing plants, their strongest associations shifted from the wall surface itself to its surroundings, revealing contrasting pathways by which spontaneous plants inhabit urban gray infrastructure. Our findings show that masonry and concrete walls make complementary contributions to urban biodiversity and offer insights for sustainable urban development.",
+      "source_db": "CrossRef",
+      "topic": "Ecology and Vegetation Dynamics Studies",
+      "oa_url": "https://doi.org/10.1038/s42949-026-00496-w",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s41597-026-09044-8",
+      "doi": "10.1038/s41597-026-09044-8",
+      "url": "https://doi.org/10.1038/s41597-026-09044-8",
+      "title": "A sub-meter urban surface-cover dataset and reusable segmentation model for 50 U.S. cities",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "authors": [
+        "Jingyan Huang",
+        "Yibo Zhang",
+        "Weiwei Mo",
+        "Fei Han"
+      ],
+      "abstract": "Fine-scale urban surface-cover data are essential for characterizing built, vegetated, and water-covered surfaces that shape urban heat, hydrology, and ecological conditions. We developed SURF, a sub-meter semantic urban surface-cover dataset for the 50 most populous U.S. cities, produced by applying a deep learning segmentation model to 2022–2024 natural-color aerial imagery. SURF separates buildings, parking lots, roads and other impervious surfaces, tree canopy, grass, and water, and is released as prediction tiles with geospatial metadata for mosaicking and aggregation to user-defined spatial units. Evaluated against independent human annotations, SURF achieves pixel accuracies of 0.90 and 0.87 and mean intersection-over-union of 0.81 and 0.77 on seen- and unseen-city test sets, respectively. Because the model requires only RGB imagery, the released workflow extends to additional cities, supporting surface-specific analyses of urban heat, stormwater, greenness, equity, and change.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.107981",
+      "doi": "10.1016/j.cities.2026.107981",
+      "url": "https://doi.org/10.1016/j.cities.2026.107981",
+      "title": "Do green space investments drive evictions? Evidence from Houston and Chicago",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-16",
+      "published_date": "2027-02",
+      "authors": [
+        "Sungeun Shin",
+        "Alessandro Rigolon",
+        "Timothy W. Collins"
+      ],
+      "abstract": "Green space investment is promoted as a strategy for urban sustainability and livability. While urban greening has increasingly become a site of profit accumulation, thereby inadvertently reinforcing urban green inequity through the displacement of underserved residents, the relationship between green investments and eviction remains underexplored. This study investigates the potential effect of green space investments—defined as the creation or major improvement of parks, trails, and greenways—on eviction, a tangible form of physical displacement, within the broader context of green gentrification. Focusing on Houston and Chicago, we use dynamic difference-in-differences (DiD) models to assess the immediate and short-term causal effects of green investments on eviction rates in underserved neighborhoods. Findings are mixed: in Houston, treated neighborhoods experienced a 31.8% increase in eviction rates during 2015, coinciding with major green projects, such as the Buffalo Bayou Park, whereas no significant effects were detected in Chicago. We argue that these divergent results reflect differences in existing green space provision, urban planning contexts, and tenant protection policies across the two cities. Specifically, existing green space provision is more equitable in Chicago than in Houston, suggesting that fair access to green space might mitigate the effect of new park investments on displacement. By identifying how green investments impact evictions, this study advances environmental justice research on urban greening and highlights the need for equity-driven strategies to ensure that the benefits of green investments are shared without exacerbating displacement risks.",
+      "source_db": "CrossRef",
+      "topic": "Environmental Justice and Health Disparities",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.107981",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104277",
+      "doi": "10.1016/j.apgeog.2026.104277",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104277",
+      "title": "Mapping the crime, and fear of crime dichotomy: Evidence from the city of Tshwane, South Africa",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-15",
+      "published_date": "2027-01",
+      "authors": [
+        "Prof Gregory Breetzke",
+        "Rene Stander",
+        "Prof Jiri Panek",
+        "Prof Inger N. Fabris-Rotelli"
+      ],
+      "abstract": "This study examines the spatial relationship between police-recorded crime, and the fear of crime in the city of Tshwane, South Africa. Using point-level crime data and participatory mapped data of perceived unsafe locations, we assess spatial clustering and quantify local and global spatial correspondence of crime and fear locations using a Structural Similarity Index (SSIM). Results indicate that while crime and fear of crime exhibit significant spatial clustering and partial spatial overlap, notable divergences exist, particularly in areas characterised by mixed land use and student housing. These findings suggest that fear of crime is shaped not only by actual crime patterns but also by contextual environmental factors. The study contributes to the limited Global South literature by demonstrating how micro-place dynamics and urban context influence the crime-fear relationship and highlights methodological implications for fine-grained spatial analyses in data-constrained settings. From a policy perspective, these findings suggest that urban safety strategies should be geographically-targeted that integrate police-recorded crime with locally perceived safety concerns, at least in this context. Incorporating participatory mapping into community safety initiatives can also help identify micro-places where interventions addressing both crime risk and perceptions of safety are most needed.",
+      "source_db": "CrossRef",
+      "topic": "Crime Patterns and Interventions",
+      "oa_url": "https://doi.org/10.1016/j.apgeog.2026.104277",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/13658816.2026.2776443",
+      "doi": "10.1080/13658816.2026.2776443",
+      "url": "https://doi.org/10.1080/13658816.2026.2776443",
+      "title": "Probing urban recurrent congestion risks through the physical environment: an explainable framework based on street view imagery",
+      "journal": "International Journal of Geographical Information Science (IJGIS)",
+      "track": "urban_social",
+      "created_date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "authors": [
+        "Yandi Song",
+        "Yan Zhang",
+        "Yao Yao"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103273",
+      "doi": "10.1016/j.uclim.2026.103273",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103273",
+      "title": "Cooling with unintended consequences: Urban heat exposure and constrained adaptation in low-income Ghanaian communities",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-17",
+      "published_date": "2027-02",
+      "authors": [
+        "Dickson Boateng",
+        "Stephen Sodoke"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103267",
+      "doi": "10.1016/j.uclim.2026.103267",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103267",
+      "title": "Assessing the perceived importance of climate justice for planning nature-based solutions to reduce urban heat risk",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-17",
+      "published_date": "2027-02",
+      "authors": [
+        "Jose Manuel Urrutia II",
+        "Carl Cyrus Anderson",
+        "Phoebe King",
+        "Christian Albert"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.scs.2026.108216",
+      "doi": "10.1016/j.scs.2026.108216",
+      "url": "https://doi.org/10.1016/j.scs.2026.108216",
+      "title": "Exploring the Influence of Greenspace on Land Surface Temperature of Built-up Local Climatic Zones: An Explainable Machine Learning Approach",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-16",
+      "published_date": "2026-12",
+      "authors": [
+        "Shikhar Saxena",
+        "Sonam Agrawal",
+        "Debolina Basu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1109/jstars.2026.3764240",
+      "doi": "10.1109/jstars.2026.3764240",
+      "url": "https://doi.org/10.1109/jstars.2026.3764240",
+      "title": "Assessing Street-View Value in Urban Prediction: Spatial Matching and Knowledge Transfer to Satellite-Only Models",
+      "journal": "IEEE JSTARS",
+      "track": "top_rs",
+      "created_date": "2026-12-15",
+      "published_date": "2026",
+      "authors": [
+        "Lingdong Meng",
+        "Leilei Sun",
+        "Yi Xu",
+        "Sen Lei",
+        "Mingzhe Liu"
+      ],
+      "abstract": "Satellite imagery supports wide-area urban prediction but omits street-level conditions. Street-view imagery provides complementary observations of buildings and public space, but coverage is uneven and area-level pairing may not match the spatial support of a prediction target. Consequently, a fusion gain alone cannot isolate the contribution of street-view content from added model capacity, neighborhood context, or training effects. We define street-view predictive value as the out-of-sample performance change for a specified task, spatial split, and imagery-availability condition. The evaluation separates test-time substitutions from teacher-guided training. Using frozen DINOv2 features and spatially grouped evaluation on 13 CityLens cities and Haidian, we find that region-associated views raise pooled$R^{2}$by 0.121 for CityLens Population and 0.022 for single-stage Healthcare; the Healthcare estimate includes zero under city–block resampling. For Haidian's 100-m WorldPop task, Exact raises Population$R^{2}$by 0.039, whereas Block-local Intermediate performs below Satellite. Under satellite-only inference, label-isolated prediction distillation improves over the No-Privilege student on both CityLens tasks and on average in Haidian, but paired distillation does not consistently outperform eligible teacher controls. Exact–Satellite remains positive across the reported test-time sensitivity analyses; other correspondence contrasts vary by task and spatial assignment.",
+      "source_db": "CrossRef",
+      "topic": "Impact of Light on Environment and Health",
+      "oa_url": "https://doi.org/10.1109/jstars.2026.3764240",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "头版是京津冀城市活力研究：把夜光、手机人口和第三空间 POI 合成 5 km 网格活力指数，2012 至 2022 年平均活力增长 40.07%，重心向西南移动 11.92 km。另有新墨西哥州儿童夜间灯光与心代谢指标的研究，各项关联都未达统计显著；休斯敦的绿地投资伴随着驱逐率上升。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "京津冀活力十年：重心西南移，差距缩小",
+        "zh_takeaway": "研究用夜间灯光、ambient population 和 third-place POIs 分别代表经济、人口和社会休闲活力，在 5 km 网格上合成 2012、2017、2022 年的综合活力，并用空间自相关、Dagum Gini 分解和 geographical detector 分析。平均活力增长 40.07%，重心向西南移动 11.92 km，Gini 系数从 0.8459 降到 0.7963，不平等的主要来源由区域之间转为区域内部。Impervious surface proportion 的解释力始终最强。",
+        "plain_tech": "想用夜光做城市活力的人，可以直接参考它怎样把灯光和人口、POI 拼成一个指数，再拆出区域间与区域内的差距。",
+        "places": [
+          {
+            "name": "京津冀",
+            "evidence": "Beijing–Tianjin–Hebei",
+            "lat": 39.5,
+            "lon": 116.5,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "儿童居住地夜间灯光与心代谢指标：关联不显著",
+        "zh_takeaway": "研究用国际空间站影像得到的 photopic 和 melanopic 加权光谱辐亮度，分析新墨西哥州 407 名已故儿童青少年的脂肪组织、BMI 和心血管疾病，采用线性与逻辑回归。辐亮度每翻一倍，超重的 OR = 1.13（95% CI 0.94, 1.37），但主模型各项关联都未达统计显著。作者认为证据尚无定论。",
+        "plain_tech": "它示范了用不同光谱权重的夜光数据做健康暴露，但样本小、置信区间跨过零，只能当作线索。",
+        "places": [
+          {
+            "name": "新墨西哥州",
+            "evidence": "New Mexico",
+            "lat": 34.5,
+            "lon": -106.1,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "香港飞蛾对夜间灯光反应很小",
+        "zh_takeaway": "研究在香港 9 个样点用灯诱和饵诱捕获 725 种飞蛾，区分直接 ALAN 和 skyglow 的影响。直接 ALAN 使灯诱中的飞蛾丰度和丰富度略有下降，skyglow 没有检测到影响。作者认为长期城市化已经对群落做了筛选。",
+        "plain_tech": "说明在早已高度城市化的地方，灯光效应可能被前期的筛选掩盖，做光污染生态研究要区分直接光源和天空辉光。",
+        "places": [
+          {
+            "name": "香港",
+            "evidence": "Hong Kong",
+            "lat": 22.32,
+            "lon": 114.17,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title_zh": "夜间灯光抑制斑胸草雀褪黑素，补充褪黑素可缓解肠道和炎症",
+        "zh_takeaway": "研究以斑胸草雀为模型，比较黑暗、夜间光照和夜间光照加褪黑素三组，测定褪黑素、肠道微生物宏基因组和多器官炎症因子。夜间光照组褪黑素显著降低，Ligilactobacillus 减少，机会致病菌增加，脑、肝、心的炎症因子升高。补充褪黑素后这些指标大体恢复。",
+        "plain_tech": "给光污染的健康效应提供了一条机制链：灯光到褪黑素再到肠道菌群与炎症，但这是鸟类实验，不能直接外推到人。",
+        "places": []
+      },
+      {
+        "index": 4,
+        "title_zh": "重庆城市墙面也能养植物：混凝土墙支持 166 种",
+        "zh_takeaway": "研究调查重庆 429 面砌体墙和混凝土墙上的草本、攀援和木本植物。仅混凝土墙就支持 166 种，砌体墙更丰富，但组成差异主要来自物种更替而非嵌套。不同生长型对墙体结构的响应方向相反。",
+        "plain_tech": "密集城市没有地方建公园时，墙面可以作为补充的生物多样性空间，对做城市绿化规划的人有参考价值。",
+        "places": [
+          {
+            "name": "重庆",
+            "evidence": "Chongqing",
+            "lat": 29.56,
+            "lon": 106.55,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "美国 50 城亚米级地表覆盖数据集 SURF",
+        "zh_takeaway": "研究对 2022–2024 年自然色航空影像应用深度学习分割模型，生成美国人口最多 50 个城市的 sub-meter 地表覆盖数据，区分建筑、停车场、道路、树冠、草地和水体。在已见城市和未见城市测试集上 pixel accuracy 分别为 0.90 和 0.87，mIoU 分别为 0.81 和 0.77。模型只需 RGB 影像。",
+        "plain_tech": "做热岛、雨洪或环境公平的人可以直接拿到按用户单元聚合的地表数据，不必自己训练分割模型。",
+        "places": []
+      },
+      {
+        "index": 6,
+        "title_zh": "休斯敦绿地投资伴随驱逐率上升，芝加哥无显著影响",
+        "zh_takeaway": "研究用 dynamic difference-in-differences 模型，评估休斯敦和芝加哥公园、步道等绿地投资对弱势社区驱逐率的影响。休斯敦受影响社区在 2015 年驱逐率增加 31.8%，芝加哥未检测到显著影响。作者认为差异与既有绿地分布是否公平、规划和租户保护政策有关。",
+        "plain_tech": "做绿色公平或绿色绅士化研究时，可以借用它的事件研究设计，把绿地项目和驱逐记录挂起来。",
+        "places": [
+          {
+            "name": "休斯敦",
+            "evidence": "Houston",
+            "lat": 29.76,
+            "lon": -95.37,
+            "scope": "point"
+          },
+          {
+            "name": "芝加哥",
+            "evidence": "Chicago",
+            "lat": 41.88,
+            "lon": -87.63,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title_zh": "茨瓦内的犯罪与恐惧并不重合，混合用地和学生住区偏差最大",
+        "zh_takeaway": "研究用警方点位犯罪数据和参与式绘制的不安全地点，以 Structural Similarity Index (SSIM) 量化两者的空间对应。两者都有显著聚类且部分重叠，但在混合用地和学生住区分歧明显。作者认为恐惧不只由实际犯罪决定，也受环境背景影响。",
+        "plain_tech": "做安全感研究时，SSIM 可以当作衡量两张点位图相似程度的现成工具，参与式地图在数据缺乏的地区尤其有用。",
+        "places": [
+          {
+            "name": "茨瓦内",
+            "evidence": "Tshwane",
+            "lat": -25.75,
+            "lon": 28.19,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "用街景解释城市反复拥堵的物理环境成因",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 9,
+        "title_zh": "加纳低收入社区的降温措施与受限的适应",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 10,
+        "title_zh": "规划降温的自然方案时，如何看待气候正义的重要性",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 11,
+        "title_zh": "绿地如何影响建成区局地气候分区的地表温度",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 12,
+        "title_zh": "街景究竟能给卫星人口、医疗预测增加多少",
+        "zh_takeaway": "研究定义街景的预测价值为特定任务和空间划分下样本外性能的变化，用冻结的 DINOv2 特征，在 13 个 CityLens 城市和海淀做空间分组评估。区域关联街景使 CityLens Population 的 pooled R2 提高 0.121，Healthcare 仅提高 0.022。纯卫星推理下，蒸馏能改进学生模型。",
+        "plain_tech": "提醒做多源融合的人，增益不等于街景本身的贡献，得把模型容量和邻域背景控制住。",
+        "places": [
+          {
+            "name": "海淀",
+            "evidence": "Haidian",
+            "lat": 39.96,
+            "lon": 116.3,
+            "scope": "point"
+          }
+        ]
+      }
+    ]
+  }
+}
