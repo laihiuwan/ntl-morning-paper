@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-19",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.3390/insects17121320",
+      "doi": "10.3390/insects17121320",
+      "url": "https://doi.org/10.3390/insects17121320",
+      "title": "MaxEnt Modelling Treatments Reshape Projected Habitat and Conservation Gaps for Endangered Cheirotonus",
+      "journal": "Insects",
+      "track": "ntl",
+      "created_date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "authors": [
+        "Junke Nan",
+        "Siyu Wen",
+        "Zhihang Zhuo",
+        "Danping Xu"
+      ],
+      "abstract": "Climate change and artificial light at night threaten endangered insects, and unrecognized extrapolation may misdirect conservation. We built a parameter-optimized maximum entropy (MaxEnt) model for the endangered beetle genus Cheirotonus, projected it to the 2050s, 2070s and 2090s under SSP1-2.6, SSP2-4.5 and SSP5-8.5, and compared three modelling treatments: free extrapolation (E), extrapolation with clamping (EC) and no extrapolation (NE). The three treatments were fitted independently under different extrapolation options and therefore differ in both the extrapolation rule and model recalibration. For NE, current suitable habitat covered 211.78 × 104 km2; under SSP5-8.5 in the 2090s it decreased to 83.68 × 104 km2 (−60.49%). Temperature seasonality (bio04) and the minimum temperature of the coldest month (bio06) were the key factors. Multivariate environmental similarity surface (MESS) and mobility-oriented parity (MOP) analyses identified climatic novelty mainly in northwestern basins under SSP5-8.5 in the 2090s. Training AUC values were nearly identical (0.962–0.966) and did not distinguish the treatments. NE provides a conservative baseline by withholding predictions in novel climates, whereas E and EC serve as sensitivity scenarios. Current-period among-replicate dispersion was 0.0138 for E, 0.0112 for EC and 0.0095 for NE. Under NE, nighttime light overlapped 3.88 × 104 km2 (1.83%) of current habitat. Because the protected-area layer covers mainland China only, the protected-area overlap contained 2.96 × 104 km2 of suitable habitat, corresponding to 1.42% of the 208.33 × 104 km2 of mainland suitable habitat. Under the high-emission scenario in the 2090s, the high-suitability share within the protected-area overlap decreased by 90.38%. These findings provide a reproducible basis for extrapolation risk assessment and conservation planning.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3390/f17121532",
+      "doi": "10.3390/f17121532",
+      "url": "https://doi.org/10.3390/f17121532",
+      "title": "City-Specific Associations Between Changes in Built-Surface Coverage and Vegetation Ecological Performance: Nonlinear Patterns and Statistical Thermal Pathways in Tianjin and Guangzhou",
+      "journal": "Forests",
+      "track": "ntl",
+      "created_date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "authors": [
+        "Jun Wu",
+        "Shuo Liu",
+        "Xiaojin Huang",
+        "Kunzhuo Wang",
+        "Xiaokuo Qin"
+      ],
+      "abstract": "Rapid urbanization alters urban surfaces and ecological processes. However, it remains unclear whether built-surface change corresponds to vegetation ecological performance and whether these associations differ between urban settings. Multisource remote sensing data for 2000–2020 were used to compare changes in built-surface coverage (ΔISA) and vegetation ecological performance (ΔVEPI) in Tianjin and Guangzhou. Building morphology, building-patch configuration, socioeconomic conditions, and environmental variables were examined using Spearman correlation, random forest, light gradient boosting machine (LightGBM), extreme gradient boosting (XGBoost), Shapley additive explanations (SHAP), piecewise regression, and bootstrap path analysis. The change indicators were not significantly associated in Tianjin (ρ = 0.0222) and were weakly negatively associated in Guangzhou (ρ = −0.255). XGBoost achieved the best overall predictive performance. Building height and density were important predictors with city-dependent nonlinear associations. Both had negative indirect associations with vegetation performance through changes in land surface temperature, whereas water coverage in Tianjin and nighttime lights in Guangzhou had positive indirect associations. This assessment distinguishes built-surface change from vegetation performance and identifies city-specific associations for ecological monitoring. Cross-product estimates, two observation dates, and random splitting constrain interpretation: the findings describe statistical associations and do not establish causal mechanisms, validated planning thresholds, or generalizable intercity differences.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3390/su182412944",
+      "doi": "10.3390/su182412944",
+      "url": "https://doi.org/10.3390/su182412944",
+      "title": "Artificial Light at Night and Wildlife: Cross-Taxon Responses, Ecological Implications, and Environmental Sustainability",
+      "journal": "Sustainability",
+      "track": "ntl",
+      "created_date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "authors": [
+        "Mohammad Kashif Uddin",
+        "Ibrahim Alsaduni"
+      ],
+      "abstract": "Artificial light at night (ALAN) increasingly exposes wildlife to illumination during naturally dark periods. Its growth in urban, coastal, and rural areas raises concerns about its effects on biological rhythms and ecological interactions that rely on natural light–dark cycles. This narrative review explores ALAN’s impacts on aquatic and terrestrial animals and discusses the implications for biodiversity conservation. We identified primary studies published in English between 2012 and 2026 by searching Web of Science, ScienceDirect, PubMed, and the Saudi Digital Library. This narrative review consolidates behavioral, physiological, developmental, and reproductive responses to artificial light at night (ALAN) in aquatic animals, insects, terrestrial invertebrates, birds, mammals, and amphibians. The analysis incorporates evidence from field studies and laboratory experiments, differentiating mechanistic insights obtained from laboratory models from observed outcomes in wildlife. Reported responses include changes in orientation and activity timing; disrupted sleep and endocrine cycles; and alterations in feeding, communication, development, and reproduction. Sensitivity varies depending on species, life stage, light intensity, spectrum, exposure duration, and environmental conditions. While some studies note adverse effects, others observe increased growth, longer feeding periods, or earlier reproduction without evident fitness costs. These conflicting results highlight the need to evaluate individual responses alongside survival and reproductive success. Across different taxa, shifts in activity and location pathways may influence predator–prey interactions, resource access, and habitat connectivity affected by ALAN. ALAN affects wildlife through various context-dependent pathways, and no single lighting spectrum is safe for all species. Effective environmental management should focus on minimizing unnecessary lighting, preserving dark habitats and movement corridors, and assessing the biological effectiveness of mitigation efforts.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.canep.2026.103307",
+      "doi": "10.1016/j.canep.2026.103307",
+      "url": "https://doi.org/10.1016/j.canep.2026.103307",
+      "title": "Association between exposure to artificial light at night (ALAN) and colorectal cancer: a systematic review",
+      "journal": "Cancer Epidemiology",
+      "track": "ntl",
+      "created_date": "2026-12-18",
+      "published_date": "2027-02",
+      "authors": [
+        "Natalie Rath",
+        "Julia Kretzschmar",
+        "Karla Romero Starke",
+        "Andreas Seidler",
+        "Alice Freiberg"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.cities.2026.108017",
+      "doi": "10.1016/j.cities.2026.108017",
+      "url": "https://doi.org/10.1016/j.cities.2026.108017",
+      "title": "Daytime-oriented population signals in nighttime light: Rethinking how NTL represents urban population",
+      "journal": "Cities",
+      "track": "ntl",
+      "created_date": "2026-12-18",
+      "published_date": "2027-02",
+      "authors": [
+        "Entong Ke",
+        "Xiaomeng Sun",
+        "Yan Zhang",
+        "Shaoqing Dai",
+        "Jiayu Liu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1038/s42949-026-00491-1",
+      "doi": "10.1038/s42949-026-00491-1",
+      "url": "https://doi.org/10.1038/s42949-026-00491-1",
+      "title": "Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems",
+      "journal": "npj Urban Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-18",
+      "published_date": "2026-12-18",
+      "authors": [
+        "Danish Mansoor Tantary",
+        "Raviraj Dave",
+        "Dongqin Zhou",
+        "Auroop R. Ganguly"
+      ],
+      "abstract": "Abstract The likelihood of transit systems being disrupted by urban flooding is increasing, particularly amid climate change and ongoing urbanization. Flood-induced disruptions can propagate across interconnected transit modes, reducing system-wide connectivity and passenger-serving performance. Despite recent advances in transportation resilience, most flood-transit assessments have overlooked compound hazards and their resulting dynamic disruption. Here we examine how interconnectedness shapes robustness and recoverability of a multimodal (subway-bus) transit system under dynamic compound flooding, using the Massachusetts Bay Transportation Authority (MBTA) transit system as a case study. Our results show that multimodal coupling enhances robustness under mode-specific disruptions, whereas this advantage disappears when both modes are disrupted concurrently. Passenger losses are likewise lower in the multimodal system under isolated flood hazards, which, however, rise by 82% under compound flooding. Further, targeted restoration substantially outperforms random restoration during post-perturbation recovery, yielding several-fold higher performance gains by prioritizing key passenger corridors. These findings provide network-level insights that can help identify vulnerable multimodal corridors and inform restoration priorities in transit systems exposed to future urban flood risk.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.landurbplan.2026.105867",
+      "doi": "10.1016/j.landurbplan.2026.105867",
+      "url": "https://doi.org/10.1016/j.landurbplan.2026.105867",
+      "title": "Research note: a GeoAI framework for pathway-level urban park use analysis integrating computational perception and explainable modeling",
+      "journal": "Landscape and Urban Planning",
+      "track": "urban_social",
+      "created_date": "2026-12-17",
+      "published_date": "2027-04",
+      "authors": [
+        "Ruochen Ma",
+        "Sihan Zhang",
+        "Yuhui Liao",
+        "Yan Tang",
+        "Yunchen Xu"
+      ],
+      "abstract": "This research note presents a proof-of-concept GeoAI framework for pathway-level analysis of urban park use. While subjective perceptual quality is central to visitor experience, existing approaches rely on broad proxies for objective landscape elements rather than theoretically grounded sensory dimensions. The framework integrates physical attributes, microenvironmental conditions, facility accessibility, and perceptual scores quantified via a DINOv2–SVR pipeline with GPS-based visitor density data. Encoding on-site imagery through a Vision Transformer and feature-space clustering, the pipeline is designed to capture holistic perceptual qualities that conventional segmentation-based approaches were not designed to represent. Tested in Shinjuku Gyoen, Tokyo, across two seasons, ExtraTrees modeling with SHAP interpretation shows that Cultural and Diverse dimensions rank among the top five predictors of visitor density, though ablation testing indicates their incremental predictive contribution is modest. Nonlinear threshold effects and seasonal shifts inform management priorities. The framework offers a proof-of-concept approach relevant to other high-density urban parks.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.107980",
+      "doi": "10.1016/j.cities.2026.107980",
+      "url": "https://doi.org/10.1016/j.cities.2026.107980",
+      "title": "Transforming intercity ecological governance through enclave cooperation: A pathway toward sustainable regional development",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-17",
+      "published_date": "2027-02",
+      "authors": [
+        "Ben Pei",
+        "Yulong He",
+        "Bin Yang",
+        "Shulin Chen",
+        "Hui Zhang"
+      ],
+      "abstract": "Intercity disparities between ecosystem service provision and economic development have intensified the mismatch between ecological contributions and economic returns. Conventional eco-compensation schemes partially address this imbalance; however, their reliance on predetermined transfers and administrative negotiation provides limited incentives for sustained cooperation. This paper proposes a Green Benefit-Sharing Mechanism (GBSM), which integrates modeled ecosystem-service relationships and enclave economy development. Building upon the ecological advantages of ecological supply city (ESC), GBSM establishes the enclave development zone (EDZ) that integrate capital, industrial, and market strengths of ecological demand city (EDC), generating additional returns through green industrial agglomeration, ecological capitalization, and green finance support. A layered benefit allocation mechanism further separates guaranteed ecological entitlement from newly created surplus, ensuring baseline ecological rights while distributing coalition surplus according to participants' marginal contributions. Using the Yangtze River Delta as a case study, this paper identifies potential ESC–EDC pairs and estimates the corresponding ecological entitlement for GBSM implementation. Empirical results identify Xuancheng–Suzhou (Jiangsu), Xuancheng–Wuxi, and Xuancheng–Nanjing as representative ESC–EDC pairs characterized by persistent ecological dependence and stable compensation relationships. Compared with traditional schemes, GBSM generates incremental gain of 4.217 billion CNY through EDZ development in the representative pairs. Counterfactual scenarios illustrate how the modeled co-benefit surplus responds to enclave-based value-creation pathways and allocation rules. This paper offers an institutional framework for examining how eco-compensation may be extended toward endogenous co-benefit sharing through intercity cooperation.",
+      "source_db": "CrossRef",
+      "topic": "Land Use and Ecosystem Services",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264275126012138/pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.ufug.2026.129834",
+      "doi": "10.1016/j.ufug.2026.129834",
+      "url": "https://doi.org/10.1016/j.ufug.2026.129834",
+      "title": "Native and non-native insect pests threatening urban green infrastructure: Spatial patterns, infestation drivers and tree management",
+      "journal": "Urban Forestry & Urban Greening",
+      "track": "urban_social",
+      "created_date": "2026-12-14",
+      "published_date": "2026-12-14",
+      "authors": [
+        "Adéla Samuelová",
+        "Barbora Dvořáková",
+        "Eliška Aubrechtová",
+        "Adam Véle",
+        "Tereza Brestovanská"
+      ],
+      "abstract": "Urban trees are an important component of green infrastructure, providing ecosystem services that support the persistence and well-being of cities. We examined the role of insect pests as a threat to this infrastructure, focusing on the importance of native and non-native pest species, their spatial distribution, and tree- and site-level factors associated with infestation intensity. We surveyed insect pests of trees across 39 cities and towns of the Czech Republic, covering 617 habitat sites of nine types pooled into four functional groups (park, wellstead, hardscape and forest). Although native species were more species-rich (18 of 28 recorded species), non-native pests accounted for 84.7% of all incidences. Seven of the ten most abundant species showed consistent spatial aggregation of infestation scores, and higher infestation intensity was associated with poorer tree condition in five species. Infestation scores showed no consistent relationship with the degree of urbanization, whereas species composition was associated with urban habitat type, particularly parks. Altitude affected only one thermophilous species, while infestation intensity of the remaining species showed no clear altitudinal pattern. We conclude that urban tree pests should be managed with species-specific strategies, rather than relying solely on whether a species is native or non-native. Effective management should combine targeted monitoring of tree health, informed selection of tree species for new plantings, and, above all, greater expertise among urban green-space managers together with wider public awareness of pest impacts.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.scs.2026.108224",
+      "doi": "10.1016/j.scs.2026.108224",
+      "url": "https://doi.org/10.1016/j.scs.2026.108224",
+      "title": "Spatial Effects of Regional Heat Islands in the Chang-Zhu-Tan Urban Agglomeration: Built-up Morphology and Overlap of Heat Island Footprints",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-17",
+      "published_date": "2026-12",
+      "authors": [
+        "Zhaoqian Sun",
+        "Bohong Zheng",
+        "Fei Yuan"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.landurbplan.2026.105866",
+      "doi": "10.1016/j.landurbplan.2026.105866",
+      "url": "https://doi.org/10.1016/j.landurbplan.2026.105866",
+      "title": "The influence of local habitat enhancement on plant-pollinator interactions extends across urban green spaces: insights from a tripartite network approach",
+      "journal": "Landscape and Urban Planning",
+      "track": "urban_social",
+      "created_date": "2026-12-17",
+      "published_date": "2027-04",
+      "authors": [
+        "Constanza C. Maubecin",
+        "Juliana V. Izquierdo",
+        "Valeria Paiaro",
+        "Marcela Moré",
+        "Alicia N. Sérsic"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Plant and animal studies",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.jag.2026.105737",
+      "doi": "10.1016/j.jag.2026.105737",
+      "url": "https://doi.org/10.1016/j.jag.2026.105737",
+      "title": "Automated wetland mapping in the Kyiv region for two multiyear periods (1986–1991 and 2021–2025): A Spatial–Spectral label migration Strategy using Landsat data",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-17",
+      "published_date": "2027-02",
+      "authors": [
+        "Vadym Belenok",
+        "Tamara Dudar",
+        "Liliia Hebryn-Baidy"
+      ],
+      "abstract": "Historical wetland assessments often lack comparable reference data. We evaluate spatial–spectral label migration for the Kyiv region, Ukraine, in 1986–1991 and 2021–2025. We digitised 5,229 points from Soviet topographic maps and allocated 4,171 to development and 1,058 to evaluation. Merging points sharing a Landsat pixel left 4,167 development and 1,057 holdout pixels for historical modelling. Migration used all 4,171 original development points. Automatic screening with all-donor 95th-percentile calibration retained 3,843 records (92.14%). Excluding two records with conflicting classes and merging 218 same-class repeats left 3,623 contemporary target pixels. Of these, 655 were accepted automatically and 2,968 underwent visual review. We corrected 564 reviewed targets (19.00%), changing only the location for 267 and only the class for 297. Both model development (2,899 pixels) and holdout assessment (724 pixels) used the final coordinates and labels, with no external contemporary reference. Feature selection, tuning and threshold fitting were nested within spatial training folds using 176 unique predictors. Development-fold macro-F1 selected multiseason models for both periods. Holdout agreement was 89.59% with historical map labels and 82.60% with contemporary migrated labels (Cohen’s κ of 0.8475 and 0.7397, respectively). On the common 5,401.044 km2 mask, mapped Open wetland plus Forested wetland decreased from 1,623.2283 to 1,226.7045 km2, a reduction of 396.5238 km2 (24.43%). Gross mapped gains and losses were 400.5090 and 797.0328 km2. Uncertainty in the historical map labels and their transfer to contemporary pixels, together with unequal Landsat sampling across periods, precludes interpreting this mapped difference as a measured rate of ecological wetland loss.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105737",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/tgrs.2026.3764298",
+      "doi": "10.1109/tgrs.2026.3764298",
+      "url": "https://doi.org/10.1109/tgrs.2026.3764298",
+      "title": "A Structure-Aware Vector-Reference Framework for Fine-Grained Geolocation of Urban Remote Sensing Images",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-16",
+      "published_date": "2026",
+      "authors": [
+        "Ming Li",
+        "Yang Dong",
+        "Dazhao Fan",
+        "Song Ji",
+        "Linyu Gu"
+      ],
+      "abstract": "Accurate geolocation of remote sensing images remains challenging when reliable positional priors are unavailable. Most existing methods rely on large reference-image databases and are sensitive to variations in acquisition time, season, illumination, atmospheric conditions, sensor characteristics, and spatial resolution. Recent deep learning methods can predict geographic coordinates using learned model parameters alone, but their localization errors often remain in the tens-to-hundreds-of-kilometers range. To address these challenges, we propose a structure-aware vector-reference framework for fine-grained geolocation of urban remote sensing images. The framework uses road vectors as explicit structural geographic references. The framework first predicts a city-scale candidate region, then establishes cross-modal correspondences between the query image and candidate road-vector structures, and finally refines candidate confidence based on road-topology consistency. In this manner, road geometry and topology are directly incorporated into fine-grained coordinate inference as explicit geographic evidence. We also construct and publicly release the first dedicated remote sensing image geolocation dataset using road-vector references, filling a gap in datasets for vector-based geolocation research. Experiments on the constructed dataset show that the proposed method achieves high accuracy in both cross-temporal geolocation within the same region and geolocation over extended regions. The mean localization error is reduced to the hundred-meter level, with ACC@0.2 km values of 98.69% and 93.83% for the two evaluation settings, respectively. These results demonstrate that road geometry and topology provide effective structural evidence for fine-grained urban geolocation. The proposed coarse-to-fine framework also maintains stable performance under cross-temporal conditions and across extended study regions. The dataset is available at https://github.com/VectorGeoRS/RSRT-GD.",
+      "source_db": "CrossRef",
+      "topic": "Advanced Image and Video Retrieval Techniques",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/tgrs.2026.3764127",
+      "doi": "10.1109/tgrs.2026.3764127",
+      "url": "https://doi.org/10.1109/tgrs.2026.3764127",
+      "title": "From Single-Tree to Street-View: Pseudo-Label Refinement Based on Decoupled Dual-Teacher for Urban Street Tree Species Recognition",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-15",
+      "published_date": "2026",
+      "authors": [
+        "Zixuan Bai",
+        "Shaoying Li",
+        "Fangyuan Yu",
+        "Shuyuan Xu",
+        "Chengbin Deng"
+      ],
+      "abstract": "Fine-grained tree species recognition in street-view images (SVIs) is essential for scalable urban ecological monitoring. Although labeled single-tree images are relatively accessible, detectors trained on such annotations often generalize poorly to unconstrained SVIs due to severe domain shifts in scale, occlusion, viewpoint, and background clutter. Recently, leveraging advanced vision foundation models (VFMs) for pseudo-label generation in the unlabeled target domain has emerged as a promising direction for cross-domain adaptation. However, directly deploying these VFMs for online inference introduces additional computational overhead and high latency. Moreover, a single off-the-shelf VFM often struggles to simultaneously deliver dense localization and high-precision fine-grained classification in complex visual environments. To address these practical challenges, we propose a pseudo-label refinement framework designed to transfer complementary generalization capabilities of VFMs into an edge-deployable detector. Our method first introduces a dual-teacher pipeline that decouples localization and classification, leveraging GroundingDINO and DINOv3 to generate initial target-domain pseudo-labels. To eliminate systematic biases between visually similar species, we then introduce a structured two-stage refinement pipeline: an image-level quality gate is applied to filter out unreliable noisy samples, followed by a student self-diagnosis module that monitors the empirical confusion matrix to optimize decision thresholds for highly confusable categories. Moreover, we implement a confusion-aware label smoothing loss to regularize and smooth the inter-class decision boundaries. Empirical evaluations on 19 street tree species in Shenzhen demonstrate that our framework achieves a mAP50 of 0.490 using YOLO11n, outperforming the baseline by 31.2 percentage points. Additional experiments in Nanjing further demonstrate the cross-city applicability of the proposed framework.",
+      "source_db": "CrossRef",
+      "topic": "Advanced Neural Network Applications",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天头版是一项甲虫栖息地预测：把夜间灯光和保护区叠到未来适生区上，发现现有适生区只有 1.83% 与灯光重叠，但高排放情景下保护区内的高适宜份额到本世纪末大幅下降。另有天津与广州的建成面积变化与植被表现的城市差异研究，以及地铁与公交在复合洪水下的韧性模拟。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "甲虫适生区预测：外推处理不同，保护缺口结论也不同",
+        "zh_takeaway": "研究问题是气候变化与 artificial light at night 下，MaxEnt 外推方式如何改变濒危甲虫 Cheirotonus 的栖息地与保护缺口评估。作者比较自由外推、截断外推和不外推三种处理。不外推时，当前适生区 211.78 × 104 km2，在 SSP5-8.5 的 2090s 下降至 83.68 × 104 km2（−60.49%）；nighttime light 与当前适生区重叠 1.83%，保护区重叠内的高适宜份额在高排放情景下降 90.38%。训练 AUC 几乎相同，无法区分三种处理。",
+        "plain_tech": "物种分布模型的 AUC 看不出外推带来的差别，做夜光与生态交叉分析时，最好同时报告不外推的保守基线。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "mainland China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "天津与广州：建成面积变化与植被表现的关联因城而异",
+        "zh_takeaway": "研究比较 2000–2020 年天津和广州的建成面积变化（ΔISA）与植被生态表现变化（ΔVEPI）。数据为多源遥感，方法包括随机森林、LightGBM、XGBoost、SHAP 和路径分析。两者在天津无显著关联（ρ = 0.0222），在广州为弱负相关（ρ = −0.255）；建筑高度与密度通过地表温度变化对植被有负向间接关联，广州的 nighttime lights 则为正向间接关联。作者强调这只是统计关联，不能解读为因果。",
+        "plain_tech": "把夜光放进多变量路径分析里当社会经济代理，是一种现成的做法；但只有两个时间点，结论不宜推到别的城市。",
+        "places": [
+          {
+            "name": "天津",
+            "evidence": "Tianjin",
+            "lat": 39.13,
+            "lon": 117.2,
+            "scope": "point"
+          },
+          {
+            "name": "广州",
+            "evidence": "Guangzhou",
+            "lat": 23.13,
+            "lon": 113.26,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "夜间人工照明对野生动物影响的综述：反应因物种而异，没有处处安全的光谱",
+        "zh_takeaway": "这篇 narrative review 梳理 2012 至 2026 年关于 ALAN 对水生动物、昆虫、鸟类、哺乳类和两栖类的行为、生理、发育与繁殖影响的研究。结果显示敏感性随物种、生活阶段、光强、光谱和暴露时间而变，部分研究报告负面效应，另一些观察到生长更快或更早繁殖。作者认为没有任何单一光谱对所有物种安全，管理应减少不必要照明并保留黑暗生境与迁移廊道。",
+        "plain_tech": "想把夜光亮度与生态后果联系起来的人，可以借它看清楚亮度之外还要考虑光谱与物种。",
+        "places": []
+      },
+      {
+        "index": 3,
+        "title_zh": "夜间人工光暴露与结直肠癌关系的系统综述",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 4,
+        "title_zh": "夜光反映的是白天活动人口？重新审视夜光如何代表城市人口",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 5,
+        "title_zh": "地铁与公交联动抗洪更稳，但两者同时受淹时优势消失",
+        "zh_takeaway": "研究问题是多模式（subway-bus）公共交通在动态复合洪水下的 robustness 与恢复能力，案例为 MBTA 系统。结果显示多模式耦合在单一模式受扰时更稳健，两种模式同时中断时这一优势消失；复合洪水下乘客损失上升 82%。针对关键客流走廊的有目标修复，效果比随机修复高出数倍。",
+        "plain_tech": "做城市韧性和公共服务可达性的人，可以借用它“按关键客流走廊排序修复”的思路来评估灾后优先级。",
+        "places": []
+      },
+      {
+        "index": 6,
+        "title_zh": "用图像感知和 GPS 客流分析东京新宿御苑的游园路径",
+        "zh_takeaway": "这是一篇 research note，提出路径尺度的城市公园使用分析 GeoAI 框架。作者用 DINOv2–SVR 量化感知得分，并与物理属性、微环境、设施可达性和 GPS 访客密度结合，在 Shinjuku Gyoen 两个季节测试。ExtraTrees 加 SHAP 显示 Cultural 与 Diverse 维度进入访客密度前五位预测因子，但消融测试表明它们的增量贡献不大。",
+        "plain_tech": "想把街景或现场照片的“感觉”变成可入模变量的人可以参考，不过它只是概念验证，只测了一个公园。",
+        "places": [
+          {
+            "name": "东京",
+            "evidence": "Tokyo",
+            "lat": 35.68,
+            "lon": 139.76,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title_zh": "长三角生态补偿新思路：生态供给城市与需求城市共建飞地",
+        "zh_takeaway": "研究针对城市间生态贡献与经济回报错配，提出 Green Benefit-Sharing Mechanism（GBSM），把生态系统服务关系与飞地经济结合，并用分层分配区分基础生态权益与新增剩余。以 Yangtze River Delta 为例，识别出宣城与苏州、无锡、南京等代表性生态供给与需求城市对。与传统方案相比，代表性城市对通过飞地开发可多得 4.217 billion CNY。",
+        "plain_tech": "对研究区域协调和生态补偿的人，它给出了一个可核算的分配框架；收益数字来自作者的情景设定，不是实测。",
+        "places": [
+          {
+            "name": "长三角",
+            "evidence": "Yangtze River Delta",
+            "lat": 31.5,
+            "lon": 120.5,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "捷克城市树木害虫：外来种占多数，与城市化程度无稳定关系",
+        "zh_takeaway": "研究调查捷克 39 个城镇、617 个生境点的树木害虫，比较本地与外来种的空间分布及侵染强度的影响因素。本地种更丰富（28 种中 18 种），但外来害虫占全部记录的 84.7%。侵染强度与城市化程度没有一致关系，物种组成则与城市生境类型相关，尤其是公园。作者建议按物种制定管理策略，而不是只分本地或外来。",
+        "plain_tech": "说明城市绿地的病虫害风险不能简单用“越城市化越严重”来推断，做绿地管理和城市生态的人可以据此细分生境类型。",
+        "places": [
+          {
+            "name": "捷克",
+            "evidence": "Czech Republic",
+            "lat": 49.8,
+            "lon": 15.5,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title_zh": "长株潭城市群区域热岛的空间效应：建成形态与热岛足迹重叠",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "长株潭",
+            "evidence": "Chang-Zhu-Tan",
+            "lat": 28.0,
+            "lon": 113.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title_zh": "局部生境改善对城市绿地传粉网络的影响可扩展到更大范围",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 11,
+        "title_zh": "用苏联旧地形图点位，给基辅地区重建两个时期的湿地图",
+        "zh_takeaway": "研究问题是历史湿地缺少可比参考数据。作者从苏联地形图数字化 5,229 个点，用 Landsat 做 spatial–spectral label migration，绘制 1986–1991 与 2021–2025 两期湿地。留出集上与历史地图标签一致率为 89.59%，与迁移后的现代标签为 82.60%；湿地面积从 1,623.2283 减至 1,226.7045 km2。作者提醒，由于标签不确定且 Landsat 采样不均，该差值不能当作实测的湿地损失速率。",
+        "plain_tech": "在缺少历史样本的地方，旧地图也能当训练标签来用，但结果只能当作线索，不能直接算变化率。",
+        "places": [
+          {
+            "name": "基辅",
+            "evidence": "Kyiv",
+            "lat": 50.45,
+            "lon": 30.52,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "title_zh": "以道路矢量为参照，把城市遥感影像定位到百米级",
+        "zh_takeaway": "研究针对缺少位置先验时的遥感影像地理定位。方法先预测城市尺度候选区，再建立影像与道路矢量结构的跨模态对应，最后用道路拓扑一致性修正置信度，并发布首个以道路矢量为参照的定位数据集。两种评估设置下 ACC@0.2 km 分别为 98.69% 和 93.83%，平均定位误差降到百米级。",
+        "plain_tech": "对需要给无坐标或老影像配准的人有用；它依赖道路矢量，路网变化大的地方效果还要自己验证。",
+        "places": []
+      },
+      {
+        "index": 13,
+        "title_zh": "街景行道树种识别：双教师伪标签让小模型也能用",
+        "zh_takeaway": "研究问题是单棵树标注图像训练的检测器很难推广到街景。作者用 GroundingDINO 与 DINOv3 双教师生成伪标签，再做图像级质量筛选、学生自诊断和 confusion-aware label smoothing。在 Shenzhen 的 19 个行道树种上，YOLO11n 的 mAP50 达到 0.490，比基线高 31.2 个百分点；在 Nanjing 的实验显示跨城市可用。",
+        "plain_tech": "做城市绿化普查的人可以看它如何把大模型的能力压到可部署的小检测器上，但绝对精度仍不算高。",
+        "places": [
+          {
+            "name": "深圳",
+            "evidence": "Shenzhen",
+            "lat": 22.54,
+            "lon": 114.06,
+            "scope": "point"
+          },
+          {
+            "name": "南京",
+            "evidence": "Nanjing",
+            "lat": 32.06,
+            "lon": 118.8,
+            "scope": "point"
+          }
+        ]
+      }
+    ]
+  }
+}
