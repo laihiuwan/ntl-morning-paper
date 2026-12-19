@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-20",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.1038/s41598-026-84830-3",
+      "doi": "10.1038/s41598-026-84830-3",
+      "url": "https://doi.org/10.1038/s41598-026-84830-3",
+      "title": "Multi-source geospatial data and XGBoost–SHAP reveal spatial patterns and nonlinear associations of nighttime cultural tourism vitality in Chinese provincial capitals",
+      "journal": "Scientific Reports",
+      "track": "ntl",
+      "created_date": "2026-12-18",
+      "published_date": "2026-12-18",
+      "authors": [
+        "Liwei Chen",
+        "Yiwei Zhang"
+      ],
+      "abstract": "Nighttime cultural tourism is a growing part of urban consumption in China, yet it remains unclear how far satellite nighttime light reflects this activity and which conditions sustain it. In this study, 2023 VIIRS radiance data were integrated with OpenStreetMap points of interest and gridded population, GDP, built-up and climate layers across 479,987 1-km cells in China’s thirty-one provincial capitals. An XGBoost–SHAP model was trained on log-transformed radiance, refitted without the nighttime-light-derived GDP layer, and checked against 129 nationally designated nighttime cultural tourism clusters and official 2023 tourism statistics. Radiance was strongly clustered in every city (mean Moran’s I = 0.884). Socioeconomic conditions accounted for 54.0% of SHAP importance, followed by the built environment (33.1%), climate (12.1%) and cultural resources (0.8%). Without GDP, the city-grouped R² fell from 0.806 to 0.646, and road density and built-up ratio became the leading predictors. GDP density, road density and built-up ratio showed bootstrap-supported breakpoints, and road and GDP density formed the strongest interaction. Designated clusters fell inside local High-High radiance cells in 94.6% of cases yet occupied only 0.24% of those cells. Radiance therefore marks a broad vitality envelope within which cultural tourism concentrates, offering bounded planning references for provincial capitals.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.ecolind.2026.116036",
+      "doi": "10.1016/j.ecolind.2026.116036",
+      "url": "https://doi.org/10.1016/j.ecolind.2026.116036",
+      "title": "Ecological threshold responses to abrupt urbanization in urban-rural transition zones: A case study of resettlement communities in Guizhou, China",
+      "journal": "Ecological Indicators",
+      "track": "ntl",
+      "created_date": "2026-12-18",
+      "published_date": "2026-12-18",
+      "authors": [
+        "Fang Tang",
+        "Zhongfa Zhou",
+        "Yangbing Li",
+        "Ding Ding",
+        "Tengxian Zhang"
+      ],
+      "abstract": "Rapid urbanization can disrupt ecosystem stability; however, existing studies have primarily focused on gradual urban expansion. Ecological thresholds associated with policy-driven abrupt urbanization in urban-rural transition zones remain poorly understood, limiting the development of differentiated ecological risk management strategies. Therefore, this study focused on poverty alleviation relocation (PAR) resettlement communities in Guizhou Province, China, using a 1-km buffer around each community as the analytical unit. Urbanization level (UL) was quantified across four dimensions-structure; economy, population, and function. The Vigor-Organization-Resilience-Services (VORS) model, XGBoost-SHAP, and segmented linear regression were integrated to identify the threshold responses of ecosystem health (EH) to abrupt urbanization. The results were as follows: (1) EH improved overall from 2010 to 2023 but remained lower in central areas than in peripheral areas, whereas UL increased and showed the opposite spatial pattern. (2) The contribution of driving factors, in descending order, was land use intensity (LUI, 60.65%) > nighttime light (NL, 19.15%) > population density (PD, 11.06%) > point-of-interest density (POD, 9.14%). (3) The response of EH to LUI exhibited an inverted U-shaped relationship, with a threshold value of 0.30. Both NL and PD negatively affected EH, and POD tended to stabilize after reaching 0.30 with a positive effect. (4) When the UL exceeded 0.376, EH exhibited a threshold response characterized by an initial rapid decline followed by a gradual attenuation. Thresholds values increased with community size, from 0.204 in small communities to 0.257 and 0.356 in medium and large communities, respectively. This study reveals distinctive ecological responses to abrupt urbanization in the urban-rural transition zones, extends basis for testing regime-shift theory, and provides a quantitative foundation for ecological management in resettlement communities located within ecologically vulnerable regions",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s42949-026-00501-2",
+      "doi": "10.1038/s42949-026-00501-2",
+      "url": "https://doi.org/10.1038/s42949-026-00501-2",
+      "title": "POI-based rural settlement multifunction in Chinese counties from an urban–rural perspective",
+      "journal": "npj Urban Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-18",
+      "published_date": "2026-12-18",
+      "authors": [
+        "Yuanjing Qi",
+        "Xuanhui Ao",
+        "Ningcheng Wang",
+        "Yingzhi Qiu"
+      ],
+      "abstract": "Abstract Rural areas are becoming increasingly multifunctional beyond agriculture amid growing urban–rural interactions. However, the lack of high-quality data has limited understanding of rural multifunctionality nationwide. Focusing on the rural emerging and living functions, this study utilizes point-of-interest data to examine their patterns, relationships, and determinants across 2411 county-level units in China, particularly through the lens of urban–rural relationships. The results reveal that urban–rural functional relations are characterized by the coexistence of disparities and complementarity, as rural areas outperform urban areas in tourism functions, exhibit a relatively small gap in industrial functions, but remain significantly weaker in commercial, public, and traffic functions. Rural functions exhibit distinct spatial patterns by type, with the eastern coastal regions demonstrating clear advantages over inland areas. Multiple functions are closely correlated with each other, forming an integrated system with synergistic relationships. The influencing factors vary across different functions, while urbanization exerts a consistently positive impact on all functions. This study provides theoretical and empirical insights into sustainable urban–rural development in China.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s43247-026-04292-3",
+      "doi": "10.1038/s43247-026-04292-3",
+      "url": "https://doi.org/10.1038/s43247-026-04292-3",
+      "title": "Increasing vulnerability and development coincide with higher flood costs across the United States",
+      "journal": "Communications Earth & Environment",
+      "track": "nature",
+      "created_date": "2026-12-18",
+      "published_date": "2026-12-18",
+      "authors": [
+        "Annyca Tabassum",
+        "Wanyun Shao"
+      ],
+      "abstract": "The rapid conversion of undeveloped land into built environments within U.S. floodplains represents one of the most consequential and underexamined drivers of escalating flood losses. Here we show where growing social vulnerability and land development between 2000 and 2023 overlap with officially designated flood zones across contiguous United States. These combined risk hotspots are home to 22 million people, mainly in fast-growing, mid-sized metropolitan areas, led by Florida (5.9 million) and Texas (3.7 million), then California, Virginia and Louisiana. Hotspots account for over $4 billion in flood losses and a larger share of national flood insurance claims (82.0% versus 76.8%) and are more underinsured than other areas. Federal disaster aid records independently support these results: hotspots cover about 5% of neighborhoods but account for 27% of aid applications and 37% of aid paid. These findings suggest accounting for changes in social vulnerability and development, alongside hazard maps, could help flood insurance and land use policy reduce losses and unequal burdens.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s42949-026-00506-x",
+      "doi": "10.1038/s42949-026-00506-x",
+      "url": "https://doi.org/10.1038/s42949-026-00506-x",
+      "title": "County-level patterns and drivers of land redevelopment in China",
+      "journal": "npj Urban Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "authors": [
+        "Cheng Liu",
+        "Kaitao Zhang",
+        "Yuzhe Wu",
+        "Zhaojie Li",
+        "Weijia Mei"
+      ],
+      "abstract": "The tightening supply of construction land and low land-use efficiency have made urban regeneration a key policy priority in China. Yet existing evidence is fragmented between macro city-level and micro parcel-level studies. Using 2009–2022 land-transaction and socioeconomic data for 1860 county-level units, we apply Emerging Hot Spot Analysis to reveal the spatiotemporal evolution of urban regeneration and Geographical and Temporal Weighted Regression to identify its driving mechanisms. $${LRP}$$ fell sharply in 2009–2011, remained low in 2012–2020, and partially rebounded in 2021–2022, leading to sparse and transient land redevelopment hot spots over the study period. Public and land finance were primarily positively associated with land redevelopment in coastal regions, likely reflecting the continued implementation of monetized shantytown redevelopment and greater revenue-raising capacity. Market and demographic conditions were primarily positively associated with land redevelopment in northern Hebei and northern Shandong, whereas industrial transformation was primarily positively associated with land redevelopment in central China, driven particularly by the strong positive effect of industrial enterprises above designated size. These findings highlight the importance of place-sensitive rather than uniform approaches to land redevelopment policy.",
+      "source_db": "CrossRef",
+      "topic": "Urban Planning and Valuation",
+      "oa_url": "https://www.nature.com/articles/s42949-026-00506-x_reference.pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.oneear.2026.101933",
+      "doi": "10.1016/j.oneear.2026.101933",
+      "url": "https://doi.org/10.1016/j.oneear.2026.101933",
+      "title": "Severity and duration of hydroclimatic extremes modify malaria risk for children in sub-Saharan Africa by interacting with existing vulnerabilities",
+      "journal": "One Earth",
+      "track": "nature",
+      "created_date": "2026-12-18",
+      "published_date": "2026-12",
+      "authors": [
+        "Max Wybrant",
+        "Carlo Torti",
+        "Maurizio Mazzoleni",
+        "Francesco Defilippo",
+        "Pauline Byakika-Kibwika"
+      ],
+      "abstract": "Health in sub-Saharan Africa is concomitantly impacted by malaria and hydroclimatic extremes. While local studies suggest flooding and drought increase and decrease malaria transmission, respectively, the effect of extremes differing in duration and severity remains unclear. We examine associations between water-balance-defined hydroclimatic extremes and malaria test results, among 239,453 children from 49 surveys across sub-Saharan Africa, controlling for regional, seasonal, and long-term transmission patterns. We find all extreme wetness is associated with increased malaria risk, amplified by both severity and length. Extreme dryness is generally associated with no change or reduced risk, though, contrary to existing assumptions, a marginal increase is observed for short-term moderate events. Risk increases are largest among children from households with unimproved water sources or who do not sleep under insecticide-treated nets. These results underscore the need to integrate vector-borne disease control, tailored to the most vulnerable, into hydroclimate-related natural hazard anticipatory action and response.",
+      "source_db": "CrossRef",
+      "topic": "Climate Change and Health Impacts",
+      "oa_url": "https://doi.org/10.1016/j.oneear.2026.101933",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s42949-026-00504-z",
+      "doi": "10.1038/s42949-026-00504-z",
+      "url": "https://doi.org/10.1038/s42949-026-00504-z",
+      "title": "Urban climate resilient development",
+      "journal": "npj Urban Sustainability",
+      "track": "nature",
+      "created_date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "authors": [
+        "Nicholas P. Simpson",
+        "Harriet Bulkeley",
+        "Yongxiang Zhang",
+        "Sarah Burch",
+        "Chandni Singh"
+      ],
+      "abstract": "Climate resilient development (CRD), the IPCC's framing for pursuing adaptation, mitigation and sustainable development together, remains largely normative and untested in cities, where climate action is mostly planned in silos and synergies are more often claimed than demonstrated. We propose Urban Climate Resilient Development (UCRD) as an urban specification of CRD built on pragmatic commitments of anchoring city-scale appraisal in the IPCC's CRD concept, and placing adaptation, mitigation and development on an equal footing. Drawing on common but differentiated responsibilities, we argue that well-designed double wins are legitimate where city mandates and development needs warrant, provided they meet a qualifying floor that includes: no lock-in to emissions-intensive or maladaptive pathways, documented trade-offs and assessed distributional effects. We operationalise UCRD as five interlocking domains whose decision rules affect decisions to proceed, revise or halt verdicts, shifting appraisal from projects to portfolios, and testing for costs transferred across places, groups and time. UCRD offers urban sustainability theory a falsifiable account of when synergies hold, and practice an inspectable basis for screening portfolios. We set out priorities for prospective, comparative testing.",
+      "source_db": "CrossRef",
+      "topic": "Sustainability and Climate Change Governance",
+      "oa_url": "https://www.nature.com/articles/s42949-026-00504-z_reference.pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103259",
+      "doi": "10.1016/j.uclim.2026.103259",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103259",
+      "title": "Climate constraints on walking environments: Linking urban morphology and pedestrian thermal conditions in Shanghai's 15-min cities",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-19",
+      "published_date": "2027-02",
+      "authors": [
+        "Min Yang",
+        "Jun Lu",
+        "Tongyu Zhou",
+        "Dengfeng Du",
+        "Kai Xin"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "oa_url": "https://doi.org/10.1016/j.uclim.2026.103259",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.srs.2026.100566",
+      "doi": "10.1016/j.srs.2026.100566",
+      "url": "https://doi.org/10.1016/j.srs.2026.100566",
+      "title": "Unpacking Smallholder Rainfed and Floodplain Cropland in sub-Saharan African Drylands: A Multi-Sensor Mapping Approach",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-19",
+      "published_date": "2026-12",
+      "authors": [
+        "Lennart Eichfuss",
+        "Sá Nogueira Lisboa",
+        "Patrick Hostert",
+        "Patrick Meyfroidt",
+        "Philippe Rufin"
+      ],
+      "abstract": "Agriculture in the tropics is often challenged by low productivity, climate change and growing food demands. In the mostly rainfed systems of the semi-arid tropics, floodplain croplands enable year-round crop production and allow the cultivation of marketable crops, but the extent and spatial distribution of floodplain croplands remain largely unknown. We tested combinations of Sentinel-2, Sentinel-1, and PlanetScope time series to distinguish floodplain and rainfed cropland across Nampula Province (~80,000 km²) in Mozambique. We used a Random Forest classifier paired with post-processing based on class probabilities, elevation, and hydrological data, to reduce map errors. Time series data from multi-sensor constellations with post-processing delivered more accurate results compared to a single- or double-sensor approach, with overall accuracies of up to 88.4% ± 0.8% and class-specific user and producer accuracies of up to 53.4% ± 4.4% and 71.5% ± 7.8%, respectively, for floodplain cropland and 73.4% ± 2.2% and 92.7% ± 1.2% for rainfed cropland. While S2 features yielded the highest single-sensor accuracy, integrating S1 and PS data improved results for both classes, underlining the value of multi-sensor approaches. Our study revealed that 92.6% of the cropland in the region is rainfed (2,105,000 ha ± 64,000 ha), while 7.4% is floodplain cropland (about 167,000 ha ± 22,000 ha), concentrated in suburban regions. The final map revealed a fragmented cropland pattern between rainfed and floodplain fields, which is driven by socio-environmental dynamics. Our proposed multi-sensor mapping workflow contributes to a more nuanced understanding of the tropical dryland agriculture system.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "oa_url": "https://doi.org/10.1016/j.srs.2026.100566",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.jag.2026.105727",
+      "doi": "10.1016/j.jag.2026.105727",
+      "url": "https://doi.org/10.1016/j.jag.2026.105727",
+      "title": "Multimodal information fusion for flood disaster monitoring using Bayesian occupancy grids and Kalman filtering",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-18",
+      "published_date": "2027-02",
+      "authors": [
+        "Abdalraheem Ijjeh",
+        "José Ramiro Martínez-de Dios",
+        "Anibal Ollero"
+      ],
+      "abstract": "Timely flood response requires combining complementary but widely heterogeneous Earth Observation (EO) data that strongly differ in spatial support, temporal availability, and uncertainty. We present an event-driven multimodal fusion framework that integrates satellite flood data, Unmanned Aerial Vehicle (UAV) imagery, geosocial media analytics, and hydrodynamic predictions to provide accurate updated estimates of the flood state. It provides two outputs: a Flood Probability Map (FPM) that reflects the current flood status, implemented as a Bayesian occupancy grid updated asynchronously as new data arrive; and an Object Presence Map (OPM) that tracks persons and vehicles using Kalman filtering. The FPM fuses satellite observations and broad-scale hydrodynamic predictions with UAV-derived flood and geosocial measurements to produce a consistent probabilistic flood-extent estimate. The OPM produces smooth, temporally coherent trajectories that remain consistent with the map resolution under intermittent UAV-based detections. The framework is demonstrated on the July 2021 Ahr Valley flood in Germany using UAV and satellite EO data complemented with hydrodynamic predictions and geosocial data. The framework supports continuous event-driven situational awareness, enabling joint reasoning about inundation, exposure, and accessibility during flood response. It operates efficiently online, transforms all inputs into a common probabilistic representation, and accommodates different spatial and temporal resolutions, supporting extensibility to additional sources.",
+      "source_db": "CrossRef",
+      "topic": "Flood Risk Assessment and Management",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105727",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.srs.2026.100570",
+      "doi": "10.1016/j.srs.2026.100570",
+      "url": "https://doi.org/10.1016/j.srs.2026.100570",
+      "title": "Estimating CO2 emissions in urban areas using GEMS NO2 and OCO-3 XCO2 data",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-18",
+      "published_date": "2026-12",
+      "authors": [
+        "Jaemin Kim",
+        "Yeonjin Jung",
+        "Hanlim Lee",
+        "Jhoon Kim",
+        "Jeong-Ah Yu"
+      ],
+      "abstract": "As the importance of carbon emission regulation grows amid the severity of global warming and climate change, monitoring and quantifying carbon dioxide (CO 2 ) emissions from urban areas have both become essential. This study aims to address this need by using satellite-based remote-sensed data analysis. Our analysis utilized data from the Geostationary Environment Monitoring Spectrometer (GEMS), an onboard payload of the Geostationary Korea Multipurpose Satellite-2B, and the Orbiting Carbon Observatory-3 (OCO-3). Regionally specified CO 2 -NO 2 relationships (i.e., CO 2 -to-NO 2 slopes) were derived based on the large number of samples available from the matching of GEMS and OCO-3 data. The regional slope for Seoul was 0.102 (0.087-0.117), while the cities in China (Beijing, Shenyang, Changchun, Baotou) showed generally higher slope values, ranging from 0.108 (0.070-0.148) to 0.227 (0.195-0.261). In the process of deriving the CO 2 -to-NO 2 slope, we demonstrated the utility of GEMS data for temporal matching with OCO-3 observations. Based on the CO 2 -to-NO 2 slope for Asian urban areas, the column-averaged dry-air mole fraction of CO 2 (XCO 2 ) was estimated from NO 2 for every available GEMS NO 2 scene, and CO 2 emissions were quantified using the estimated XCO 2 and a simple mass balance method. The CO 2 emissions estimated in this study are comparable to those from the Emissions Database for Global Atmospheric Research in the targeted urban areas, falling within the uncertainty range. It showed discrepancies with those reported in the Open-source Data Inventory for Anthropogenic CO 2 and common underestimation for the summer season compared to the existing emission datasets. The potential of GEMS data for quantifying CO 2 emissions in urban areas, as presented in this study, provides a foundation for monitoring carbon emissions across Asia, where economic development and growth are ongoing.",
+      "source_db": "CrossRef",
+      "topic": "Atmospheric and Environmental Gas Dynamics",
+      "oa_url": "https://doi.org/10.1016/j.srs.2026.100570",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天头版是中国三十一个省会城市的夜间文旅活力：夜光辐亮度能框出文旅集中的大范围，但只占其中很小一部分格网。贵州易地扶贫搬迁社区的研究则发现，土地利用强度对生态健康的影响呈倒 U 形，阈值为 0.30。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "夜光能圈出夜间文旅的大范围，却点不准具体集群",
+        "zh_takeaway": "研究想弄清卫星夜光在多大程度上反映夜间文旅活动。作者把 2023 年 VIIRS 辐亮度与 OpenStreetMap 兴趣点及人口、GDP 等图层整合到三十一个省会的 479,987 个 1-km 格网，用 XGBoost–SHAP 建模。社会经济条件贡献 54.0% 的 SHAP 重要性，去掉 GDP 图层后 R² 由 0.806 降到 0.646。指定文旅集群有 94.6% 落在高值辐亮度格网内，但只占这些格网的 0.24%。",
+        "plain_tech": "夜光只能告诉你哪一片整体热闹，无法直接指出具体的文旅街区。做城市夜间经济的人可以拿它当粗筛底图，再用兴趣点数据细分。",
+        "places": [
+          {
+            "name": "中国省会城市",
+            "evidence": "China’s thirty-one provincial capitals",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "贵州搬迁社区：土地利用强度与生态健康呈倒 U 形",
+        "zh_takeaway": "研究关注政策驱动的突发式城镇化对生态健康的阈值效应，以贵州扶贫搬迁社区周围 1-km 缓冲区为单元。作者结合 VORS 模型、XGBoost-SHAP 和分段线性回归。驱动因素贡献依次为土地利用强度 60.65%、nighttime light 19.15%、人口密度 11.06%。生态健康对土地利用强度的响应呈倒 U 形，阈值 0.30；夜光和人口密度对生态健康都是负向影响。",
+        "plain_tech": "它给了一个可以操作的思路：不只看城镇化快慢，还找出生态开始变坏的拐点。做安置区或新城规划的人可以借用这种分段阈值的办法。",
+        "places": [
+          {
+            "name": "贵州",
+            "evidence": "Guizhou",
+            "lat": 26.6,
+            "lon": 106.7,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "用兴趣点测中国县域乡村功能：旅游强于城市，商业公共弱于城市",
+        "zh_takeaway": "研究用兴趣点数据描绘 2411 个县级单元的乡村新兴功能和生活功能，并与城市对比。乡村在旅游功能上优于城市，工业功能差距较小，商业、公共和交通功能明显偏弱。东部沿海比内陆更有优势，各功能之间相互关联，城镇化对所有功能都有正向影响。",
+        "plain_tech": "这是用开放数据替代缺失的乡村统计的一个例子。做城乡关系的人可以借用其功能分类框架，但兴趣点密度并不等于服务质量。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title_zh": "美国行洪区：社会脆弱性与开发叠加的热点，洪灾损失更高",
+        "zh_takeaway": "研究找出 2000 至 2023 年社会脆弱性上升和土地开发都发生在官方洪水区内的地方。这些热点住着 22 million 人，主要在增长较快的中型都会区，其中佛罗里达 5.9 million、德克萨斯 3.7 million。热点占约 5% 的社区，却占 27% 的联邦救助申请和 37% 的救助金额，保险索赔占比也更高（82.0% 对 76.8%）。",
+        "plain_tech": "只看洪水风险图会漏掉人口和土地的变化。做灾害公平的人可以借用这种把脆弱性、开发与洪水区叠加的做法。",
+        "places": [
+          {
+            "name": "美国",
+            "evidence": "United States",
+            "lat": 39.8,
+            "lon": -98.6,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title_zh": "中国县域土地再开发：热点稀疏短暂，驱动因素因地而异",
+        "zh_takeaway": "研究用 2009–2022 年土地交易数据和 1860 个县级单元，以 Emerging Hot Spot Analysis 和 Geographical and Temporal Weighted Regression 分析城市更新。再开发比例在 2009–2011 年骤降，2012–2020 年保持低位，2021–2022 年部分回升。公共与土地财政在沿海多为正向关联，产业转型在中部更突出。作者主张因地制宜的政策。",
+        "plain_tech": "用土地交易记录观察城市更新，比只看建成区变化更贴近政策。结论是相关关系，各地机制不同，不能套用到别处。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "撒哈拉以南非洲：极端湿润推高儿童疟疾风险，尤其在水源和蚊帐条件差的家庭",
+        "zh_takeaway": "研究用 49 次调查中 239,453 名儿童的疟疾检测结果，分析以水平衡定义的水文气候极端事件。所有极端湿润都与疟疾风险上升相关，强度越大、持续越久越明显；极端干旱一般无变化或风险降低，短期中度干旱则略有上升。未改善水源、不睡驱虫蚊帐的家庭风险上升最大。",
+        "plain_tech": "这类研究给灾害预警提供了要优先保护的人群。做健康与环境交叉的人可以借用其水平衡指标与调查数据的结合方式，结论是关联而非因果。",
+        "places": [
+          {
+            "name": "撒哈拉以南非洲",
+            "evidence": "sub-Saharan Africa",
+            "lat": 2.0,
+            "lon": 20.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title_zh": "城市气候韧性发展：把适应、减排与发展放在同等位置的评估框架",
+        "zh_takeaway": "论文提出 Urban Climate Resilient Development 框架，把适应、减缓与发展置于同等地位，并给出五个领域的决策规则。作者主张双赢只有在不锁定高排放或错误适应路径、记录权衡并评估分配效应时才成立。这是理论性文章，没有实证检验。",
+        "plain_tech": "它给城市气候项目提供了一套能被检查的筛选规则，实际可操作性要看后续的比较检验。",
+        "places": []
+      },
+      {
+        "index": 7,
+        "title_zh": "上海十五分钟生活圈：城市形态与步行热环境的关系",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "上海",
+            "evidence": "Shanghai",
+            "lat": 31.23,
+            "lon": 121.47,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "莫桑比克：多传感器时序区分雨养与漫滩农田",
+        "zh_takeaway": "研究用 Sentinel-2、Sentinel-1 和 PlanetScope 时间序列，以 Random Forest 加概率与水文后处理，区分 Nampula 省的漫滩与雨养农田。多传感器组合总体精度达 88.4% ± 0.8%，漫滩农田的用户精度和生产者精度分别最高 53.4% ± 4.4% 和 71.5% ± 7.8%。结果显示 92.6% 的农田为雨养，7.4% 为漫滩农田，集中在城郊。",
+        "plain_tech": "小农户地区的农田类型图常常缺失，漫滩类的精度仍偏低。做生计与粮食安全研究的人要留意这个误差。",
+        "places": [
+          {
+            "name": "莫桑比克楠普拉省",
+            "evidence": "Nampula Province",
+            "lat": -15.1,
+            "lon": 39.3,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title_zh": "洪灾监测：用贝叶斯栅格与卡尔曼滤波融合卫星、无人机和社交媒体",
+        "zh_takeaway": "研究提出事件驱动的多模态融合框架，整合卫星洪水数据、无人机影像、地理社交媒体和水动力预测。Flood Probability Map 以贝叶斯占据栅格随新数据异步更新，Object Presence Map 用卡尔曼滤波追踪人和车辆。框架以 2021 年七月德国 Ahr Valley 洪水为例演示。",
+        "plain_tech": "它把来源不一的信息统一成概率图，可用于灾时判断哪里被淹、哪里还能通行。目前只有一个案例，推广性尚待检验。",
+        "places": [
+          {
+            "name": "德国阿尔河谷",
+            "evidence": "Ahr Valley",
+            "lat": 50.5,
+            "lon": 7.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title_zh": "用 GEMS 的 NO2 和 OCO-3 的 XCO2 估算亚洲城市二氧化碳排放",
+        "zh_takeaway": "研究把 GEMS 与 OCO-3 观测匹配，得到各城市的 CO2-to-NO2 斜率。首尔为 0.102，中国的北京、沈阳、长春、包头一般更高，范围 0.108 到 0.227。再用 NO2 推算 XCO2 并以简单质量平衡估算排放，结果与 EDGAR 在不确定范围内相当。",
+        "plain_tech": "对没有直接 CO2 卫星覆盖的城市，可借 NO2 间接估算碳排放。但斜率因城市而异，换城市要重新标定。",
+        "places": [
+          {
+            "name": "首尔",
+            "evidence": "Seoul",
+            "lat": 37.57,
+            "lon": 126.98,
+            "scope": "point"
+          },
+          {
+            "name": "北京",
+            "evidence": "Beijing",
+            "lat": 39.9,
+            "lon": 116.4,
+            "scope": "point"
+          },
+          {
+            "name": "沈阳",
+            "evidence": "Shenyang",
+            "lat": 41.8,
+            "lon": 123.43,
+            "scope": "point"
+          },
+          {
+            "name": "长春",
+            "evidence": "Changchun",
+            "lat": 43.88,
+            "lon": 125.32,
+            "scope": "point"
+          },
+          {
+            "name": "包头",
+            "evidence": "Baotou",
+            "lat": 40.66,
+            "lon": 109.84,
+            "scope": "point"
+          }
+        ]
+      }
+    ]
+  }
+}
