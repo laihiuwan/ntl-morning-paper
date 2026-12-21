@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-22",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.1057/s41599-026-10084-z",
+      "doi": "10.1057/s41599-026-10084-z",
+      "url": "https://doi.org/10.1057/s41599-026-10084-z",
+      "title": "From coast to interior: Coastal proximity and economic spatial dynamics",
+      "journal": "Humanities and Social Sciences Communications",
+      "track": "ntl",
+      "created_date": "2026-12-20",
+      "published_date": "2026-12-20",
+      "authors": [
+        "Gai Cao",
+        "Weixin Luan",
+        "Chuang Tian",
+        "Xiaoming Jin",
+        "Zhipeng Shi"
+      ],
+      "abstract": "Inland regions often face market isolation, resource constraints, and weaker economic performance. However, existing literature exploring the relationship between coastal proximity and global economic spatial patterns has struggled to detect fine-scale patterns and capture the spatial continuity of economic activity along the coastal–inland axis. To address these gaps, this study aimed to examine the dynamic relationship between coastal proximity and global economic spatial patterns using nighttime lights from 161 countries spanning 2000–2020, integrating a genetic algorithm-based back propagation neural network algorithm with a distance decay model. The findings revealed that coastal proximity exhibited a significant spatial association with global economic spatial patterns, whereby the zone within 20 km of the coastline, covering only 6.25% of the global land area, accounted for nearly 40% of global gross domestic product (GDP). Further spatial decay analysis revealed a unique dual decay pattern of coastal–inland GDP density. Specifically, a sharp Pareto decay across discrete spatial layers defined by cumulative 20% GDP intervals highlighted significant core–periphery disparities, whereas a gradual standard power function decay along continuous distance reflected the persistent and extensive economic influence of coastal regions. However, this association was shown to be gradually weakening, manifested by the inland shift of cumulative GDP boundaries and the overall flattening of spatial gradients. Notably, this association varied across continents, whereby Africa’s coastward shift of GDP boundaries and steepening spatial gradients indicated an enhanced association, whereas those of Asia, Europe, the Americas, and Oceania exhibited a weakened association. This study deepens the theoretical understanding of contemporary coastal–inland economic evolution while providing theoretical insights and empirical evidence to inform global and regional development strategies.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.5281/zenodo.25441588",
+      "doi": "10.5281/zenodo.25441588",
+      "url": "https://doi.org/10.5281/zenodo.25441588",
+      "title": "Coupled Nocturnal Illuminance, Spectral Sensitivity, Age Vulnerability, and Asymptotic Melatonin Depletion",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "track": "ntl",
+      "created_date": "2026-12-20",
+      "published_date": "2026-12-20",
+      "authors": [
+        "Ejiro Inije"
+      ],
+      "abstract": "Artificial light at night does more than interrupt sleep. It directly suppresses melatonin, shifts autonomic tone, and can blunt the healthy overnight dip in blood pressure, especially in older adults and night-shift workers. In this paper, Ejiro Inije presents a coupled mathematical framework linking nocturnal illuminance (0 to 500 lux), correlated color temperature (1800 K to 6500 K) via the melanopic daylight efficacy ratio (MDER), age-dependent ocular lens filtering, and vascular sensitivity to circulating melatonin dynamics, sympathetic pressor drive, circadian strain, and systolic blood pressure drift. The work includes a complete closed-form derivation for melatonin trajectories, an analysis of asymptotic melatonin depletion under sustained light exposure, a bounded sigmoid risk index for forward forecasting, a practical case study comparing low-risk and high-risk nocturnal lighting profiles, and twenty supporting references from chronobiology and cardiovascular research.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/jstars.2026.3766251",
+      "doi": "10.1109/jstars.2026.3766251",
+      "url": "https://doi.org/10.1109/jstars.2026.3766251",
+      "title": "Structure-Guided Multimodal Nighttime-Light Proxy Reconstruction From Black Marble With SDGSAT-1 Supervision",
+      "journal": "IEEE JSTARS",
+      "track": "ntl",
+      "created_date": "2026-12-21",
+      "published_date": "2026",
+      "authors": [
+        "Fangbing Zhou",
+        "Qianqian Wu",
+        "Christian Adam",
+        "Guanchong Niu",
+        "Eduardo Unda-Sanzana"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.compenvurbsys.2026.102579",
+      "doi": "10.1016/j.compenvurbsys.2026.102579",
+      "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102579",
+      "title": "Decoding spatiotemporal heterogeneity in street-level heat exposure using multi-source urban sensing and explainable machine learning",
+      "journal": "Computers, Environment and Urban Systems (CEUS)",
+      "track": "urban_social",
+      "created_date": "2026-12-20",
+      "published_date": "2027-04",
+      "authors": [
+        "Bo Lan",
+        "Rui Qiao",
+        "Zheng Xian",
+        "Yi Sun"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.12.015",
+      "doi": "10.1016/j.isprsjprs.2026.12.015",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.015",
+      "title": "Hyperspectral data in the realm of Geospatial Foundation Models: A systematic review of spectral feature extraction and integration strategies",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-20",
+      "published_date": "2027-02",
+      "authors": [
+        "Julia Anna Leonardi",
+        "Alberto Vavassori",
+        "Valerio Marsocci",
+        "Maria Antonia Brovelli"
+      ],
+      "abstract": "Hyperspectral imagery (HSI) is a rich source of information about the state of the Earth, enabling precise assessment of environmental parameters that are difficult to capture using other sensors, such as precise soil composition, vegetation health, and greenhouse gas emissions. Its ability to capture fine-grained spectral details makes it a valuable tool for Earth observation and climate change monitoring. However, efficiently extracting and interpreting the vast amount of information contained in HSI data remains a major challenge. Recent advances in artificial intelligence for remote sensing have transformed how HSI data is processed and analysed. Geospatial Foundation Models (GFMs) have emerged as powerful frameworks capable of supporting multiple downstream applications without extensive retraining. Thus, the integration of HSI data into GFMs offers the potential for scalable, automated environmental monitoring and deeper insights into Earth’s ecosystems. This review focuses on spectral and spectral-spatial feature extraction techniques for HSI and examines the strategies available for integrating them into GFM pipelines. It identifies key challenges that limit their integration, addressing both data-level issues, such as the scarcity of benchmark HSI datasets designed for deep learning and GFM evaluation, and algorithm-level challenges, including effective strategies for incorporating HSI into GFM workflows. Following the PRISMA reporting framework, the review summarises the state of the art, highlights open research questions, and outlines future directions for achieving efficient, trustworthy, and transparent best practices for the integration of HSI data within GFM frameworks. The findings underscore the need for standardised datasets and unified modelling strategies to fully leverage the potential of HSI in large-scale geospatial analysis and transparent development of deep learning methods.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0924271626006416/pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.isprsjprs.2026.11.053",
+      "doi": "10.1016/j.isprsjprs.2026.11.053",
+      "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.053",
+      "title": "SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting",
+      "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-20",
+      "published_date": "2027-02",
+      "authors": [
+        "Jiyong Kim",
+        "Shuang Song",
+        "Rongjun Qin"
+      ],
+      "abstract": "Gaussian Splatting has been recently explored for satellite 3D reconstruction, demonstrating flexibility and efficiency in representing radiometrically diverse satellite scenes. However, the limited top viewpoint of satellite imagery results in insufficient supervision on building facades, leaving surface holes and degraded visual fidelity. Generative refinement, which leverages pretrained generative priors to iteratively refine and update the rendered images used as supervision targets, has recently been investigated to improve the visual fidelity of Gaussian-rendered images. However, since these models refine each view independently, the resulting images can generate hallucinations and break photo-consistency, leading to geometric degradation. To address these limitations, we propose SatSplatDiff, which aims to minimize geometric degradation prevalent in generative refinement. Building on photogrammetric digital surface model (DSM) initialization and 2DGS-based shadow casting established in our prior work SatSplat, we first introduce monocular depth supervision and multi-scale geometric refinement to establish a geometrically accurate and well-regularized surface representation. We then apply shadow-guided generative refinement, where calculated shadow maps guide the Gaussians to maintain consistency with the underlying geometry, improving visual fidelity while reducing geometric degradation. Extensive evaluations on the MVS3DM and DFC2019 datasets demonstrate state-of-the-art performance, reducing geometric MAE r e g by up to 13.4% and improving visual fidelity (FID-CLIP) by 28%–45% over existing baselines. Our project page is available at https://gdaosu.github.io/SatSplatDiff .",
+      "source_db": "CrossRef",
+      "topic": "3D Shape Modeling and Analysis",
+      "oa_url": "https://doi.org/10.1016/j.isprsjprs.2026.11.053",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天候选不多，夜光方面最值得读的是一项用 161 个国家夜光数据看海岸线与经济分布的全球研究：离海岸 20 km 以内只占全球陆地面积的 6.25%，却集中了近 40% 的 GDP，但这种集中正在减弱。另有一篇光污染与褪黑素、血压的数学建模预印本，以及一篇夜光代理数据重建的新论文。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "20 km 海岸带只占 6.25% 陆地，却集中近 40% 的 GDP",
+        "zh_takeaway": "研究问题是海岸距离如何对应全球经济的空间格局。作者用 161 个国家 2000–2020 年的夜光数据，结合 genetic algorithm 优化的 back propagation neural network 与 distance decay model。结果显示，离海岸 20 km 以内的区域只占全球陆地面积的 6.25%，却贡献近 40% 的 GDP；GDP 密度从海岸向内陆呈 Pareto 与 power function 两种衰减。这种关联在逐渐减弱，非洲则相反，海岸关联在增强。",
+        "plain_tech": "想看经济活动离海多远就变稀，这篇给了一套用夜光反推 GDP、再拟合衰减曲线的做法，做区域不平等研究的人可以参考。注意结论是空间关联，不等于海岸本身造成了经济差异。",
+        "places": []
+      },
+      {
+        "index": 1,
+        "title_zh": "夜间光照、年龄与褪黑素下降的数学框架（Zenodo 预印本）",
+        "zh_takeaway": "研究把夜间照度（0 到 500 lux）、色温（1800 K 到 6500 K）、年龄相关的晶状体滤光和血管对褪黑素的敏感性耦合成一个数学模型。作者推导了褪黑素轨迹的闭式解，分析持续光照下褪黑素的渐近耗竭，并给出一个风险指数，用于比较低风险与高风险的夜间照明方案。",
+        "plain_tech": "它把光污染对健康的影响写成了可计算的公式，研究夜光与健康的人可以借它的变量设定。但这是未经同行评审的理论推导，摘要里没有实测数据验证。",
+        "places": []
+      },
+      {
+        "index": 2,
+        "title_zh": "以 SDGSAT-1 为监督，重建 Black Marble 夜光代理数据",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 3,
+        "title_zh": "多源城市感知加可解释机器学习，解析街道尺度热暴露",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 4,
+        "title_zh": "高光谱数据如何接入地理空间基础模型：系统综述",
+        "zh_takeaway": "这篇按 PRISMA 框架做的系统综述，梳理了高光谱影像的光谱与光谱-空间特征提取方法，以及把它们接入 Geospatial Foundation Models 的策略。作者指出数据层面缺少适合深度学习的基准数据集，算法层面缺少统一的整合方式，并呼吁标准化数据集与统一建模策略。",
+        "plain_tech": "如果你想知道基础模型能不能直接吃高光谱数据，这篇是一张现状地图。它是综述，不提供可直接套用的新结果。",
+        "places": []
+      },
+      {
+        "index": 5,
+        "title_zh": "SatSplatDiff：让卫星影像的 3D 重建少出几何幻觉",
+        "zh_takeaway": "卫星影像只有顶视角，建筑立面缺少监督，生成式精修又会破坏多视角一致性。作者提出 SatSplatDiff，用摄影测量 DSM 初始化、单目深度监督和阴影引导的生成式精修。在 MVS3DM 与 DFC2019 数据集上，几何 MAE 最多降低 13.4%，FID-CLIP 改善 28%–45%。",
+        "plain_tech": "它解决的是卫星 3D 城市模型墙面有洞、细节失真的麻烦，做三维城市形态研究的人可留意。偏算法工程，非算法读者了解一下即可。",
+        "places": []
+      }
+    ]
+  }
+}
