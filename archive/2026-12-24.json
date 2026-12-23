@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-24",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.1016/j.worlddev.2026.107658",
+      "doi": "10.1016/j.worlddev.2026.107658",
+      "url": "https://doi.org/10.1016/j.worlddev.2026.107658",
+      "title": "Shining a light on resilience: Overcoming Hurricane Odile’s impact on electricity and local economic activity",
+      "journal": "World Development",
+      "track": "ntl",
+      "created_date": "2026-12-22",
+      "published_date": "2026-12-22",
+      "authors": [
+        "Lisa Serena Bagnoli",
+        "Lucía Delgado",
+        "Jerónimo Luza",
+        "Oscar A. Mitnik",
+        "Clara Pasman"
+      ],
+      "abstract": "Over the past decades, Latin America and the Caribbean have experienced a significant increase in natural disasters, posing threats to infrastructure and economic activity, particularly in regions with poor infrastructure. Understanding recovery patterns after disasters is essential for improving disaster response and strengthening infrastructure resilience. This paper studies recovery after Hurricane Odile, which struck Baja California Sur, Mexico, in September 2014. We use nighttime lights and propose a recovery-ratio framework to compare post-hurricane luminosity with seasonally adjusted, location-specific pre-disaster benchmarks. This approach allows us to trace the magnitude, duration, and spatial heterogeneity of recovery across affected localities. We complement the analysis with a synthetic difference-in-differences design using non-affected Mexican localities as counterfactuals. The results show a clear decline in nighttime luminosity after Hurricane Odile, followed by gradual and spatially heterogeneous recovery. Average luminosity dropped by about 16 percent after the hurricane and returned toward pre-disaster levels after approximately 7.5 months, substantially later than indicated by official electricity-restoration records. This discrepancy indicates that the hurricane had broader impacts on local economic activity and its associated electricity use. Recovery patterns also differed substantially across localities. Cabo San Lucas and San José del Cabo experienced much larger initial disruptions and slower recovery, lasting a year or longer, whereas La Paz recovered more rapidly. Our findings highlight that disaster evaluation, mitigation policies, and preventive measures against disaster impacts should be tailored to local realities.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3389/feart.2026.2026280",
+      "doi": "10.3389/feart.2026.2026280",
+      "url": "https://doi.org/10.3389/feart.2026.2026280",
+      "title": "Downscaling electricity consumption estimation using NPP-VIIRS nighttime light data",
+      "journal": "Frontiers in Earth Science",
+      "track": "ntl",
+      "created_date": "2026-12-22",
+      "published_date": "2026-12-22",
+      "authors": [
+        "Bingling Gu",
+        "Zhongchao Duan",
+        "Zeze Huang",
+        "Lin Tian",
+        "Xingli Li"
+      ],
+      "abstract": "The ongoing expansion of renewable energy bases in western China is widely expected to reshape the geography of electricity demand, yet official electricity statistics remain too coarse to anticipate where new demand emerges. This study develops a geospatial framework that estimates electricity consumption across Gansu Province, China, from calibrated National Polar-orbiting Partnership–Visible Infrared Imaging Radiometer Suite (NPP-VIIRS) nighttime light imagery and socio-economic covariates. Methodologically, it contributes a regionally calibrated ridge regression that adapts to local nighttime-light–consumption relations and, in a sample of fourteen prefecture-level units, attains a higher test R 2 than ensemble and deep-learning specifications. Analytically, it adds a centroid-divergence diagnostic that locates where measured consumption and observed surface brightness diverge. Using panel data from 14 prefecture-level units (2013–2023), the regionally calibrated ridge regression attains a test R 2 of 0.975 and a mean absolute percentage error of 12.21% (12.51% when the regional assignment is re-selected within each leave-one-city-out fold), against 21.37% for the same specification fitted province-wide. The calibrated model is then downscaled to produce a 500 m gridded consumption dataset for 2013–2030 (county-level comparison against a published gridded benchmark, R 2 = 0.70). Spatially, the nighttime light centroid remains near Lanzhou–Baiyin and moves about 10 km over 2013–2023, comparable to the movement of the consumption centroid. Over the observed period 2013–2023 the electricity consumption centroid moved 8.9 km, a displacement comparable to the year-to-year scatter of the series. Under the baseline projection it moves a further 146.6 km between 2023 and 2030, giving a cumulative displacement of 153.6 km. It is this projected trajectory, under the baseline scenario, that produces a widening separation between surface brightness and estimated consumption. The resulting gridded product provides spatially explicit evidence for distribution planning, capacity siting, and zoned energy management in renewable-rich regions.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.31497/zrzyxb.20270117",
+      "doi": "10.31497/zrzyxb.20270117",
+      "url": "https://doi.org/10.31497/zrzyxb.20270117",
+      "title": "The identification and feature analysis of inefficient industrial land",
+      "journal": "自然资源学报",
+      "track": "ntl",
+      "created_date": "2026-12-22",
+      "published_date": "2026-12-22",
+      "authors": [
+        "Run-jie LI",
+        "Zhao Xiao-feng",
+        "Bai-yuan WANG",
+        "Hao CONG",
+        "Ji-you WEI"
+      ],
+      "abstract": "Identifying inefficient industrial land (IIL) is essential for revitalizing urban land stocks, yet conventional parcel-level evaluations involve subjective indicator selection and weighting and struggle to capture nonlinear relationships. This study develops an explainable machine-learning framework integrating Boruta feature selection, Light Gradient Boosting Machine (LightGBM) classification, and SHAP interpretation. Officially recognized inefficient parcels in Xinwu district, Wuxi, served as training labels. Industrial land survey records were combined with point-of-interest (POI), nighttime light (NTL), and accessibility data. Model hyperparameters were optimized using Optuna, and performance was evaluated through five-fold cross-validation. Robustness was examined under varying random seeds and subsampling ratios, while SHAP quantified feature contributions and nonlinear associations. Results show that the LightGBM model achieves an AUC of 0.903 and a F1-score of 0.709. Stability tests indicate relatively consistent identification results under the examined training perturbations, while the conventional weighted-indicator method exhibits increasing sensitivity to larger weight perturbations. In 2023, the model identifies 5001.58 hm2 of inefficient industrial land in Wuxi, accounting for 11.47% of the city's industrial land area. The identified parcels are relatively scarce in central districts, concentrated in peri-urban areas, and larger in total area in peripheral county-level cities. SHAP results reveal that NTL, POI-based neighborhood characteristics, and transportation accessibility contribute most to model predictions. Functional mix and development intensity exhibit nonlinear associations with inefficient land identification, with both low and high values of some variables associated with higher predicted inefficiency. These findings suggest that inefficient industrial land identification reflects multiple spatial and utilization characteristics rather than a single performance indicator. The proposed framework provides an interpretable approach to identifying candidate parcels and supporting targeted verification and redevelopment decision-making.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.ecolind.2026.116077",
+      "doi": "10.1016/j.ecolind.2026.116077",
+      "url": "https://doi.org/10.1016/j.ecolind.2026.116077",
+      "title": "A human-activity and salinization-response ecological indicator (HARSEI) for assessing eco-environmental quality in the altai mountains",
+      "journal": "Ecological Indicators",
+      "track": "ntl",
+      "created_date": "2026-12-22",
+      "published_date": "2026-12-22",
+      "authors": [
+        "L Zhi Wei",
+        "Mingchang Wang",
+        "Yongshun Han",
+        "Youli Ma",
+        "Zier Li"
+      ],
+      "abstract": "Arid mountain-oasis transition zones are vulnerable to salinization and human pressure, which are incompletely represented by conventional remote-sensing ecological indices. We developed a Human Activity and Salinization-Responsive Ecological Index (HARSEI) for the Altai Mountains by integrating an Altai Weighted Remote Sensing Ecological Index (AWRSEI), representing ecological state, with a Human Activity Index (HAI), representing anthropogenic pressure. AWRSEI combines vegetation, wetness, dryness, land-surface temperature, and the salinization remote-sensing index using pooled principal component analysis. HAI averages normalized population density, harmonized night-time lights, and land-use disturbance. Annual data for 2000–2024 were normalized using fixed reference ranges. The salinization remote-sensing index was positively associated with measured soil salinity in the Manas River Basin ( n = 92; Spearman's rho = 0.502), while HARSEI decreased across global soil-salinity classes from the International Soil Reference and Information Centre (ISRIC). Mean HARSEI increased from 0.689 in 2000 to 0.711 in 2024. The full-period Theil-Sen slope was 0.000617 yr-1 (Mann-Kendall p = 0.0471); slopes remained positive across alternative windows, but significance did not, indicating a weak, window-sensitive increase. Significant improvement and degradation occurred in 19.42% and 2.58% of valid pixels, respectively. After excluding index components from the driver set, precipitation, actual evapotranspiration, soil moisture, and snow water equivalent were among the strongest correlates of spatial differentiation. HARSEI provides a transferable integrated framework for ecological monitoring, salinization-risk identification and transboundary mountain ecological-barrier management in arid cold regions.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.wasman.2026.116073",
+      "doi": "10.1016/j.wasman.2026.116073",
+      "url": "https://doi.org/10.1016/j.wasman.2026.116073",
+      "title": "UAV-based mapping and spatial context diagnosis of informal solid waste in peri-urban areas",
+      "journal": "Waste management (New York, N.Y.)",
+      "track": "ntl",
+      "created_date": "2026 Dec 22",
+      "published_date": "2026 Dec 22",
+      "authors": [
+        "Hao X",
+        "Wang L",
+        "Wang H"
+      ],
+      "abstract": "",
+      "source_db": "PubMed",
+      "topic": "Remote-Sensing Image Classification",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1177/23998083261518952",
+      "doi": "10.1177/23998083261518952",
+      "url": "https://doi.org/10.1177/23998083261518952",
+      "title": "Which amenities matter, and where? Residence-centered amenity density and neighborhood satisfaction in Shanghai",
+      "journal": "Environment and Planning B: Urban Analytics and City Science (EPB)",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-23",
+      "authors": [
+        "Chi Zhang",
+        "Zhuoni Zhang"
+      ],
+      "abstract": "Compact urban development can improve access to everyday services and support urban vitality, but concentrated urban activities may also generate localized disamenities that undermine residential livability. The balance of these benefits and costs may depend on how urban amenities with various functions are spatially arranged around residents’ homes. This study adopts a residence-centered gradient perspective to examine the association between urban amenity density and neighborhood satisfaction. Using geocoded survey data from Shanghai linked to amenity point-of-interest data, we find that overall amenity density is significantly positively associated with neighborhood satisfaction only in the outer distance band (1000–1500 m ring), while associations in the immediate residential surroundings (500 m buffer) and intermediate distance band (500–1000 m ring) are weak and statistically non-significant. Function-specific results reveal contrasting patterns in the immediate surroundings, with negative associations for food, leisure, and entertainment amenities but positive associations for culture, sports, and recreation amenities, suggesting a possible trade-off between accessibility benefits and localized disamenities close to home. We also find educational heterogeneity, with these function- and distance-specific associations more pronounced among residents with a university degree or above. The findings highlight the importance of spatially differentiated planning of urban functions around residential areas, together with local governance to mitigate disamenities where amenity concentration is high.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103277",
+      "doi": "10.1016/j.uclim.2026.103277",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103277",
+      "title": "Environmental and socioeconomic predictors of respiratory hospital admissions: An explainable machine learning approach",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-22",
+      "published_date": "2027-02",
+      "authors": [
+        "Gabriel Yoshikazu Oukawa",
+        "Eva Maria Mollinedo",
+        "Patricia Krecl",
+        "Caradee Y. Wright",
+        "Admir Créso Targino"
+      ],
+      "abstract": "Respiratory diseases are a leading cause of morbidity and mortality worldwide, with air pollution and weather extremes as major risk factors. Yet evidence from the Global South remains scarce. We developed a data-driven, explainable approach to predict hospital admissions for lower respiratory infections (LRIs), chronic respiratory diseases (CRDs) and other respiratory conditions. We integrated a 15-yr dataset (2003–2017) of hospitalization records with in situ air quality and weather measurements and environmental and socioeconomic data in two Brazilian cities (Curitiba and Araucária). Random forest models predicted admissions across time and space for each disease category and age group, and SHapley Additive exPlanations (SHAP) quantified the contribution of each predictor. Temporal models performed well for LRIs in children (coefficient of determination, R 2 = 0.67) and CRDs in the elderly (R 2 = 0.69). Minimum air temperature and the time of year were most influential for LRIs, with smaller contributions from particulate matter (PM 10 ) and surface ozone, whereas CRD predictions mostly followed the decline in admissions over 2003–2017, with smaller contributions from carbon monoxide, nitrogen oxides and PM 10 . Weather and air pollution alone explained about half of the variability in LRI admissions of children (R 2 = 0.52). In the spatial models (R 2 up to 0.77), road density, per capita income, self-reported skin color/race and local climate zones were key predictors, indicating unequal admission rates across population groups. This approach offers a scalable foundation for evaluating climate-related health impacts and underscores the need for accessible healthcare and early prevention.",
+      "source_db": "CrossRef",
+      "topic": "Air Quality and Health Impacts",
+      "oa_url": "https://doi.org/10.1016/j.uclim.2026.103277",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.107591",
+      "doi": "10.1016/j.cities.2026.107591",
+      "url": "https://doi.org/10.1016/j.cities.2026.107591",
+      "title": "Unravelling the complexity of access to services in enclave-structured cities",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-21",
+      "published_date": "2027-02",
+      "authors": [
+        "Martijn Hendrikx"
+      ],
+      "abstract": "Enclave urbanism across the Global South has generated academic and policy interest, particularly regarding the unequal provision of urban services. It was anticipated that, under global processes of privatisation, the emergence of gated communities would transform access to services along the generic spatial features of enclave urbanism, automatically leading to the exclusion of informal settlement residents. Yet recent debates question a generic spatial perspective of exclusion, as it offers an insufficient explanation of the complexities in access to services. This paper argues that understanding how exclusion works requires unravelling the complexity of access by examining its production through the processes of service provision, operation, and usage. Drawing on multidisciplinary scholarship on service access, the paper develops a taxonomy of exclusion distinguishing spatial, monetary, administrative, social, temporal, and affective types. It also conceptualises access to services as structured in local social practices of provision, operation, and usage involving actors, rules, and resources, providing a practice-theoretical framework for analysing how exclusionary mechanisms emerge. In doing so, the paper contributes to international scholarship on enclave urbanism and service access by providing a framework for identifying and analysing context-specific exclusionary mechanisms and comparing their configurations across urban contexts in the Global South.",
+      "source_db": "CrossRef",
+      "topic": "Urban Planning and Governance",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.107591",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103284",
+      "doi": "10.1016/j.uclim.2026.103284",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103284",
+      "title": "Urban heat resilience index and its association with acute heat-related illnesses in Taiwan",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2027-02",
+      "authors": [
+        "Bo-Yu Hsiao",
+        "Yao-Yuan Wang",
+        "Hsiao-Yu Yang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Climate Change and Health Impacts",
+      "oa_url": "https://doi.org/10.1016/j.uclim.2026.103284",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104295",
+      "doi": "10.1016/j.apgeog.2026.104295",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104295",
+      "title": "How developer heterogeneity shapes the urban land use of Tauranga, New Zealand",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2027-02",
+      "authors": [
+        "Wenyi Li",
+        "Xinyu Fu",
+        "Iain White",
+        "Irfan Ahmad Rana",
+        "Jiping Cao"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.landusepol.2026.108474",
+      "doi": "10.1016/j.landusepol.2026.108474",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108474",
+      "title": "Human well-being disparities under security–openness regimes: Nonlinear associations with land use function transitions in China’s border regions",
+      "journal": "Land Use Policy",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2027-03",
+      "authors": [
+        "Guanhai Gu",
+        "Hualou Long"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1109/tgrs.2026.3766448",
+      "doi": "10.1109/tgrs.2026.3766448",
+      "url": "https://doi.org/10.1109/tgrs.2026.3766448",
+      "title": "HUGS-Urban: Human-ground-space Collaborative Graph Learning for Fine-grained Urban Land-use Mapping",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-21",
+      "published_date": "2026",
+      "authors": [
+        "Longli Ran",
+        "Qiqi Zhu",
+        "Yang Lei",
+        "Dongyang Li",
+        "Xun Liang"
+      ],
+      "abstract": "Fine-grained urban land-use mapping increasingly relies on integrating high spatial resolution (HSR) remote sensing imagery with multi-source geospatial data, yet existing urban land-use mapping lacks a unified representation of functional semantics and physical morphology. This study proposes HUGS-Urban, a human-ground-space collaborative sensing framework for urban land-use mapping by integrating HSR images with geospatial big data. Specifically, a multi-level spatial transformation (MST) module is designed to alleviate geometric and scale inconsistencies of irregular parcels by generating multi-view and multi-scale sub-views via seed point-based rotated cropping while preserving geometric consistency and global context. We further construct multi-source geographic element community at the street view sampling point level, where point of interest (POI) and street view imagery (SVI) are organized into a multimodal graph to characterize local topology, functional semantics, and visual morphology within land-use parcels. A heterogeneous graph attention network is then employed to model cross-modal interactions, while a fully sparse topic model is introduced to align heterogeneous representations across modalities. Experiments conducted on Shenzhen and Wuhan achieve overall accuracies of 83% and 80%, respectively, outperforming existing methods by 5-10%. Further analyses reveal a functional-structural complementarity mechanism in multimodal urban data, where POIs provide functional semantics and SVIs capture fine-grained morphological structures. By explicitly modeling cross-modal interactions and aligning heterogeneous representations, our approach significantly enhances class separability and improves robustness under heterogeneous and incomplete data conditions, thereby establishing a transferable paradigm for multimodal urban land-use modeling.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/mgrs.2026.3760365",
+      "doi": "10.1109/mgrs.2026.3760365",
+      "url": "https://doi.org/10.1109/mgrs.2026.3760365",
+      "title": "A Comprehensive Review of Deep Learning for Flood Mapping: From convolutional networks to geospatial foundation models with explainability and uncertainty",
+      "journal": "IEEE Geoscience and Remote Sensing Magazine",
+      "track": "top_rs",
+      "created_date": "2026-12-21",
+      "published_date": "2026",
+      "authors": [
+        "Soufiane Hamida",
+        "Wassima Moutaouakil",
+        "Abderahman Kriouile",
+        "Abdellah Ouaguid",
+        "Oussama El Gannour"
+      ],
+      "abstract": "Floods do more damage, more often, than any other natural hazard, and their human and economic toll is set to grow as the climate warms. Mapping them accurately and quickly is therefore an operational requirement of disaster risk management, not a research luxury. Deep learning (DL) has reshaped flood information extraction from remote sensing (RS), yet no existing synthesis traces the field from classical convolutional networks to the geospatial foundation models (GFMs) now emerging. This review provides that synthesis. We analyze 154 peerreviewed studies (2018–March 2026) selected through a PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) protocol over Scopus and IEEE Xplore. The corpus divides into convolutional neural networks (61.7%), hybrid models (22.7%), U-Net variants (5.2%), vision transformers (ViTs) (4.5%), and GFMs (0.6%), which address flood inundation mapping (FIM) (74.0%), susceptibility mapping (18.2%), and hazard estimation (4.5%). Five contributions go beyond this taxonomy: a first taxonomy of explainable artificial intelligence (AI) methods [Shapley additive explanations (SHAP), Grad-CAM, Local Interpretable Model-agnostic Explanations (LIME), and Integrated Gradients] across all three mapping tasks; a critical assessment of GFMs (TerraMind, Prithvi, Sat-MAE, ScaleMAE) for flood mapping, anchored in the first published benchmark against convolutional neural network (CNN) and ViT baselines; a tiered account of synthetic aperture radar (SAR)–optical fusion (early, feature-level, late, and attention-based); a quantification of geographic bias, with mitigation options (54% of the studies with an identifiable study area lie in East, South, and Southeast Asia); and an uncertainty quantification (UQ) agenda built on Monte Carlo Dropout (MC Dropout), deep ensembles, and conformal prediction. DL flood models perform strongly on benchmarks, but interpretability, geographic generalizability, and operational uncertainty management have not kept pace. The phased research agenda with which we close targets exactly that gap.",
+      "source_db": "CrossRef",
+      "topic": "Flood Risk Assessment and Management",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天夜光研究里有两篇可以直接对照读：墨西哥 Odile 飓风后，夜光约 7.5 个月才回到灾前水平，比官方复电记录慢；甘肃则用 VIIRS 夜光把用电量降尺度到 500 m 网格。城市侧还有无锡低效工业用地识别，以及上海家周围设施密度与邻里满意度的距离差异。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "飓风 Odile 后夜光约 7.5 个月才恢复，比官方复电记录慢得多",
+        "zh_takeaway": "研究问题是 2014 年九月袭击墨西哥 Baja California Sur 的飓风 Odile 之后，本地经济活动何时恢复。作者用夜间灯光构建 recovery-ratio 框架，对比季节调整后的灾前基准，并辅以 synthetic difference-in-differences。平均灯光亮度下降约 16 percent，约 7.5 months 后回到灾前水平，明显晚于官方电力恢复记录。Cabo San Lucas 和 San José del Cabo 受冲击更大、恢复更慢，La Paz 恢复较快。",
+        "plain_tech": "官方说“电已经通了”不等于经济已经缓过来，夜光能补上这一层。做灾后恢复研究的人可以直接借这个“对照灾前季节基准”的比值做法，不过它只反映亮度，不直接等同于收入。",
+        "places": [
+          {
+            "name": "拉巴斯",
+            "evidence": "La Paz",
+            "lat": 24.14,
+            "lon": -110.31,
+            "scope": "point"
+          },
+          {
+            "name": "圣何塞德尔卡沃",
+            "evidence": "San José del Cabo",
+            "lat": 23.06,
+            "lon": -109.7,
+            "scope": "point"
+          },
+          {
+            "name": "卡波圣卢卡斯",
+            "evidence": "Cabo San Lucas",
+            "lat": 22.89,
+            "lon": -109.91,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "用 VIIRS 夜光把甘肃用电量降尺度到 500 m 网格",
+        "zh_takeaway": "研究问题是官方用电统计太粗，难以判断新增需求出现在哪里。作者用校准后的 NPP-VIIRS 夜光和社会经济变量，在甘肃 14 个地级单元的 2013–2023 年面板上拟合分区域校准的 ridge regression，test R 2 为 0.975，MAPE 为 12.21%，全省统一拟合为 21.37%。降尺度得到 500 m 网格用电数据，与已发表网格产品在县级比较的 R 2 = 0.70。基线情景下用电重心 2023 到 2030 年再移动 146.6 km，与夜光重心逐渐分离。",
+        "plain_tech": "用电统计只到市级时，这类“夜光加回归再降尺度”的做法可以补出更细的空间分布。样本只有 14 个单元，结论更适合当作思路参考，别直接套到别处。",
+        "places": [
+          {
+            "name": "甘肃",
+            "evidence": "Gansu Province",
+            "lat": 36.06,
+            "lon": 103.83,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "用 LightGBM 加 SHAP 识别无锡低效工业用地，夜光贡献最大",
+        "zh_takeaway": "研究问题是如何减少低效工业用地识别中主观选指标、定权重的问题。作者结合工业用地调查、POI、NTL 和可达性数据，用 Boruta、LightGBM 和 SHAP 构建框架，以无锡新吴区官方认定的低效地块为标签，AUC 为 0.903，F1-score 为 0.709。2023 年识别出 5001.58 hm2 低效工业用地，占全市工业用地的 11.47%，多集中在近郊。SHAP 显示 NTL、POI 邻域特征和交通可达性贡献最大。",
+        "plain_tech": "这给土地部门提供了一份“值得先去核查的候选地块”清单，而不是直接下结论。标签只来自一个区，推广到别的城市前需要重新验证。",
+        "places": [
+          {
+            "name": "无锡",
+            "evidence": "Wuxi",
+            "lat": 31.49,
+            "lon": 120.31,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title_zh": "阿尔泰山生态指数纳入盐渍化与人类活动，二十余年仅微弱上升",
+        "zh_takeaway": "研究问题是常规遥感生态指数难以反映干旱山地绿洲过渡带的盐渍化和人类压力。作者构建 HARSEI，把盐渍化指数纳入生态状态，并用人口密度、harmonized night-time lights 和土地利用扰动合成 Human Activity Index。2000 到 2024 年平均 HARSEI 从 0.689 升至 0.711，Mann-Kendall p = 0.0471，但换时间窗口后不再显著，作者称之为微弱且对窗口敏感的上升。",
+        "plain_tech": "夜光在这里只是人类活动指数的三个分项之一，用法是把它和人口、土地利用平均。想做综合生态评价的人可参考这种组合，但要注意结论对时间窗口很敏感。",
+        "places": [
+          {
+            "name": "阿尔泰山",
+            "evidence": "Altai Mountains",
+            "lat": 47.5,
+            "lon": 88.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title_zh": "无人机识别城郊非正规固体废物堆放并诊断空间背景",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 5,
+        "title_zh": "上海居民家周围设施密度：近处不加分，远一点才提高满意度",
+        "zh_takeaway": "研究问题是住所周围不同距离的设施密度如何关联邻里满意度。作者把上海的地理编码调查数据与 POI 数据关联，按 500 m、500–1000 m、1000–1500 m 环带分析。总体设施密度只在最外 1000–1500 m 环带与满意度显著正相关，近处食品、休闲、娱乐设施为负相关，文化、体育、休闲设施为正相关。这些关联在大学及以上学历居民中更明显。",
+        "plain_tech": "“设施越多越好”并不成立，离家多远才算数要分开看。做邻里研究的人可以借用这种按距离环带拆分的做法，不过结果是相关关系，不是因果。",
+        "places": [
+          {
+            "name": "上海",
+            "evidence": "Shanghai",
+            "lat": 31.23,
+            "lon": 121.47,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title_zh": "巴西两城呼吸道住院：天气污染只解释约一半，收入与种族也重要",
+        "zh_takeaway": "研究问题是全球南方呼吸系统疾病住院的环境与社会经济预测因素。作者整合 Curitiba 和 Araucária 2003–2017 年住院记录、空气质量、天气和社会经济数据，用 random forest 加 SHAP 建模。儿童 LRIs 的时间模型 R 2 = 0.67，天气与空气污染单独解释儿童 LRIs 变异约一半（R 2 = 0.52）。空间模型 R 2 最高 0.77，道路密度、人均收入、自报肤色/种族和 local climate zones 是关键预测因子。",
+        "plain_tech": "想把环境暴露和健康不平等放在一起看的人，可以借这种“先预测、再用 SHAP 拆贡献”的流程。它给出的是预测贡献，不能当成因果证据。",
+        "places": [
+          {
+            "name": "库里蒂巴",
+            "evidence": "Curitiba",
+            "lat": -25.43,
+            "lon": -49.27,
+            "scope": "point"
+          },
+          {
+            "name": "阿劳卡里亚",
+            "evidence": "Araucária",
+            "lat": -25.59,
+            "lon": -49.4,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title_zh": "飞地城市的服务可及性：六类排斥与提供、运营、使用三环节",
+        "zh_takeaway": "研究问题是飞地型城市里，封闭社区兴起是否必然把非正规居民排除在服务之外。作者认为仅看空间特征解释不了排斥，提出区分 spatial、monetary、administrative、social、temporal 和 affective 的排斥分类。并提出以服务提供、运营和使用的社会实践为框架分析排斥如何产生。这是概念性论文，摘要中未给出实证数字。",
+        "plain_tech": "它提醒做可及性研究的人，距离近不等于用得上，费用、手续和时间也会挡住人。这是一个分析框架，不是可直接套用的指标。",
+        "places": []
+      },
+      {
+        "index": 8,
+        "title_zh": "台湾城市热韧性指数与急性热相关疾病的关联",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 9,
+        "title_zh": "开发商差异如何塑造新西兰 Tauranga 的城市土地利用",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "陶朗加",
+            "evidence": "Tauranga",
+            "lat": -37.69,
+            "lon": 176.17,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title_zh": "中国边境地区安全与开放体制下，土地利用功能转变与居民福祉差异",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 11,
+        "title_zh": "POI 加街景图建异质图，深圳武汉精细城市用地分类提升 5-10%",
+        "zh_takeaway": "研究问题是怎样统一表达城市地块的功能语义和物理形态。作者提出 HUGS-Urban，把高分辨率影像、POI 和 street view imagery 组织成多模态图，用 heterogeneous graph attention network 建模跨模态关系。深圳和武汉的 overall accuracy 分别为 83% 和 80%，比现有方法高 5-10%。分析显示 POI 提供功能语义，街景提供形态细节。",
+        "plain_tech": "做城市功能区或土地利用分类的人可以看它怎么把 POI 和街景拼在一起。数据缺失时是否稳健，作者称有改善，但只在两座城市验证过。",
+        "places": [
+          {
+            "name": "深圳",
+            "evidence": "Shenzhen",
+            "lat": 22.54,
+            "lon": 114.06,
+            "scope": "point"
+          },
+          {
+            "name": "武汉",
+            "evidence": "Wuhan",
+            "lat": 30.59,
+            "lon": 114.31,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "title_zh": "深度学习洪水制图综述：154 篇研究，可解释性和地域偏差是短板",
+        "zh_takeaway": "研究问题是从卷积网络到 geospatial foundation models，深度学习洪水制图走到了哪一步。作者按 PRISMA 流程分析 154 项研究，其中 CNN 占 61.7%，GFMs 仅 0.6%；有明确研究区的研究中，54% 位于东亚、南亚和东南亚。结论是模型在基准上表现强，但可解释性、地理泛化和不确定性管理没有跟上。",
+        "plain_tech": "想用现成洪水模型的人，可以从中看出哪些方法已经成熟、哪些地区缺少验证。它是综述，不提供新的模型。",
+        "places": []
+      }
+    ]
+  }
+}
