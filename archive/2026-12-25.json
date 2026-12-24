@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-25",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.3390/rs0004704386",
+      "doi": "10.3390/rs0004704386",
+      "url": "https://doi.org/10.3390/rs0004704386",
+      "title": "Characterizing the Spatial Structure of Nighttime Lighting Color Temperature from SDGSAT-1 Imagery: A Case Study of the Guangdong–Hong Kong–Macao Greater Bay Area",
+      "journal": "Remote Sensing",
+      "track": "ntl",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-23",
+      "authors": [
+        "Xuan Zhang",
+        "Ying Liu",
+        "Minduan Xu",
+        "Zhipan Wang",
+        "Qingling Zhang"
+      ],
+      "abstract": "Artificial light at night (ALAN) poses significant risks to ecosystems and human health. Correlated color temperature (CCT), a key parameter of illumination, remains underexplored in light pollution research, limiting current understanding of the spectral structure of urban nighttime light (NTL) and its potential implications. In response, this study used SDGSAT-1 NTL imagery to classify lighting into low-, medium-, and high-CCT classes and applied it to the Guangdong–Hong Kong–Macao Greater Bay Area (GBA) to further assess spatial differentiation, environmental differences, and potential population exposure. The classification achieved an overall accuracy (OA) of 0.90 and a Kappa coefficient of 0.83 on the test set. Lighting CCT exhibited spatial heterogeneity in the GBA. Medium-CCT lighting dominated, accounting for 69.49% of the illuminated area and showing a spatially continuous distribution, while low- and high-CCT lighting exhibited localized clustering. From built-up areas toward natural ecosystems, NTL coverage and the proportion of high-CCT lighting decreased, while the proportion of low-CCT lighting increased. Population analysis further revealed differences between the spatial coverage of lighting CCT classes and population distribution. Despite its limited spatial coverage, high-CCT lighting was associated with the highest population density. These findings provide a spatially explicit characterization of urban nighttime lighting from a spectral perspective, demonstrating the value of CCT information for understanding environmental heterogeneity and potential population exposure. The study offers complementary evidence for light pollution assessment and differentiated urban lighting practices.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3390/atmos0004716413",
+      "doi": "10.3390/atmos0004716413",
+      "url": "https://doi.org/10.3390/atmos0004716413",
+      "title": "Day–Night Differences in Winter Land Surface Temperature in a Valley City: Nonlinear Associations and Spatial Heterogeneity in Lanzhou, China",
+      "journal": "Atmosphere",
+      "track": "ntl",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-23",
+      "authors": [
+        "Wenting Xie",
+        "Zihan Wang",
+        "Shiliang Wang",
+        "Chenglin Wang",
+        "Yunqin Xia"
+      ],
+      "abstract": "Winter land surface temperature (LST) in valley cities differs between daytime and nighttime under terrain and urban-form constraints. However, studies that jointly examine nonlinear associations, pairwise interactions, and spatial heterogeneity of winter daytime and nighttime LST at the street-block scale in valley cities remain limited. This study analyzed 430 street blocks in the main built-up area of Lanzhou, China, using winter daytime LST (LSTd) and nighttime LST (LSTn) averaged from 1-km monthly MODIS-derived data for December 2022–February 2023 as dependent variables and 18 natural, human, transportation, and morphological indicators as predictors. Generalized additive models (GAMs), XGBoost with SHAP interpretation, and multiscale geographically weighted regression (MGWR) were combined. Coordinate-based spatial 10-fold cross-validation yielded out-of-fold R2 values of 0.08 for daytime and 0.77 for nighttime XGBoost models, indicating limited daytime spatial predictive performance. Higher LST values were distributed along the valley during the day and concentrated in the urban core at night. Distance to the city center ranked first in daytime model contributions (mean absolute SHAP value: 0.231 °C), whereas nighttime light ranked first at night (0.758 °C). For building density, the univariate GAM curves declined during the day and rose at night over an intermediate density range. MGWR coefficients for nighttime light included both signs during the day but were positive across all blocks at night. These findings describe winter LST differences in terms of feature contributions, nonlinear associations, and spatial scales, providing evidence for surface thermal assessments differentiated by time of day and location.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.5194/isprs-archives-l-m-2-2026-179-2026",
+      "doi": "10.5194/isprs-archives-l-m-2-2026-179-2026",
+      "url": "https://doi.org/10.5194/isprs-archives-l-m-2-2026-179-2026",
+      "title": "Coupling Human Activity Indicators with an Improved RSEI and Circuit Theory for Hierarchical Ecological Security Network Identification",
+      "journal": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+      "track": "ntl",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-23",
+      "authors": [
+        "Qinglie Yuan"
+      ],
+      "abstract": "Ecological security in rapidly urbanising districts depends on both the quality of the remaining ecosystems and the connectivity between them, yet the two are usually assessed separately. This paper couples a remote sensing ecological index (RSEI) that is extended with a human activity term to a minimum cumulative resistance model and a hierarchy of corridors, and applies the coupled framework to Tongliang District, Chongqing, China. Five indicators, greenness, wetness, dryness, heat and nighttime light, are normalised and reduced by principal component analysis; the first component explains 53.01 per cent of the variance and the first two together 79.26 per cent, with greenness carrying the highest positive loading. The resulting index is graded into five levels and shows a clear gradient, high in the south-eastern forested mountains and low in the central-western built-up plain. Thirty-one ecological sources, eleven key nodes, and forty-one corridors with a total length of 527.86 km are extracted from the resistance surface and classified into three levels by an importance index. Global Moran's I reaches 0.1789 (p < 0.01), and the local clusters coincide with the network elements: high-high clusters overlay the forest sources while low-low clusters overlay the built-up core. The framework therefore converts a pixel-level quality index into a spatial plan that can be carried into territorial spatial planning.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3760/cma.j.cn112338-20260521-00376",
+      "doi": "10.3760/cma.j.cn112338-20260521-00376",
+      "url": "https://doi.org/10.3760/cma.j.cn112338-20260521-00376",
+      "title": "[Association of daytime light exposure and nighttime light exposure with new-onset myopia]",
+      "journal": "Zhonghua liu xing bing xue za zhi = Zhonghua liuxingbingxue zazhi",
+      "track": "ntl",
+      "created_date": "2026 Dec 10",
+      "published_date": "2026 Dec 10",
+      "authors": [
+        "Xu YX",
+        "Zhou Y",
+        "Hu HL",
+        "Sun Y"
+      ],
+      "abstract": "",
+      "source_db": "PubMed",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115743",
+      "doi": "10.1016/j.buildenv.2026.115743",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115743",
+      "title": "Dense sensor networks for assessing evening heat and adaptation priorities in zurich",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12",
+      "authors": [
+        "Sachit Mahajan"
+      ],
+      "abstract": "The nightly minimum shows how cool a place became overnight but gives little indication of how long it stayed warm after sunset. That distinction matters for buildings that rely on cooler outdoor air for night ventilation. Using measurements from 93 stations over six summers in Zurich, this study compared temperature differences at dusk and at the nightly minimum. On 183 calm, clear nights, differences between sites peaked around sunset and were larger on warmer nights. After adjustment for daytime radiation and night-time clearness, the correlation with warmth was 0.35 at dusk and for nightly minima on those nights. Across the full set of nights with dusk measurements, the adjusted increase in dusk spread was small, at per standard deviation of warmth. On hot evenings, the median time after sunset to reach outdoor temperatures below was at least 6.25 hours in the most built-up quartile of stations and 2.5 hours in the least built-up quartile. The built-up sites cooled slightly faster over the first three hours, but began the evening warmer. Dusk and nightly-minimum maps identified many of the same areas for adaptation. The station records showed when cooler outdoor air became available after sunset.",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "oa_url": "https://doi.org/10.1016/j.buildenv.2026.115743",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.scs.2026.108247",
+      "doi": "10.1016/j.scs.2026.108247",
+      "url": "https://doi.org/10.1016/j.scs.2026.108247",
+      "title": "Can urban heat models travel? Climate-aware transfer and conformal uncertainty across 21 cities",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12",
+      "authors": [
+        "Emmanuel Yeboah",
+        "Jiajun Qiao",
+        "Qiankun Zhu",
+        "Isaac Sarfo",
+        "Augustine O.K.N. Mensah"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.scs.2026.108226",
+      "doi": "10.1016/j.scs.2026.108226",
+      "url": "https://doi.org/10.1016/j.scs.2026.108226",
+      "title": "Spatial concentrations of urban development and surface urban heat islands in the Yangtze River Delta: Lagged and nonlinear associations",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12",
+      "authors": [
+        "Tianle Xu",
+        "Tianji Wu",
+        "Fengyun Sun",
+        "Yue Che"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.rse.2026.115836",
+      "doi": "10.1016/j.rse.2026.115836",
+      "url": "https://doi.org/10.1016/j.rse.2026.115836",
+      "title": "Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-22",
+      "published_date": "2027-03",
+      "authors": [
+        "Venkatesh Kolluru",
+        "Rajat Shinde",
+        "Abdelhak Marouane",
+        "Caden Helbling",
+        "Deepak Shah"
+      ],
+      "abstract": "Geospatial foundation models (GeoFMs) perform well on flood benchmarks, but their reliability on unseen events and the operational challenges of deploying them remain poorly characterized. We deployed Prithvi-EO-2.0, fine-tuned on Sen1Floods11, across 19 geographically and temporally held-out flood events (2017-2025) spanning six continents, eight K\\\"oppen climate zones, and six flood mechanisms. Predictions were validated against Copernicus GFM (n=19), OPERA DSWx-HLS (n=12), Copernicus EMS rapid mapping (n=9), and the HLS Fmask water layer (n=19), and compared with spectral-index and randomly initialized U-Net baselines. The model achieved a mean GFM F1 of 0.58 (range 0.12 to 0.88) and IoU of 0.44, with F1>0.7 for 6 of 19 events. GFM validation yielded high recall (0.89) but low precision (0.46), whereas DSWx yielded higher precision (0.76) but lower recall (0.64), reflecting definitional differences between reference products. Agreement was highest in cropland, grassland, and wetland, and near zero in tree cover and built-up areas, where high recall indicated commission rather than omission. Climate zone, flood mechanism, and flood size explained no event-level performance beyond chance (all $\\omega^2 \\leq 0$). Red teaming identified 23 failure modes across four pipeline stages, with preprocessing accounting for 42% of interruptions. With one fixed checkpoint and threshold, Prithvi-EO-2.0 achieved a higher mean F1 than the spectral-index and U-Net baselines against EMS and DSWx-HLS. The indices exceeded it only with thresholds chosen separately for each reference. Against GFM, no spectral index matched its recall, and the model retained more of its benchmark accuracy on held-out events than any U-Net. These results establish land-cover-dependent detection boundaries and quantify the engineering requirements for operational GeoFM deployment in flood mapping.",
+      "source_db": "CrossRef",
+      "topic": "Flood Risk Assessment and Management",
+      "oa_url": "https://arxiv.org/pdf/2606.07780",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/17538947.2026.2781089",
+      "doi": "10.1080/17538947.2026.2781089",
+      "url": "https://doi.org/10.1080/17538947.2026.2781089",
+      "title": "Inverting geometric parameters of underground tunnels with InSAR displacements",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-23",
+      "authors": [
+        "Zefa Yang",
+        "Long Zhang",
+        "Jingze Li",
+        "Zhiwei Li",
+        "Jiaqi Zheng"
+      ],
+      "abstract": "Detecting unknown underground tunnels is important to national safety. However, conventional ground-based geophysical and electromagnetic surveys are costly, time-consuming, and have limited applicability. This study presents a remote-sensing approach for estimating underground tunnel geometry using interferometric synthetic aperture radar (InSAR). A stochastic medium approach for modeling tunneling-induced displacements was developed to describe vertical and horizontal surface movements and improve sensitivity to tunnel geometric parameters. Displacement components were projected onto radar line-of-sight, establishing the functional relationship between the InSAR observations and tunnel planar position, depth, and radius. The geometric parameters were estimated using prior-constrained joint inversion of adjacent transverse sections. The method was evaluated using numerical simulations and case studies from London, UK, and St. Petersburg, Russia. In the simulation, mean absolute relative errors (MAREs) of planar coordinates, depth, and radius were 1.40%, 8.98%, and 3.09%, respectively. In London, planar component MAREs were approximately 1.05–5.92%; those for depth and radius were 5.22% and 3.00%, respectively. The corresponding values for St. Petersburg were 0.58–4.11%, 9.53%, and 2.25%. These results demonstrate the feasibility of estimating underground tunnel geometries using InSAR observations. The proposed method complements ground-based surveys, enabling spatially extensive geometric characterization for detectable tunneling-related surface displacements with suitable prior information.",
+      "source_db": "CrossRef",
+      "topic": "Synthetic Aperture Radar (SAR) Applications and Techniques",
+      "oa_url": "https://doi.org/10.1080/17538947.2026.2781089",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/15481603.2026.2779945",
+      "doi": "10.1080/15481603.2026.2779945",
+      "url": "https://doi.org/10.1080/15481603.2026.2779945",
+      "title": "Water and radiation constraints shape wetland aboveground biomass responses to warming in Northeast China",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-22",
+      "authors": [
+        "Xinhui Ji",
+        "Jinfeng Xu",
+        "Xue Wang",
+        "Weirui Yu",
+        "Siyi Zheng"
+      ],
+      "abstract": "Wetland aboveground biomass (AGB) constitutes a dynamic vegetation carbon pool; however, regional temporal trajectories remain poorly quantified due to the scarcity of field measurements and the inability of satellite-derived greenness indices to directly reflect biomass quantity. We integrated 15 field and 651 literature observations with remote-sensing and gridded environmental data to reconstruct spatially explicit live wetland AGB across Northeast China for 2000–2025, and assess climate-conditioned AGB responses under +2 °C and +4 °C global warming scenarios relative to pre-industrial levels. Machine learning model performance was evaluated using both Bootstrap Out-of-Bag and Spatial Block Cross-validation, yielding a mean R 2 of 0.62 and 0.33 respectively. Regional mean reconstructed wetland AGB carbon density was 453.15 ± 23.75 gC m – 2, equivalent to 41.24 Tg C. Significant declines occurred across 23.40% of the wetland area, compared with increases across 4.44%, producing a regional slope of −4.12 ± 2.73 gC m – 2 yr – 1 and an area-integrated loss of 0.38 ± 0.25 Tg C yr – 1. Machine learning based interpretability analysis identified growing-season temperature and soil moisture as the leading predictors, but negative AGB trends were concentrated where precipitation increased while solar radiation declined, consistent with coupled water-energy constraints rather than a uniform warming benefit. Under fixed 2000–2025 mean NDVI and stationary non-climatic conditions (e.g. land cover, nutrient availability), estimated climate-only effects would elevate regional AGB potential increased by 12.40 and 55.97 gC m – 2 at the 2 °C and 4 °C warming levels, respectively. However, herbaceous marshes, marshy meadows, and shrub-swamp herb layers gained biomass, whereas seasonal saltwater marshes and forest-swamp herb layers declined under both warming levels. Regional averages and greenness trends therefore conceal substantial wetland vulnerability: biomass responses must be evaluated through nonlinear hydroclimatic interactions and wetland type rather than inferred from warming, wetting, or greening alone.",
+      "source_db": "CrossRef",
+      "topic": "Peatlands and Wetlands Ecology",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2779945?needAccess=true",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天头版用 SDGSAT-1 把大湾区的夜间灯光按色温分成三类：中色温灯光占发光面积的 69.49%，高色温灯光覆盖最少却对应最高人口密度。另有兰州冬季夜间地表温度中夜光贡献最大，以及 Prithvi 洪水制图在建成区的表现。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "SDGSAT-1 绘出大湾区夜间灯光色温：高色温灯光覆盖少却人口密度最高",
+        "zh_takeaway": "研究问题是城市夜间灯光的色温结构。研究用 SDGSAT-1 NTL 影像把灯光分为低、中、高 CCT 三类，在粤港澳大湾区应用，分类 OA 为 0.90，Kappa 为 0.83。中 CCT 灯光占发光面积的 69.49%；高 CCT 灯光虽然覆盖有限，却与最高的人口密度相关。",
+        "plain_tech": "普通夜光只告诉你“亮不亮”，这里多了“什么颜色的光”这一维，做光污染暴露或健康研究的人可以借来区分灯光类型。",
+        "places": [
+          {
+            "name": "粤港澳大湾区",
+            "evidence": "Guangdong–Hong Kong–Macao Greater Bay Area",
+            "lat": 22.6,
+            "lon": 113.7,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "兰州冬季昼夜地表温度的驱动不同：夜间灯光是夜间第一因子",
+        "zh_takeaway": "研究问题是河谷城市冬季白天与夜间地表温度（LST）的差异。研究在兰州 430 个街区上结合 GAM、XGBoost with SHAP 和 MGWR，空间交叉验证的 R2 白天为 0.08，夜间为 0.77。白天距市中心最重要，夜间则是 nighttime light 排第一（0.758 °C），且 MGWR 系数在所有街区均为正。",
+        "plain_tech": "白天的模型几乎没有预测力，这是个提醒：同一套指标不能直接套在昼夜两种温度上。想用夜光解释城市热环境的人可以看夜间这一半。",
+        "places": [
+          {
+            "name": "兰州",
+            "evidence": "Lanzhou",
+            "lat": 36.06,
+            "lon": 103.83,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "重庆铜梁：把夜光加进生态指数，划出分级生态安全网络",
+        "zh_takeaway": "研究问题是生态质量与连通性常被分开评估。研究在 RSEI 中加入 nighttime light 作为人类活动项，结合最小累积阻力模型，在铜梁区提取生态源地、关键节点和廊道，廊道总长 527.86 km。全局 Moran's I 为 0.1789，高高聚集对应森林源地，低低聚集对应建成核心。",
+        "plain_tech": "给生态指数补一项人类活动，就能直接接到规划里的廊道图，规划类研究可以参考这个衔接方式。",
+        "places": [
+          {
+            "name": "重庆铜梁区",
+            "evidence": "Tongliang District, Chongqing",
+            "lat": 29.84,
+            "lon": 106.06,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title_zh": "白天与夜间光暴露和新发近视的关联",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 4,
+        "title_zh": "苏黎世 93 个站点：傍晚而非夜间最低温，更能看出热适应的优先区",
+        "zh_takeaway": "研究问题是夜间最低温无法说明日落后多久才降温。研究用苏黎世 93 个站点六个夏季的观测，比较黄昏与夜间最低温的站点差异。在最建成的四分位站点，炎热傍晚降到目标温度以下至少需要 6.25 小时，最不建成的四分位为 2.5 小时。黄昏与夜间最低温图识别出许多相同区域。",
+        "plain_tech": "只看夜间最低温会漏掉“热多久散不掉”，做城市热风险评估的人可以补上日落后的降温时间。",
+        "places": [
+          {
+            "name": "苏黎世",
+            "evidence": "Zurich",
+            "lat": 47.37,
+            "lon": 8.54,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "城市热模型能跨城迁移吗：21 个城市的气候感知迁移与不确定性",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 6,
+        "title_zh": "长三角城市发展空间集中度与地表热岛的滞后非线性关联",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "长三角",
+            "evidence": "Yangtze River Delta",
+            "lat": 31.2,
+            "lon": 120.8,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title_zh": "Prithvi 地理基础模型洪水制图：19 次事件平均 F1 仅 0.58",
+        "zh_takeaway": "研究问题是地理基础模型在没见过的洪水事件上是否可靠。研究把在 Sen1Floods11 上微调的 Prithvi-EO-2.0 用于 19 个留出洪水事件，平均 F1 为 0.58（0.12 到 0.88），仅 6 个事件 F1 高于 0.7。在建成区和树冠覆盖区一致性接近零，预处理占中断的 42%。",
+        "plain_tech": "基准分数好看不等于能直接业务化，尤其在建成区。想拿现成水体产品做城市洪涝研究的人要留意这一点。",
+        "places": []
+      },
+      {
+        "index": 8,
+        "title_zh": "用 InSAR 地表形变反演地下隧道的位置、深度和半径",
+        "zh_takeaway": "研究问题是如何不靠地面勘探探测未知隧道。研究建立随机介质形变模型，把形变投影到雷达视线向，对相邻横断面做带先验约束的联合反演。伦敦案例的深度与半径平均绝对相对误差为 5.22% 和 3.00%，圣彼得堡为 9.53% 和 2.25%。",
+        "plain_tech": "城市地下空间也能从地表微小形变里读出来，做城市基础设施或沉降研究的人可以借鉴，但需要合适的先验信息。",
+        "places": [
+          {
+            "name": "伦敦",
+            "evidence": "London",
+            "lat": 51.51,
+            "lon": -0.13,
+            "scope": "point"
+          },
+          {
+            "name": "圣彼得堡",
+            "evidence": "St. Petersburg",
+            "lat": 59.93,
+            "lon": 30.34,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title_zh": "东北湿地地上生物量二十多年下降，升温的影响因湿地类型而异",
+        "zh_takeaway": "研究问题是湿地地上生物量（AGB）的时间轨迹。研究整合 15 个实测与 651 条文献观测重建 2000–2025 年东北湿地 AGB，23.40% 的湿地面积显著下降，4.44% 上升。气候情景下 2 °C 与 4 °C 的气候效应因湿地类型而异，草本沼泽增加，季节性盐沼下降。",
+        "plain_tech": "区域平均和绿度趋势会掩盖脆弱的湿地类型，做生态与碳汇评估的人需要分类型看。",
+        "places": [
+          {
+            "name": "东北",
+            "evidence": "Northeast China",
+            "lat": 45.0,
+            "lon": 126.0,
+            "scope": "point"
+          }
+        ]
+      }
+    ]
+  }
+}
