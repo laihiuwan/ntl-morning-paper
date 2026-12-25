@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-26",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "arxiv:2612.41248",
+      "doi": "",
+      "url": "http://arxiv.org/abs/2612.41248v1",
+      "title": "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch",
+      "journal": "arXiv Preprint",
+      "track": "ntl",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "authors": [
+        "Serik Iskakov"
+      ],
+      "abstract": "Satellite images of nighttime lights are widely used to measure regional economic activity. NASA's Black Marble products, the main source of calibrated nighttime lights since 2012, were built from the VIIRS instrument on the Suomi NPP satellite, whose data delivery ended in November 2026; the series now continues from NOAA-20. I compare the two satellites' annual composites over 2018-2025, the years both observed, in 185 first-level regions of six countries that differ in latitude, climate, gas flaring and lighting: Kazakhstan, Uzbekistan, Italy, Egypt, Vietnam and Kenya. The two series drift apart in all of them. Outside gas flares, the ratio of NOAA-20 to Suomi NPP light fell by 7 to 17% between 2018-2020 and 2023-2025 and by 1.6 to 5.1% a year within regions, and NOAA-20 reads less than Suomi NPP in 183 of the 185 regions. The drift appears from the equator to 55 degrees N, with and without snow. Pixels lit in 2018 drift by 6 to 10%, most where lights are dim, and NOAA-20 records far less of the faint light that later appears in pixels dark in 2018, which adds 1 to 8 points. Against an independent product built from Suomi NPP's own observations, Black Marble's Suomi NPP series grows faster in lit pixels in all six countries while its NOAA-20 series stays closer, so much of the drift appears to arise in how the Suomi NPP series is produced. In Kazakhstan, studied in detail, the gap is widest in dimly lit districts, and monthly ratios do not repeat between years. A hierarchical calibration model gives correction factors with uncertainty. In a placebo switch, a naive change of satellite turns growth in lights of 12 log points into a fall of 2, while lights-GDP elasticities estimated with year effects barely move. I give practical recommendations, including on which satellite a spliced series should follow, and release the processing code as the open-source R package ntlpanel.",
+      "source_db": "arXiv",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1111/acv.70125",
+      "doi": "10.1111/acv.70125",
+      "url": "https://doi.org/10.1111/acv.70125",
+      "title": "Part‐Night Lighting Only Partly Limits the Impacts of Artificial Light at Night on Mediterranean Bats",
+      "journal": "Animal Conservation",
+      "track": "ntl",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "authors": [
+        "Kévin Barré",
+        "Thomas Malatrasi",
+        "Raphaël Colombo"
+      ],
+      "abstract": "Artificial light at night (ALAN) is a threat to global biodiversity, but no lighting adjustment strategy can mitigate all impacts. Consequently, the best technical option remains to turn off lights as much as possible. Few studies have assessed the benefits of Part‐Night Lighting (PNL), although it is increasingly adopted in public policies. To provide guidance for the ongoing expansion of PNL in Europe, we set up a Before‐After Control‐Impact protocol in south‐eastern France to assess the impact of moving from full night lighting (FNL) to PNL with lights switched off between 11 PM to 5 AM. Acoustic activity of seven bat species, three species groups, and three guilds were compared between unlit or lit control sites and lit treatment sites, and this was done before (the first year) and after (the second year on similar dates) night lighting at treatment sites were switched off during the night core period (between 11 PM and 5 AM). The results showed that FNL increased the activity of light‐opportunistic species (i.e., long‐ and mid‐range echolocators), and reduced the activity of light‐averse ones (i.e., short‐range echolocators). Furthermore, switching FNL to PNL mitigated these effects in the night core period (when lights were switched off) for only three out of the seven bat taxa impacted by FNL in this study. Moreover, the disturbances on light‐averse and light‐opportunistic bats remained unchanged during the hours when lights were still on (i.e., in the early and late night periods), except for one species group, indicating that the benefits of PNL are limited outside the hours during which lights are switched off. This study provides important insights in the context of the continuous increase in global light pollution, and shows that, to mitigate ALAN impacts on bat assemblages in Southeastern France more effectively, PNL schemes must provide an extended period of darkness that better covers bat activity peaks at the beginning and end of the night.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cacint.2026.100581",
+      "doi": "10.1016/j.cacint.2026.100581",
+      "url": "https://doi.org/10.1016/j.cacint.2026.100581",
+      "title": "Global urban environmental pressure and compound exposure: a 40-City Geocomputational and machine learning assessment across contrasting physical settings",
+      "journal": "City and Environment Interactions",
+      "track": "ntl",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-23",
+      "authors": [
+        "Md Asif Hasan",
+        "Md Moniruzzaman"
+      ],
+      "abstract": "City comparisons of environmental pressure usually use one average per city, which hides where pressures coincide inside cities. We derived a pixel-resolved Urban Environmental Pressure Index (UEPI) for a purposive sample of 40 cities on six continents from six satellite proxies (built-up density, tropospheric NO₂, land surface temperature, flood-proneness, vegetation and nighttime lights). UEPI measures environmental pressure, not industrial activity, social vulnerability or harm. We sampled 167,977,250-m points within 20 km of each city centre and used the city as the inferential unit because pixels are strongly dependent (intraclass correlation 0.47; effective n ≈ 81). City mean UEPI ranged from 0.32 (Auckland) to 0.76 (Dubai) and did not differ by coastal setting ( p = 0.90) or topography ( p = 0.48). Cities in lower- and middle-income countries scored higher than cities in high-income countries (0.58 vs 0.50; p = 0.031), but not after multiplicity correction (Holm p = 0.18) or under within-city scaling, so this is exploratory. Ranks were sensitive to weights (median 90% rank interval 21 places). Independent data gave partial support: flood-proneness was weakly associated with observed floods and surface water (within-city ρ = +0.16 and + 0.19), and city means correlated with PM₂.₅ (ρ = +0.59) and air temperature (+0.65). Landsat daytime temperature agreed with MODIS Terra daytime temperature (ρ = +0.36) but not with MODIS night temperature (ρ = −0.04), consistent with a day–night construct mismatch. The main result is dual-scale. On average 11.2% of pixels had four or more indicators in the city's adverse quartile, against 3.8% in city-specific shuffles (38 of 40 cities above their null), and the share fell as mean pressure rose (ρ = −0.73): Dubai (mean 0.76) had 1.5% and Bogotá (0.39) had 19.6%. Machine learning tested the index but did not build it. UEPI suits screening and hotspot identification, not ranking.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3390/fire0004686597",
+      "doi": "10.3390/fire0004686597",
+      "url": "https://doi.org/10.3390/fire0004686597",
+      "title": "Wildfire Susceptibility Prediction Based on Human Activity Intensity and Interpretable Machine Learning: A Case Study of Wuzhou City",
+      "journal": "Fire",
+      "track": "ntl",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-23",
+      "authors": [
+        "Xiaoliang Wang",
+        "Lei Zou",
+        "Ziyi Rao",
+        "Chao Ren",
+        "Hongjuan Shao"
+      ],
+      "abstract": "Wildfires threaten ecosystem stability and sustainable development. However, existing studies remain limited in quantifying the spatial heterogeneity of human activity and its ecological impacts. Using Wuzhou City, China, as a case study, we developed a human activity intensity index (HAI) combining point-of-interest (POI) kernel density, population distribution, and nighttime lights. We also introduced the temperature–vegetation–shortwave infrared reflectance dryness index (TVSDI) to characterize ecological drought stress. Six machine learning algorithms were used to compare wildfire susceptibility models incorporating topographic, hydrological, human activity, vegetation, and climatic factors. Shapley additive explanations (SHAP) were used to interpret the model with the largest area under the receiver operating characteristic curve (AUC). The six models produced similar susceptibility patterns, with very high-susceptibility areas concentrated in the northwest, east, and south. The hybrid model combining beluga whale optimization with extreme gradient boosting (BWO-XGBoost) achieved the highest observed AUC (0.974) and was used for susceptibility ranking and zoning, whereas standalone extreme gradient boosting (XGBoost) had the highest reported classification accuracy (0.9123) and stronger threshold-dependent classification metrics. SHAP analysis identified temperature, precipitation, and distance to water bodies as the most important environmental factors, while TVSDI ranked among the nine most important features. Medium- and high-HAI zones contained 8.35% and 2.31% of recorded fires despite accounting for only 1.09% and 0.14% of mapped cells, respectively. These concentrations identify locations for targeted prevention in Wuzhou.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.108035",
+      "doi": "10.1016/j.cities.2026.108035",
+      "url": "https://doi.org/10.1016/j.cities.2026.108035",
+      "title": "When zoning is not enough: Governance gaps in Jakarta's groundwater-free zone policy",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2027-02",
+      "authors": [
+        "Yudi Setiawan",
+        "Prita Ayu Permatasari",
+        "Hadi Susilo Arifin",
+        "Joko Widodo",
+        "Rizki Fahma Sidik"
+      ],
+      "abstract": "Land subsidence is a defining governance challenge for deltaic megacities. In 2021, Jakarta introduced the Groundwater-Free Zone (GFZ) policy, prohibiting groundwater extraction in nine designated areas served by piped water. We evaluate the early implementation of the GFZ as urban environmental policy, using a groundwater-governance framework that links hydrogeological evidence to service provision, monitoring, coordination and enforcement. We analysed 92,969 Sentinel-1 PS-InSAR points within DKI Jakarta (2019–2025), classified against the official GFZ polygons, with registered groundwater-extraction records, piped-water service data, exploratory MODFLOW scenarios, and documentary and field evidence. Points inside the GFZ were more stable than elsewhere (5.4% versus 26.7% of points with relative line-of-sight velocities below −1 mm/yr), partly owing to differences that predate the regulation. After the regulation was enacted in October 2021, the share of subsiding GFZ points fell from 14.1% to 4.7%. Much of this change followed a citywide trend; relative to nearby points with similar pre-enactment velocities, GFZ points stabilised by an additional 0.2–0.4 mm/yr, but this estimate was not robust to all specifications, indicating at most a possible small, local benefit. Registered extraction remained high in several subdistricts containing GFZ polygons, and the zones cover small business districts where the piped-water network was already complete, whereas household connection, service reliability and verifiable monitoring lag behind elsewhere. A wider effect would depend on governance conditions that remain weak. We propose risk-based delineation linked to alternative supply and verifiable monitoring, with illustrative indicators for tracking progress, as lessons for other subsiding coastal cities.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.108018",
+      "doi": "10.1016/j.cities.2026.108018",
+      "url": "https://doi.org/10.1016/j.cities.2026.108018",
+      "title": "Which neighborhoods travel farther for food? Spatial and socioeconomic inequalities in excess grocery travel across New York City",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2027-02",
+      "authors": [
+        "Devina Widya Putri",
+        "Sangwan Lee",
+        "Sugie Lee"
+      ],
+      "abstract": "We explore the relationship between excess travel distance to grocery stores and neighborhood-level socioeconomic factors in New York City. Using SafeGraph (SG) mobility data, we employ both a Spatial Autoregressive (SAR) model and a Multiscale Geographically Weighted Regression (MGWR) to capture global and local patterns in grocery retail accessibility. There are several key findings. First, descriptive analysis results reveal substantial spatial variation in excess grocery travel, with residents in central Manhattan, Staten Island, and southern Queens traveling significantly farther than the shortest available grocery travel distance. The SAR model identifies significant associations between excess travel and socioeconomic factors at the census tract level, including poverty rates, the share of households without a vehicle, and the share of rent-occupied housing. MGWR results further demonstrate that these relationships vary across the city, with census tracts in Upper Manhattan and the Bronx showing the strongest positive associations between racialized poverty and deviations in excess grocery travel. This study contributes to understanding spatially uneven socioeconomic disparities in grocery access through the lens of spatial mismatch and excess travel, and offers policy implications.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.envint.2026.110679",
+      "doi": "10.1016/j.envint.2026.110679",
+      "url": "https://doi.org/10.1016/j.envint.2026.110679",
+      "title": "Carbon-neutrality pathways reduce PM2.5 pollution but increase O3-related health and economic burdens in Northeast China",
+      "journal": "Environment International",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12",
+      "authors": [
+        "Yuhan Zhao",
+        "Yuxia Ma",
+        "Yifan Zhang",
+        "Rentao Zhang",
+        "Yufen Xia"
+      ],
+      "abstract": "National assessments of China’s carbon-neutrality pathways often rely on coarse grids, fixed meteorology, or static baseline mortality, masking seasonal and demographic nonlinearities in high-latitude industrial regions. Using Northeast China (806,300 km2) as a sentinel region, we couple 9 km online WRF-Chem simulations (2015, 2030, and 2060) with emission- and climate-sensitivity experiments, 1 km population grids, province- and season-specific exposure–response functions, time-varying age-specific baseline mortality, and age-stratified value-of-a-life-year (VOLY) valuation. By 2060, regional-mean PM 2.5 falls below 10 μg/m 3 across all representative months, whereas the regional O 3 maximum shifts from July in 2015 (79.5 μg/m3) to January in 2060 (85.9 μg/m3), with comparable January increases in the emission-only (+11.9 μg/m3) and climate-only (+12.2 μg/m3) experiments; correspondingly, January’s share of four-month O 3 -attributable deaths surges from 18.2% to 77.5% while July’s falls from 44.6% to 3.9%. Under hyper-aging (49.3% aged ≥65 years by 2060), estimated PM 2.5 -attributable deaths remain 4.1% above 2015 (8,203 to 8,536), yet total years of life lost (YLL) fall 39.4% and constant-price VOLY costs decline 6.4% (27.83 to 26.03 billion CNY) as mean YLL per death drops from 14.4 to 8.4 years; a province-weighted age-invariant value of a statistical life (VSL) instead indicates a 2.1% cost increase. Conversely, estimated O 3 -attributable deaths rise 513.5% (9,616 to 58,990) and VOLY costs 454.7% to 178.12 billion CNY (6.8 times PM 2.5 costs), with the 2060 O 3 -to-PM 2.5 mortality ratio reaching 12.47 under 2021 WHO-based counterfactuals. Decarbonization alone may not deliver net mortality benefits in cold-climate, aging regions without winter-focused NO x –VOC coordination and elderly-targeted protection.",
+      "source_db": "CrossRef",
+      "topic": "Air Quality and Health Impacts",
+      "oa_url": "https://doi.org/10.1016/j.envint.2026.110679",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104293",
+      "doi": "10.1016/j.apgeog.2026.104293",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104293",
+      "title": "Effects of pilot free trade zones on innovative firm agglomeration and spatial heterogeneity: Evidence from the Yangtze River Delta",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2027-02",
+      "authors": [
+        "Hao Wu",
+        "Shuangbo Liang",
+        "Hanyu Xi"
+      ],
+      "abstract": "This study examines four pilot free trade zones (FTZs) in the Yangtze River Delta, China. Using 2018–2023 data on high-tech enterprises (HTEs), technology-based SMEs (TSMEs), FTZ boundaries, and GlobeLand30 land use, we construct a grid-year panel and apply boundary difference-in-differences (BD-DID), spatial spillover, and distance-decay models to assess innovative firm agglomeration within and beyond FTZs. Results indicate three main patterns. (1) Innovative firm numbers within FTZs grew substantially during 2018–2023. Effects accumulated gradually, reaching relatively high levels two to three years after implementation. (2) FTZ establishment significantly increased agglomeration in grids inside the zones relative to nearby grids outside their boundaries in the same cities. Effects varied across zones: the Anhui FTZ saw increased agglomeration of both firm types; the effect on HTEs was more pronounced in the Jiangsu FTZ, while that on TSMEs was stronger in the Zhejiang FTZ. The estimated increase in the Lingang area was relatively modest. (3) Effects were concentrated mainly within FTZs, with some spillover responses in nearby areas beyond their boundaries, and generally declined with distance. Specifically, the Anhui FTZ exhibited a relatively continuous positive response across the outer rings. The Jiangsu FTZ's response was more concentrated within the zone; the Zhejiang FTZ combined within-zone agglomeration with positive responses nearby. The Lingang area showed relatively weak responses beyond its boundary. These findings reveal cross-zone differences in FTZ effects on innovative firm agglomeration and offer theoretical insights for high-quality development of innovation resources in other FTZs.",
+      "source_db": "CrossRef",
+      "topic": "Economic Zones and Regional Development",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0143622826004030/pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103278",
+      "doi": "10.1016/j.uclim.2026.103278",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103278",
+      "title": "Converging goals in diverging contexts? Comparing urban heat Islands mitigation and adaptation in Barcelona and Kraków",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-25",
+      "published_date": "2027-02",
+      "authors": [
+        "Justyna Maliszewska-Nienartowicz",
+        "Joanna Modrzyńska",
+        "Angieszka Szpak"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.scs.2026.108239",
+      "doi": "10.1016/j.scs.2026.108239",
+      "url": "https://doi.org/10.1016/j.scs.2026.108239",
+      "title": "Urban green space in sound-inferred landscapes: Associations with soundscape assessment",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-25",
+      "published_date": "2026-12",
+      "authors": [
+        "Hyun In Jo"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104282",
+      "doi": "10.1016/j.apgeog.2026.104282",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104282",
+      "title": "Urban blue-green space improvements and health benefits: Exploring the role of age group mixtures",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2027-02",
+      "authors": [
+        "Yu Zhang",
+        "Longfeng Wu",
+        "Tao Liu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.landurbplan.2026.105871",
+      "doi": "10.1016/j.landurbplan.2026.105871",
+      "url": "https://doi.org/10.1016/j.landurbplan.2026.105871",
+      "title": "Global urban blue-green space mismatch and inequality: Contrasting land and population perspectives across 1037 cities",
+      "journal": "Landscape and Urban Planning",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2027-04",
+      "authors": [
+        "Zhenhuan Liu",
+        "Yueteng Chi",
+        "Lai Wei"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.srs.2026.100571",
+      "doi": "10.1016/j.srs.2026.100571",
+      "url": "https://doi.org/10.1016/j.srs.2026.100571",
+      "title": "SSingle-dwelling Detection in Refugee Camps Using Deep Learning and Very-High-Resolution Imagery",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12",
+      "authors": [
+        "Syed Muhimeen Ahmed",
+        "He Yin"
+      ],
+      "abstract": "Monitoring refugee dwellings is essential for humanitarian response, yet existing approaches are labor-intensive and difficult to scale. Although global building datasets are increasingly available, they remain limited for humanitarian applications: complete global products are often too coarse to detect small individual dwellings, while higher-resolution vector products have incomplete geographic coverage and are not designed to capture the heterogeneous structures found in refugee camps. Deep learning provides a promising alternative, but individual-dwelling detection remains challenging because dwellings are often small, densely clustered, and located within heterogeneous settlement environments. Here, we benchmark five detector architectures (Faster R-CNN, Mask R-CNN, YOLOv3, YOLOv8, and YOLOv11) and establish a robust dwelling-detection pipeline by integrating the selected model (YOLOv8s) with Slicing-Aided Hyper Inference (SAHI). We apply this workflow to very-high-resolution (VHR) WorldView-2 imagery to detect individual refugee dwellings across three structurally distinct camps: Zaatari (Jordan), Kutupalong (Bangladesh), and Gaga (Chad). In a Zaatari image subset, SAHI-based inference increased recall from 21.8% to 98.2% and F1-score from 35.7% to 97.2%, while maintaining a precision of 96.2%. Our YOLOv8s+SAHI pipeline achieved precision of 97.1–99.1%, recall of 76.8–87.8%, and F1-scores of 86.3–92.1% in camp-specific, full-scene detection. Performance varied across camps due to differences in spatial layout and background complexity, with Zaatari (Jordan) showing the strongest performance and Kutupalong (Bangladesh) presenting the most challenging conditions. We further assessed model robustness using temporal (multi-year) and spatial (cross-camp) transferability tests. Temporal generalizability is highest in environments with stable surface brightness and limited vegetation change, while year-to-year variability reduces recall. Spatial generalizability depends on domain similarity: models trained on a single camp fail to detect dwellings in unseen camps, while multi-camp leave-one-camp-out training improves transferability when visual and structural characteristics align (e.g., precision 97.4% and recall 81.2% when transferring to Zaatari). Our findings demonstrate both the potential and limitations of using deep learning and VHR imagery for repeated individual-dwelling detection across heterogeneous refugee-camp environments.",
+      "source_db": "CrossRef",
+      "topic": "Automated Road and Building Extraction",
+      "oa_url": "https://doi.org/10.1016/j.srs.2026.100571",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/17538947.2026.2782434",
+      "doi": "10.1080/17538947.2026.2782434",
+      "url": "https://doi.org/10.1080/17538947.2026.2782434",
+      "title": "Logit-fused probability with spectral index: a post-processing-free framework for accurate mangrove mapping using AlphaEarth Foundation embeddings",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "authors": [
+        "Shiquan Zhang",
+        "Fenzhen Su",
+        "Yinxia Cao",
+        "Chong Huang",
+        "Fengqin Yan"
+      ],
+      "abstract": "Mangroves occupy a small fraction of coastal landscapes and are spectrally similar to other vegetation, leading to widespread false positives in direct classification. We developed a logit-fused probability with spectral index (LPS) framework to suppress false positives during score formation. A random forest trained on AlphaEarth Foundation embeddings (AEFs) estimates mangrove probability. Five rules from the Interpretable mangrove mapping approach (IMMA) are converted into continuous suitability weights and fused with this probability in logit space. The resulting probability is multiplied by the spectral and SAR mangrove index (SSMI). A single threshold yields the final map without spatial post-processing. In the Guangdong–Hong Kong–Macao Greater Bay Area, LPS reduced the number of candidate mangrove pixels by 98.64%, from 26,359,722 under direct AEFs classification to 358,938. Pooling pixel counts across five regions, LPS achieved a Dice coefficient of 0.828 and an overlap precision of 86.51% against the reference map. On 688 validation samples, LPS achieved 0.944 precision, 0.904 recall, and an F1-score of 0.923. The false-positive rate fell from a maximum of 35.0% among the baselines to 3.7% with LPS. LPS could support mangrove mapping in background-dominated complex coastal landscapes by reducing the area requiring follow-up verification.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "oa_url": "https://doi.org/10.1080/17538947.2026.2782434",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/15481603.2026.2782243",
+      "doi": "10.1080/15481603.2026.2782243",
+      "url": "https://doi.org/10.1080/15481603.2026.2782243",
+      "title": "Scalable estimation of mangrove canopy height and aboveground biomass using GEDI and geospatial embeddings: cross-continental transferability",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "authors": [
+        "Adam Irwansyah Fauzi",
+        "Clement Atzberger",
+        "Ardalan Daryaei",
+        "Nirmawana Simarmata",
+        "Markus Immitzer"
+      ],
+      "abstract": "Accurate large-scale mapping of mangrove canopy height (CH) and aboveground biomass (AGB) is critical for carbon accounting and ecosystem monitoring, yet existing methods and global datasets often exhibit limited accuracy. This study evaluates the predictive performance and transferability of two state-of-the-art geospatial embeddings, i.e. AEF (‘AlphaEarth Foundations’) and TESSERA (‘Temporal Embeddings of Surface Spectra for Earth Representation and Analysis’), in combination with GEDI (Global Ecosystem Dynamics Investigation). Model training was conducted using GEDI-derived CH (L2A) and AGB (L4A) from three highly diverse, undisturbed, and protected mangrove regions in Indonesia (Sembilang, Bintuni, and Mimika), with AEF embeddings, TESSERA embeddings, and annual composites of Sentinel-1 and Sentinel-2 used as primary predictors. We evaluated the model using 224 cross-continental in-situ measurements from Africa and the Americas. Results were also benchmarked against existing global forest- and mangrove-specific CH and AGB products. AEF consistently outperformed TESSERA for both CH and AGB, achieving higher predictive performance (CH: R2 = 0.59–0.81; AGB: R2 = 0.33–0.55), while TESSERA showed lower but more consistent performance (CH: R2 = 0.46–0.55; AGB: R2 = 0.29–0.41). AEF also outperformed global forest products for both CH and AGB. All models showed higher accuracy in Africa than in the Americas. These results demonstrate that integrating spaceborne LiDAR with geospatial embeddings enables a scalable framework for multi-temporal monitoring of two key forest structural attributes across tropical coastal ecosystems.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing and LiDAR Applications",
+      "oa_url": "https://doi.org/10.1080/15481603.2026.2782243",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/17538947.2026.2781712",
+      "doi": "10.1080/17538947.2026.2781712",
+      "url": "https://doi.org/10.1080/17538947.2026.2781712",
+      "title": "Integrating big Earth data and explainable machine learning to evaluate sustainable urban and regional land futures to 2050",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "authors": [
+        "Khalil Gholamnia",
+        "Mostafa Safaie Reyneh",
+        "Hossein Tahmasebi Moghaddam",
+        "Omid Ghorbanzadeh",
+        "Thomas Blaschke"
+      ],
+      "abstract": "Land use and land cover change (LUCC) is increasingly driven by urban expansion, agricultural conversion, and growing pressure on ecologically sensitive areas. This study combined class-specific Random Forest (RF) models for predicting land-use transitions with cellular automata–Markov simulation to project land use and land cover changes up to 2050 under four scenarios: Business-as-Usual (BAU), Climate Adaptation and Mitigation (CAM), Sustainable Development (SD), and Conservation-Oriented (CO). SHapley Additive exPlanations (SHAP) were used to identify the main environmental and human-related factors influencing these transitions, while a Global–Local Sustainability Alignment Index assessed each scenario’s compatibility with sustainability objectives. Validation against 2020 LUCC showed an overall accuracy of 0.9204, a Cohen’s kappa of 0.8835, and a strict Figure of Merit of 0.4123, with class-specific AUCs ranging from 0.921 to 1.000. Under BAU, built-up land increased by 35.9%, while cropland and forest declined. CAM limited urban expansion but failed to prevent cropland loss. SD improved forest and wetland conditions, although cropland declined by 13.2%. CO achieved the greatest forest recovery and cropland retention but reduced built-up land, grassland, and wetlands while expanding bareland. These findings highlight trade-offs between land-use priorities and support sustainable spatial planning.",
+      "source_db": "CrossRef",
+      "topic": "Land Use and Ecosystem Services",
+      "oa_url": "https://doi.org/10.1080/17538947.2026.2781712",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "Suomi NPP 退役、系列改由 NOAA-20 接续之际，一篇预印本发现两颗卫星的夜光在六国 185 个一级区域几乎都在“漂移”，拼接时序要小心。另有“半夜关灯”对地中海蝙蝠只能部分缓解光污染，以及雅加达禁采地下水区的沉降改善多半只是全市趋势。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "两颗卫星夜光在换星前后越走越远，NOAA-20 读数偏低",
+        "zh_takeaway": "Black Marble 的 Suomi NPP 数据在 November 2026 停止交付，系列改由 NOAA-20 接续。作者比较两者 2018-2025 年的年度合成，覆盖 Kazakhstan、Uzbekistan、Italy、Egypt、Vietnam 和 Kenya 的 185 个一级区域。除气体燃烧外，NOAA-20 与 Suomi NPP 的光亮比值在 2018-2020 到 2023-2025 年间下降 7 to 17%，并且 NOAA-20 在 183 of the 185 个区域读数更低。在 placebo switch 中，换星会把 12 log points 的增长变成下降 2，但带 year effects 的 lights-GDP elasticities 几乎不变。",
+        "plain_tech": "做夜光与经济、城市增长的人把两颗星的数据拼成长序列时，会凭空多出一段“变暗”；加入年份固定效应可以大体避开，作者还给了 R 包 ntlpanel 做校正。",
+        "places": [
+          {
+            "name": "哈萨克斯坦",
+            "evidence": "Kazakhstan",
+            "lat": 48.0,
+            "lon": 68.0,
+            "scope": "country"
+          },
+          {
+            "name": "乌兹别克斯坦",
+            "evidence": "Uzbekistan",
+            "lat": 41.4,
+            "lon": 64.6,
+            "scope": "country"
+          },
+          {
+            "name": "意大利",
+            "evidence": "Italy",
+            "lat": 42.8,
+            "lon": 12.8,
+            "scope": "country"
+          },
+          {
+            "name": "埃及",
+            "evidence": "Egypt",
+            "lat": 26.8,
+            "lon": 30.8,
+            "scope": "country"
+          },
+          {
+            "name": "越南",
+            "evidence": "Vietnam",
+            "lat": 16.0,
+            "lon": 107.8,
+            "scope": "country"
+          },
+          {
+            "name": "肯尼亚",
+            "evidence": "Kenya",
+            "lat": 0.0,
+            "lon": 37.9,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "半夜关灯只能部分缓解夜间照明对地中海蝙蝠的影响",
+        "zh_takeaway": "研究在法国东南部用 Before-After Control-Impact 设计，比较路灯由通宵照明改为 11 PM 到 5 AM 熄灯后七种蝙蝠的声学活动。通宵照明增加了 light-opportunistic 物种的活动，减少了 light-averse 物种的活动。改为 Part-Night Lighting 后，七个受影响类群中只有三个在熄灯时段得到缓解，开灯时段的干扰基本不变。",
+        "plain_tech": "做光污染和生态的人可以直接看到：只在深夜关灯的政策收益有限，作者建议把黑暗期延长到覆盖夜晚开头和结尾的活动高峰。",
+        "places": [
+          {
+            "name": "法国东南部",
+            "evidence": "Southeastern France",
+            "lat": 44.0,
+            "lon": 5.5,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "40 城像元级环境压力指数：适合筛查热点，不宜排名",
+        "zh_takeaway": "研究用建成密度、对流层 NO₂、地表温度、洪水倾向、植被和夜间灯光六类卫星指标，为六大洲 40 个城市构建 Urban Environmental Pressure Index (UEPI)。平均有 11.2% 的像元有四项或以上指标处于城市内最不利的四分位，而城市内随机打乱的对照为 3.8%。Dubai 的均值为 0.76，但只有 1.5% 的像元多重叠加，Bogotá（0.39）则为 19.6%。排名对权重敏感，作者认为它适合筛查而不是排名。",
+        "plain_tech": "做城市比较的人可以借用“城内叠加”这个视角，看压力在哪里重合，而不是只给每个城市一个平均数。",
+        "places": []
+      },
+      {
+        "index": 3,
+        "title_zh": "梧州山火易发区：人类活动强度高的格网着火更集中",
+        "zh_takeaway": "研究以 Wuzhou City 为例，用 POI 核密度、人口分布和夜间灯光构建 human activity intensity index (HAI)，并引入 TVSDI 表示干旱胁迫。六种机器学习模型中，BWO-XGBoost 的 AUC 最高，为 0.974。Medium 和 high HAI 区只占 1.09% 和 0.14% 的格网，却含有 8.35% 和 2.31% 的已记录火点。",
+        "plain_tech": "把夜光和 POI 合成一个人类活动指数再进模型，是社科背景的人也能照搬的做法；但这里是相关性，不等于人类活动引发了火灾。",
+        "places": [
+          {
+            "name": "梧州",
+            "evidence": "Wuzhou",
+            "lat": 23.48,
+            "lon": 111.28,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title_zh": "雅加达禁采地下水区的沉降改善，多半只是全市趋势",
+        "zh_takeaway": "研究评估 2021 年雅加达 Groundwater-Free Zone 政策，使用 92,969 个 Sentinel-1 PS-InSAR 点（2019–2025）并结合开采登记、供水数据。2021 年 October 政策生效后，禁采区内沉降点的比例从 14.1% 降到 4.7%，但多数变化跟随全市趋势。相对相似的邻近点，禁采区只多稳定了 0.2–0.4 mm/yr，且并非所有设定下都稳健。",
+        "plain_tech": "想用 InSAR 评估城市政策的人可以借鉴它“先和前期速度相近的对照点比”的做法，免得把全市趋势算成政策效果。",
+        "places": [
+          {
+            "name": "雅加达",
+            "evidence": "Jakarta",
+            "lat": -6.2,
+            "lon": 106.85,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "纽约哪些街区买菜要多跑路：种族化贫困的影响最强",
+        "zh_takeaway": "研究用 SafeGraph 移动数据，以 Spatial Autoregressive (SAR) 模型和 MGWR 分析 New York City 的额外购物出行距离与社会经济因素。SAR 模型发现贫困率、无车家庭比例和租房家庭比例在人口普查区层面显著相关。MGWR 显示，Upper Manhattan 和 Bronx 的种族化贫困与额外出行的正向关联最强。",
+        "plain_tech": "做食物可达性的人可以看到，用“实际出行减去最近距离”的额外距离，比单纯的距离缓冲更能暴露空间错配。",
+        "places": [
+          {
+            "name": "纽约",
+            "evidence": "New York City",
+            "lat": 40.71,
+            "lon": -74.01,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title_zh": "碳中和路径降低 PM2.5，却让东北地区臭氧死亡大增",
+        "zh_takeaway": "研究在 Northeast China 耦合 9 km WRF-Chem 模拟（2015、2030、2060）、1 km 人口网格与年龄分层的价值评估。到 2060 年，臭氧最高值由 July 转到 January，臭氧相关死亡由 9,616 增至 58,990，上升 513.5%。PM 2.5 相关死亡仅增 4.1%，而 YLL 下降 39.4%。作者认为，没有冬季 NOx–VOC 协同，单靠脱碳可能不带来净死亡率收益。",
+        "plain_tech": "做健康影响评估的人要注意，老龄化会让同一死亡数对应的损失年数变少，所以结论取决于用 VOLY 还是 VSL。",
+        "places": [
+          {
+            "name": "中国东北",
+            "evidence": "Northeast China",
+            "lat": 45.0,
+            "lon": 125.5,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title_zh": "长三角自贸区带动创新企业向区内集聚，溢出随距离衰减",
+        "zh_takeaway": "研究用 2018–2023 年高新技术企业和科技型中小企业数据构建格网-年面板，采用 boundary difference-in-differences、空间溢出和距离衰减模型。自贸区设立显著增加区内格网的企业集聚，效应在两到三年后达到较高水平。效应主要集中在区内，区外有一定溢出并随距离下降，Lingang 的增幅相对较小。",
+        "plain_tech": "做政策评估的人可以参考“以区界两侧格网做对照”的设计，来分离政策区本身与所在城市的整体趋势。",
+        "places": [
+          {
+            "name": "长三角",
+            "evidence": "Yangtze River Delta",
+            "lat": 31.2,
+            "lon": 121.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "比较巴塞罗那与克拉科夫的城市热岛缓解与适应政策",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 9,
+        "title_zh": "城市绿地与基于声音推断景观的声景评价之间的关联",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 10,
+        "title_zh": "城市蓝绿空间改善与健康收益：年龄组构成的作用",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 11,
+        "title_zh": "1037 个城市的蓝绿空间错配与不平等：土地与人口视角对比",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 12,
+        "title_zh": "难民营逐栋住所检测：切片推理把召回率从 21.8% 拉到 98.2%",
+        "zh_takeaway": "研究比较五种检测器，选用 YOLOv8s 并结合 Slicing-Aided Hyper Inference (SAHI)，在 WorldView-2 影像上检测 Zaatari、Kutupalong 和 Gaga 三个营地的住所。在 Zaatari 子集，SAHI 使 recall 从 21.8% 提高到 98.2%，F1-score 从 35.7% 提高到 97.2%。单营地训练的模型在未见营地失效，多营地 leave-one-camp-out 训练可改善迁移。",
+        "plain_tech": "需要为小而密的建筑做人口或人道主义估算的人，可以看到切片推理对小目标很关键，但换一个营地仍要重新验证。",
+        "places": [
+          {
+            "name": "扎塔里难民营",
+            "evidence": "Zaatari",
+            "lat": 32.29,
+            "lon": 36.32,
+            "scope": "point"
+          },
+          {
+            "name": "库图帕朗难民营",
+            "evidence": "Kutupalong",
+            "lat": 21.21,
+            "lon": 92.16,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "title_zh": "AlphaEarth 嵌入加先验规则，红树林假阳性从 35.0% 降到 3.7%",
+        "zh_takeaway": "研究用 AlphaEarth Foundation embeddings 训练随机森林估计红树林概率，再与 IMMA 规则转成的权重在 logit 空间融合，并乘以光谱与 SAR 指数。在 Guangdong–Hong Kong–Macao Greater Bay Area，候选像元由 26,359,722 减到 358,938。在 688 个验证样本上，F1-score 为 0.923，false-positive rate 由基线最高的 35.0% 降到 3.7%。",
+        "plain_tech": "拿基础模型嵌入做小类别制图的人，可以借鉴这种先压低误报、再设单一阈值的做法。",
+        "places": [
+          {
+            "name": "粤港澳大湾区",
+            "evidence": "Guangdong–Hong Kong–Macao Greater Bay Area",
+            "lat": 22.5,
+            "lon": 113.5,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "title_zh": "用 GEDI 与嵌入估红树林树高和生物量，AEF 优于 TESSERA",
+        "zh_takeaway": "研究以印度尼西亚三处红树林的 GEDI CH 与 AGB 为训练数据，比较 AEF 与 TESSERA 嵌入，并用来自 Africa 和 Americas 的 224 个实测值检验。AEF 的 CH R2 = 0.59–0.81，AGB R2 = 0.33–0.55，高于 TESSERA，也优于全球产品。所有模型在 Africa 的精度高于 Americas。",
+        "plain_tech": "这是遥感方法的参考：嵌入加星载激光雷达可以跨大陆迁移，但精度因地区而异。",
+        "places": [
+          {
+            "name": "印度尼西亚",
+            "evidence": "Indonesia",
+            "lat": -2.5,
+            "lon": 118.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "title_zh": "随机森林加元胞自动机预测 2050 年土地利用，四种情景各有取舍",
+        "zh_takeaway": "研究结合分类别 Random Forest 与 cellular automata–Markov，在 BAU、CAM、SD、CO 四种情景下预测到 2050 年的土地利用，并用 SHAP 解释驱动因素。对 2020 年的验证中 overall accuracy 为 0.9204，Cohen’s kappa 为 0.8835。BAU 下建成区增加 35.9%，耕地和森林减少；CO 森林恢复最多，但建成区减少。",
+        "plain_tech": "做城市扩张情景模拟的人可以参考它把可解释性和情景评价连在一起的流程，不过摘要没有写明研究区。",
+        "places": []
+      }
+    ]
+  }
+}
