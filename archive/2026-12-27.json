@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-27",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "https://openalex.org/w7254741070",
+      "doi": "",
+      "url": "https://openalex.org/W7254741070",
+      "title": "Environmental drivers of reproduction in lepidopteran pests: Implications for pest management",
+      "journal": "CTU Journal of Innovation and Sustainable Development",
+      "track": "ntl",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "authors": [
+        "Thanh Thy Tran",
+        "Van Vang Le",
+        "Kieu Thanh Trinh",
+        "Hoang Thi Mai Hoàng"
+      ],
+      "abstract": "Reproductive performance—encompassing mating propensity, pheromone-mediated mate location, copulation success, sperm allocation, fecundity, fertility, and voltinism—governs population growth and outbreak dynamics in lepidopteran agricultural pests. In agroecosystems facing rising temperatures, altered rainfall and humidity, artificial light at night (ALAN), variable host-plant quality, and sublethal insecticide exposure, reproductive traits exhibit pronounced plasticity regulated by neuroendocrine signaling (juvenile hormone, ecdysteroids, and pheromone biosynthesis-activating neuropeptide), sensory modulation, and sexual selection. Although these processes are extensively studied in isolation, their combined operational consequences for pheromone-based mating disruption, the sterile insect technique (SIT, including inherited F1 sterility), and biological control remain insufficiently synthesized, particularly for continuously breeding tropical populations. This structured narrative review synthesizes experimental and field evidence across major lepidopteran pests (Spodoptera frugiperda, Helicoverpa armigera, Plutella xylostella, Ostrinia furnacalis, Cydia pomonella, and Mythimna separata), clarifies mechanistic pathways linking environmental drivers to reproductive trade-offs, and outlines evidence-based priorities for climate-resilient integrated pest management (IPM).",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1177/23998083261518744",
+      "doi": "10.1177/23998083261518744",
+      "url": "https://doi.org/10.1177/23998083261518744",
+      "title": "An R and Python toolkit for South Korean census data: tidycensuskr and pycensuskr",
+      "journal": "Environment and Planning B: Urban Analytics and City Science (EPB)",
+      "track": "urban_social",
+      "created_date": "2026-12-26",
+      "published_date": "2026-12-26",
+      "authors": [
+        "Hyesop Shin",
+        "Sohyun Park",
+        "Insang Song"
+      ],
+      "abstract": "In many countries, census now provides developer-friendly application programming interfaces (APIs) and well-documented programming interfaces to enable reproducible access to census and related datasets. Although South Korea’s government databases host an extensive, highly digitalized statistical infrastructure, its APIs remain fragmented, inconsistently coded, and largely constrained to domestic users. These conditions limit the ability of international researchers to conduct transparent, scalable analyses of Korean demographic and spatial data. To bridge the gaps, we introduce tidycensuskr (R) and pycensuskr (Python). These companion toolkits provide integrated cross-platform access to South Korea’s core demographic datasets and their corresponding geospatial boundaries. They standardize administrative codes, variable names, and units across years, ensuring a unified coding system across agencies, as well as accommodating boundary changes. The datasets include recent census from 2010, 2015, and 2020, along with attributes such as population by sex, housing types, income-related taxes, and all-cause mortality rates. Using the long tidy format, we introduce the basic syntax of the functions and the use cases, such as choropleth mapping and principal component analysis.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.scs.2026.108251",
+      "doi": "10.1016/j.scs.2026.108251",
+      "url": "https://doi.org/10.1016/j.scs.2026.108251",
+      "title": "Nature-Based Solutions and Artificial Intelligence in the Climate–Air Pollution–Energy Nexus: A Scoping Review for Sustainable Cities",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12",
+      "authors": [
+        "Zahra Nobar",
+        "Akbar Rahimi",
+        "Alessio Russo",
+        "Hadi S. Aghdasi"
+      ],
+      "abstract": "Nature-Based Solutions (NBS) are increasingly recognised as effective strategies for mitigating urban climate risks and enhancing environmental sustainability. Integrating Artificial Intelligence (AI) approaches offers opportunities to predict urban ecological outcomes, including air pollution, energy consumption, and carbon emissions. However, existing reviews typically address these domains in isolation, overlooking their interdependencies and the potential of AI to optimise NBS performance. This scoping review, reported in accordance with PRISMA-ScR, addresses this gap by mapping 104 studies integrating NBS and AI across the climate–air pollution–energy nexus, of which only seven addressed all three nexus dimensions. Our findings reveal that tree-based machine learning models (Random Forest, XGBoost, LightGBM) dominate current applications, while deep learning architectures (U-Net, ResNet, LSTM) are emerging for high-resolution spatial and temporal modelling. Explainable AI tools (SHAP, PDP) are increasingly used to bridge predictive accuracy with policy relevance. Despite these advances, critical gaps persist: (i) limited cross-climate comparative studies, (ii) underrepresentation of arid and tropical regions, (iii) lack of integrated frameworks combining physics-based simulations with data-driven models, and (iv) insufficient translation of AI outputs into actionable urban planning and energy policies. Finally, this review provides targeted recommendations for future research to address these gaps and guide the integration of AI-supported NBS approaches to enhance urban planning and support the design of resilient and sustainable cities.",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2210670726011273/pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103283",
+      "doi": "10.1016/j.uclim.2026.103283",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103283",
+      "title": "Where heat is felt and by whom: A comparative study of the interactions between urban morphology and human vulnerability in Germany",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-26",
+      "published_date": "2027-02",
+      "authors": [
+        "Marvin Ravan",
+        "Nimra Iqbal",
+        "Joern Birkmann",
+        "Denise Hertwig",
+        "Zina Mitraka"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.uclim.2026.103282",
+      "doi": "10.1016/j.uclim.2026.103282",
+      "url": "https://doi.org/10.1016/j.uclim.2026.103282",
+      "title": "How block-scale building-green space configurations shape the balance between vegetation carbon sequestration and cooling energy savings: Evidence from Hangzhou",
+      "journal": "Urban Climate",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2027-02",
+      "authors": [
+        "Zhuoyao Wang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.scs.2026.108250",
+      "doi": "10.1016/j.scs.2026.108250",
+      "url": "https://doi.org/10.1016/j.scs.2026.108250",
+      "title": "Anthropogenic heat effects on urban thermal environments in two contrasting megacities: LCZ-resolved urban heat island intensity, local thermal circulation, and mitigation implications",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12",
+      "authors": [
+        "Peiwen Fu",
+        "Shuiyuan Cheng"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.compenvurbsys.2026.102583",
+      "doi": "10.1016/j.compenvurbsys.2026.102583",
+      "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102583",
+      "title": "Decoding spatial competition in urban agglomerations: a framework integrating land-use suitability for multi-scenario simulation and functional pattern assessment",
+      "journal": "Computers, Environment and Urban Systems (CEUS)",
+      "track": "urban_social",
+      "created_date": "2026-12-23",
+      "published_date": "2027-04",
+      "authors": [
+        "Yanqi Zhang",
+        "Yongjiu Feng",
+        "Yuhao Wang",
+        "Changjiang Xiao",
+        "Jiannan Cai"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Land Use and Ecosystem Services",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1080/15481603.2026.2775719",
+      "doi": "10.1080/15481603.2026.2775719",
+      "url": "https://doi.org/10.1080/15481603.2026.2775719",
+      "title": "Spatiotemporal geomorphological dynamics of Nepalese river mining: insights from deep learning-based detection",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-23",
+      "published_date": "2026-12-22",
+      "authors": [
+        "Tek Bahadur Kshetri",
+        "Dan H. Shugar",
+        "Christopher R. Hackney",
+        "Jim Best",
+        "Mette Bendixen"
+      ],
+      "abstract": "The reliance of Nepal on domestic sand and gravel mining has made it more self-sufficient in construction materials, supporting the development of roads and buildings. However, this economic benefit comes with a cost. Increasing unregulated extraction has left water-filled pits along rivers that have contributed to hundreds of drowning incidents involving children. At the same time, extensive sediment removal has severely altered riverine morphology. The present study combines multi-temporal satellite imagery and deep learning to map sand and gravel processing plants, used herein as indicators of mining activity, along five rivers in Nepal (the East Rapti, Indrawati, Tinau and West Rapti rivers, and the Ratu, Kamala and other small rivers) from 1990 to 2023, and assesses changes in channel braiding from 1973 to 2023. Attention U-Net models trained on Sentinel-2 and Landsat imagery achieved F1-scores of 0.82 and 0.74 on test data, and 0.80 and 0.67 on rivers not used in training, respectively. Results indicate that processing plants were first detected in 1991 and their area increased noticeably after 2000, peaking between 2015 and 2020, particularly in the West Rapti, Ratu, and Kamala rivers, followed by a decline after 2020, likely due to stricter regulatory enforcement. Processing plant area was strongly correlated with national built-up area (r = 0.92) and highway length (r = 0.84), with 528 processing plants detected nationwide in 2023. Furthermore, processing plants were located predominantly around braided river sections, where the mean braiding index declined by 25%–59% after the onset of processing activity, compared with a 9%–44% decline in upstream reference sections. Sediment extraction thus contributed to channel simplification alongside other human infrastructure interventions. The approach developed herein provides a scalable, low-cost means of monitoring land-based sand and gravel extraction using freely available imagery, supporting sustainable resource management in Nepal and other similar regions.",
+      "source_db": "CrossRef",
+      "topic": "Hydrology and Sediment Transport Processes",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2775719?needAccess=true",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.jag.2026.105743",
+      "doi": "10.1016/j.jag.2026.105743",
+      "url": "https://doi.org/10.1016/j.jag.2026.105743",
+      "title": "Satellite-based retrieval and spatiotemporal dynamics of suspended sediment concentration in the upper Yangtze River under cascade reservoir regulation",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-24",
+      "published_date": "2027-02",
+      "authors": [
+        "Xinquan Liu",
+        "Zhengbao Sun",
+        "Ronghua Zhong",
+        "Qi Yi",
+        "Qi Song"
+      ],
+      "abstract": "Suspended sediment concentration (SSC) is a critical indicator of fluvial sediment transport. The upper Yangtze is a major sediment source to the mainstem, where dense cascade reservoirs have altered hydrodynamic and depositional conditions. Spatially continuous SSC data are essential for understanding how cascade reservoirs affect sediment dynamics. However, existing studies rely mainly on discrete gauging stations to characterize cross-sectional sediment transport, leaving longitudinal SSC variations across the cascade poorly resolved. To address this gap, we combined Sentinel-2 imagery with hydrological observations and developed a machine-learning SSC retrieval framework using selected SSC-sensitive spectral predictors derived from single-band reflectance and multiband combinations, Synthetic Minority Over-sampling Technique (SMOTE)-based sample balancing, and nested cross-validation. The Panzhihua–Baihetan cascade reach was mapped in 2-km segments. Spatially, alternating high- and low-SSC segments revealed pronounced longitudinal heterogeneity associated with backwater zones. Perennial backwater areas exhibited lower and more stable SSC than variable backwater areas, particularly in Baihetan. Temporally, 83% of the mapped reaches showed significant declines, and reach-averaged SSC decreased from 235.81 ± 76.52 mg/L in 2016 to 66.18 ± 28.59 mg/L in 2025. This decline corresponded to reservoir-development stages. Baihetan’s initial impoundment coincided with a 51% reach-wide decline relative to 2020, followed by widespread low-SSC conditions during joint operation. This study links reach-scale SSC heterogeneity with successive stages of reservoir development, advancing understanding of SSC dynamics in cascade-regulated mountain rivers and providing a spatially continuous basis for coordinated sediment monitoring and management.",
+      "source_db": "CrossRef",
+      "topic": "Hydrology and Sediment Transport Processes",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105743",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.jag.2026.105744",
+      "doi": "10.1016/j.jag.2026.105744",
+      "url": "https://doi.org/10.1016/j.jag.2026.105744",
+      "title": "Contrasting drivers of water clarity in river-flow and non-river-flow lakes: A multi-decadal satellite analysis",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-25",
+      "published_date": "2027-02",
+      "authors": [
+        "Yelong Zhao",
+        "Hongzhong Li",
+        "Chunying Ren",
+        "Deepakrishna Somasundaram",
+        "Zongming Wang"
+      ],
+      "abstract": "Lakes constitute integral components of the hydrological cycle and play a fundamental role in maintaining ecosystem structure and function. However, water quality is threatened by environmental and anthropogenic pressures. Therefore, analyzing water clarity (Secchi disk depth, Zsd) variations across various types of lake and revealing the associated driving factors are crucial for monitoring and assessment. This study utilized Landsat data to analyze the spatiotemporal variations of Zsd and its association with driving factors, including climatic factors, land use, and landscape in typical river-flow and non-river-flow lakes since 1984, focusing on four representative lakes: two river-flow lakes (Dongting and Poyang Lakes) and two non-river-flow lakes (Baiyangdian and Hengshui Lakes). The findings revealed that Zsd variations and spatial heterogeneity were greater in the river-flow lakes than in the non-river flow lakes. Distinct inter-annual trends in Zsd were observed, characterized by peak values followed by declines. These inter-annual trends were associated with climatic fluctuations and variations in land use and landscape pattern. Quantitative analyses were performed to identify driving factors and time-lagged effect to climate, land use, and landscape patterns. This study provides crucial data and a scientific basis for monitoring and managing lakes under diverse environmental and anthropogenic pressures.",
+      "source_db": "CrossRef",
+      "topic": "Aquatic Ecosystems and Phytoplankton Dynamics",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105744",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/tgrs.2026.3767484",
+      "doi": "10.1109/tgrs.2026.3767484",
+      "url": "https://doi.org/10.1109/tgrs.2026.3767484",
+      "title": "UBDINO: Frequency-Guided DINOv3 Adaptation and Multimodal Fusion for Urban Boundary Mapping Across Diverse Terrain Conditions",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-24",
+      "published_date": "2026",
+      "authors": [
+        "Kang Zheng",
+        "Xiaoqing Ni",
+        "Yongze Song",
+        "Haiying Wang",
+        "Zhigang Han"
+      ],
+      "abstract": "Accurate urban boundary mapping is essential for monitoring urban expansion and supporting sustainable development. Terrain strongly shapes urban expansion and, in turn, produces substantial variations in urban boundary morphology across different terrain conditions. Existing methods mainly focus on optical imagery or optical–synthetic aperture radar (SAR) fusion, while the roles of explicit terrain factors such as elevation and slope remain underused. This paper proposes UBDINO, a frequency-guided DINOv3 adaptation and multimodal fusion method for urban boundary mapping across diverse terrain conditions. UBDINO introduces a Spatial High-Low Frequency Interaction (SHFI) adapter into the DINOv3 encoder to model low-frequency urban structure and high-frequency boundary detail. We further design an Optical-Terrain Spatial-Frequency Fusion (OTSFF) module to integrate optical and terrain features and a Frequency-Aware Feature Refinement (FFR) module to refine decoded features. UBDINO uses red–green–blue (RGB) imagery and elevation by default, with slope as an optional additional input. Across three training seeds, UBDINO achieved mean urban intersection over union (IoU) scores of 73.95 ± 0.13%, 68.92 ± 2.14%, and 70.02 ± 1.68% on HNUB2018 test data from held-out cities in the low-, moderate-, and high-relief terrain groups, respectively. UBDINO ranks first in Urban IoU on the moderate- and high-relief test sets and second on the low-relief test set among the compared methods. The results also verify the effectiveness of frequency modeling and terrain factors. Overall, UBDINO improves the accuracy and generalization of urban boundary mapping in complex terrain by adapting a vision foundation model and by fusing optical and terrain factors under frequency guidance. The code is publicly available at https://github.com/zkang-CN/UBDINO.",
+      "source_db": "CrossRef",
+      "topic": "Automated Road and Building Extraction",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/mgrs.2026.3760931",
+      "doi": "10.1109/mgrs.2026.3760931",
+      "url": "https://doi.org/10.1109/mgrs.2026.3760931",
+      "title": "The ESA–China Dragon Programme: Two decades of synergistic Earth observation data and the road ahead",
+      "journal": "IEEE Geoscience and Remote Sensing Magazine",
+      "track": "top_rs",
+      "created_date": "2026-12-24",
+      "published_date": "2026",
+      "authors": [
+        "Tianrui Chen",
+        "Weiwei Guo",
+        "Zenghui Zhang",
+        "Ion Grujdin",
+        "Mihai Datcu"
+      ],
+      "abstract": "The Dragon Cooperation Programme, initiated in 2004 by the European Space Agency (ESA) and China’s Ministry of Science and Technology (MOST), has evolved over two decades into a robust framework for international scientific collaboration. With the rapid expansion in the number and diversity of remote sensing satellites, the program now benefits from an increasingly rich portfolio of multimodal, high-quality Earth observation (EO) data from both Chinese and European missions. Such data diversity is essential for advancing a wide range of EO applications, yet realizing larger scale and longer term studies requires a thorough understanding of satellite performance and parameter compatibility to effectively exploit the synergies between these systems. Through two decades of collaborative research, scientists have demonstrated that integrating Chinese and European satellite data goes beyond simple data aggregation–it enables a qualitative leap in observational capabilities, facilitating the reconstruction of high-density phenological cycles, mitigating cloud interference, and accurately retrieving complex biophysical parameters. This article provides a systematic assessment of these synergistic practices, highlighting how current efforts–whether conventional or deep learning based–can evolve toward a more comprehensive and intelligent form of deep data fusion. We identify substantial potential in artificial intelligence (AI)-driven, virtual constellations to tackle pressing global environmental challenges, particularly in agriculture, cryosphere monitoring, oceanography, forestry, and urban observation. Beyond synthesizing past achievements, this work outlines a technical road map for future Sino-European cooperation, underscoring data fusion and synergy as pivotal drivers for the next generation of EO science and applications.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.jag.2026.105726",
+      "doi": "10.1016/j.jag.2026.105726",
+      "url": "https://doi.org/10.1016/j.jag.2026.105726",
+      "title": "ARC-Net: Adaptive multi-reference change learning for flood inundation mapping from SWOT observations",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-23",
+      "published_date": "2027-02",
+      "authors": [
+        "Yixuan Li",
+        "Yunhua Zhang",
+        "Dong Li"
+      ],
+      "abstract": "Flood mapping from Surface Water and Ocean Topography (SWOT) observations is challenging because flood-related responses can be difficult to distinguish from persistent surface characteristics and other non-flood variations. Normal-state observations provide useful background information, but candidate references differ in spatial coverage, observation conditions, and local reliability. Conventional bi-temporal change detection generally relies on a single reference acquisition, whereas uniform aggregation of multiple references does not account for this spatial heterogeneity. We propose the Adaptive Reference-Change Network (ARC-Net), which uses multiple same-pass normal-state acquisitions as complementary spatial references rather than as a chronological sequence. ARC-Net includes a validity-aware Masked Reference Ensemble Aggregation (MREA) module that constructs spatially adaptive reference representations using observation-condition information and a Multi-scale Reference-Change Interaction (MRCI) module that models signed and absolute differences between flood-stage and normal-state features. Evaluation was conducted on four flood cases in Chinon, Owensboro, Porto Alegre, and Farkadona using spatially held-out test regions. Across five independent runs, ARC-Net achieved mean IoU values of 0.916, 0.818, 0.779, and 0.647, respectively, outperforming the strongest competing method by 1.8–5.5 percentage points. Ablation experiments showed lower IoU when adaptive reference aggregation or multi-scale reference–change interaction was removed. The reduction under masked mean aggregation was statistically significant in all four cases after Holm correction. Leave-one-case-out evaluation showed substantial performance variation across the four held-out cases, indicating that cross-case generalization remains limited. • ARC-Net integrates multiple normal-state SWOT references for flood mapping. • MREA aggregates reference features, and MRCI models current-reference differences. • ARC-Net gains 1.8–5.5 IoU points over the best baseline in each case. • The full model achieves higher IoU than masked-mean and single-reference variants.",
+      "source_db": "CrossRef",
+      "topic": "Flood Risk Assessment and Management",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1569843226006424/pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.srs.2026.100574",
+      "doi": "10.1016/j.srs.2026.100574",
+      "url": "https://doi.org/10.1016/j.srs.2026.100574",
+      "title": "Process-dependent observational limits of Sentinel-2 for predicting soil greenhouse gas fluxes in Mediterranean vineyards",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-25",
+      "published_date": "2026-12",
+      "authors": [
+        "E. Rodrigo",
+        "A. Kovacs",
+        "P. Toledo",
+        "J.M. Martínez",
+        "P. Balda"
+      ],
+      "abstract": "Accurate prediction of soil greenhouse gas (GHG) fluxes remains a major challenge due to the complexity of the biogeochemical processes controlling their production and emission. This study developed and evaluated a multi-source machine learning framework integrating Sentinel-2 satellite observations, soil sensor measurements, meteorological variables, and management information to predict CO 2 , CH 4 , and N 2 O fluxes, as well as Global Warming Potential (GWP), in a Mediterranean vineyard. Three predictor configurations—contemporaneous, historical, and hybrid—were compared to assess whether incorporating antecedent environmental information improved predictive performance. The results revealed substantial differences among the target variables. CO 2 achieved the highest predictive performance, with an R 2 of 0.2474 on the independent test set, followed by GWP (R 2 = 0.2404) and CH 4 , whereas N 2 O showed very limited predictive skill. The contemporaneous configuration achieved the best performance on the independent test set for all four targets, indicating that the historical and hybrid configurations did not provide additional predictive value under the conditions evaluated. Because the CatBoost models were trained using principal components, the feature-importance analysis reflects the importance of these components rather than that of individual original predictors. Therefore, this analysis does not establish the specific contribution of Sentinel-2 to predictive performance, which requires further evaluation using models that exclude optical predictors. Overall, the findings demonstrate that the predictive performance of multi-source models varies among greenhouse gases and that incorporating historical information does not necessarily improve predictions. Future work should investigate the contribution of optical predictors through feature-ablation experiments and assess whether additional measurements of soil biogeochemical conditions can improve the prediction of CH 4 and N 2 O fluxes.",
+      "source_db": "CrossRef",
+      "topic": "Soil Geostatistics and Mapping",
+      "oa_url": "https://doi.org/10.1016/j.srs.2026.100574",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "头版是尼泊尔河道采砂的遥感追踪：用深度学习在三十多年影像里数出采砂加工厂，2023 年全国共 528 处，并与辫状河道简化相对应。另有长江上游梯级水库下泥沙浓度从 2016 年的 235.81 mg/L 降到 2025 年的 66.18 mg/L，以及一个韩国人口普查数据的 R/Python 工具包。",
+    "lead_index": 7,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "夜间人工光（ALAN）与气候如何影响鳞翅目害虫繁殖",
+        "zh_takeaway": "这篇结构化叙述综述汇总了草地贪夜蛾、棉铃虫、小菜蛾等主要鳞翅目害虫的实验和田间证据。升温、降雨与湿度变化、夜间人工光（ALAN）、寄主质量和亚致死杀虫剂暴露，都会通过神经内分泌信号影响繁殖性状。作者讨论了这些影响对性信息素干扰、不育昆虫技术（SIT）和生物防治的意义，并提出气候韧性害虫综合治理的优先方向。",
+        "plain_tech": "夜光只是众多驱动因素之一，且全文是害虫生物学综述，对遥感读者主要是了解 ALAN 的生态影响为何值得关注。",
+        "places": []
+      },
+      {
+        "index": 1,
+        "title_zh": "韩国人口普查数据的 R 和 Python 工具包",
+        "zh_takeaway": "韩国统计数据库接口零散、编码不一致，限制了国际研究者使用。tidycensuskr 和 pycensuskr 提供统一的人口数据与地理边界访问，统一行政编码、变量名和单位，并兼顾边界变更。数据涵盖 2010、2015 和 2020 年普查，含分性别人口、住房类型、收入相关税收和全因死亡率，文中演示了分级设色图和主成分分析。",
+        "plain_tech": "做韩国城市或社会经济研究，可以省掉清洗编码和对齐边界的功夫。夜光数据常要与行政区统计叠加，这类整理好的底表很实用。",
+        "places": [
+          {
+            "name": "韩国",
+            "evidence": "South Korea",
+            "lat": 36.5,
+            "lon": 127.8,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "自然解决方案与 AI 结合：104 项研究的综述",
+        "zh_takeaway": "这篇 PRISMA-ScR 范围综述梳理了 104 项把自然解决方案（NBS）与人工智能结合、涉及气候、空气污染和能源的研究，其中只有七项同时覆盖三个维度。树模型（Random Forest、XGBoost、LightGBM）占主导，U-Net、ResNet、LSTM 等深度学习逐渐出现，SHAP 和 PDP 用于解释。作者指出缺口：跨气候区比较少，干旱和热带地区代表性不足，物理模拟与数据驱动缺少整合，成果难以转化为政策。",
+        "plain_tech": "想知道城市绿化与 AI 预测研究做到了哪一步、哪里还是空白，这篇可以当地图用。它是综述，没有新的实证结论。",
+        "places": []
+      },
+      {
+        "index": 3,
+        "title_zh": "德国：城市形态与人群脆弱性如何叠加决定热暴露",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "德国",
+            "evidence": "Germany",
+            "lat": 51.2,
+            "lon": 10.4,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title_zh": "杭州街区建筑与绿地配置，如何兼顾固碳与制冷节能",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "杭州",
+            "evidence": "Hangzhou",
+            "lat": 30.27,
+            "lon": 120.16,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "两个超大城市的人为热对热岛的影响：按局地气候区分析",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 6,
+        "title_zh": "城市群空间竞争：结合土地适宜性的多情景模拟框架",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 7,
+        "title_zh": "深度学习追踪尼泊尔河道采砂：加工厂 2015–2020 年达峰",
+        "zh_takeaway": "研究用 Sentinel-2 和 Landsat 影像训练 Attention U-Net，把采砂加工厂当作采矿活动的指示物，绘制 1990 至 2023 年五条河流的分布。加工厂面积在 2015 至 2020 年达到峰值，之后下降，作者认为可能与监管收紧有关；2023 年共检出 528 处。加工厂面积与全国建成区面积相关（r = 0.92），与公路长度相关（r = 0.84）。加工厂所在的辫状河段，开采开始后辫状指数下降 25%–59%，上游参照段下降 9%–44%。",
+        "plain_tech": "非法采砂很难靠实地巡查摸清，这篇给出了一个只用免费影像就能逐年盘点的办法。做基建、建成区扩张与资源治理的人，可以把“加工厂面积”当作建设活动的代理指标。",
+        "places": [
+          {
+            "name": "尼泊尔",
+            "evidence": "Nepal",
+            "lat": 28.39,
+            "lon": 84.12,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "长江上游梯级水库下，泥沙浓度十年间明显下降",
+        "zh_takeaway": "研究把 Sentinel-2 影像与水文观测结合，用机器学习反演攀枝花至白鹤滩梯级河段的悬沙浓度（SSC），按 2-km 分段制图。83% 的河段显著下降，河段平均 SSC 从 2016 年的 235.81 ± 76.52 mg/L 降到 2025 年的 66.18 ± 28.59 mg/L。白鹤滩初次蓄水时，全河段比 2020 年下降 51%。",
+        "plain_tech": "水文站只能给出断面数据，这里补上了沿河连续的空间分布。研究水库或流域人类活动影响的人，可以借鉴这种分段反演的思路。",
+        "places": [
+          {
+            "name": "长江上游",
+            "evidence": "upper Yangtze",
+            "lat": 28.0,
+            "lon": 102.5,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title_zh": "洞庭湖、鄱阳湖等四湖：有河流入的湖泊水体透明度波动更大",
+        "zh_takeaway": "研究用 Landsat 数据分析 1984 年以来水体透明度（Zsd）及其与气候、土地利用和景观格局的关系，对象是洞庭湖、鄱阳湖两个过水湖和白洋淀、衡水湖两个非过水湖。过水湖的 Zsd 变化和空间异质性更大，年际趋势呈先达峰后下降。作者还量化了驱动因素及其对气候的时滞效应。",
+        "plain_tech": "说明同样是湖泊，水系连通与否会改变主要驱动因素，做区域水环境研究时需要先分型再分析。摘要没有给出具体数字，细节要看全文。",
+        "places": [
+          {
+            "name": "洞庭湖",
+            "evidence": "Dongting",
+            "lat": 29.3,
+            "lon": 112.9,
+            "scope": "point"
+          },
+          {
+            "name": "鄱阳湖",
+            "evidence": "Poyang",
+            "lat": 29.1,
+            "lon": 116.3,
+            "scope": "point"
+          },
+          {
+            "name": "白洋淀",
+            "evidence": "Baiyangdian",
+            "lat": 38.9,
+            "lon": 115.9,
+            "scope": "point"
+          },
+          {
+            "name": "衡水湖",
+            "evidence": "Hengshui",
+            "lat": 37.6,
+            "lon": 115.6,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title_zh": "UBDINO：把地形和 DINOv3 结合，画复杂地形下的城市边界",
+        "zh_takeaway": "针对地形让城市边界形态差异很大的问题，作者在 DINOv3 编码器中加入频率交互适配器，并融合 RGB 影像与高程，坡度可选。在 HNUB2018 留出城市的测试中，低、中、高起伏地形组的城市 IoU 分别为 73.95 ± 0.13%、68.92 ± 2.14% 和 70.02 ± 1.68%。中、高起伏组排名第一，低起伏组排名第二。",
+        "plain_tech": "山地城市的边界常被通用模型画糊，这里说明把高程当输入是有用的。局限是这是算法论文，对不做建模的读者主要是了解可用的边界数据思路。",
+        "places": []
+      },
+      {
+        "index": 11,
+        "title_zh": "中欧龙计划二十年：多卫星数据融合的回顾与路线图",
+        "zh_takeaway": "ESA 与中国科技部自 2004 年起合作的龙计划，这篇文章系统评估了中欧卫星数据协同的做法，包括重建高密度物候周期、减少云干扰和反演生物物理参数。作者认为深度数据融合和 AI 驱动的虚拟星座，有潜力用于农业、冰冻圈、海洋、林业和城市观测，并给出技术路线图。",
+        "plain_tech": "是一篇综述和展望，没有新结果。想了解中欧多源数据怎么配合使用的人可以快速浏览。",
+        "places": []
+      },
+      {
+        "index": 12,
+        "title_zh": "ARC-Net：用多个正常期参照，从 SWOT 数据绘制洪水范围",
+        "zh_takeaway": "洪水信号难与长期地表特征区分，单一参照影像又不够可靠。ARC-Net 把多个同轨正常期影像当作互补的空间参照，自适应聚合并建模洪水期与正常期的差异。在 Chinon、Owensboro、Porto Alegre 和 Farkadona 四个案例中，平均 IoU 分别为 0.916、0.818、0.779 和 0.647，比最强对比方法高 1.8–5.5 个百分点。留一案例评估显示不同案例间表现差异很大。",
+        "plain_tech": "对做灾害与暴露研究的人，这篇说明洪水范围制图仍受案例影响较大，不宜直接套用。",
+        "places": []
+      },
+      {
+        "index": 13,
+        "title_zh": "Sentinel-2 预测葡萄园土壤温室气体通量：能力有限",
+        "zh_takeaway": "研究把 Sentinel-2、土壤传感器、气象和管理信息输入 CatBoost，预测地中海葡萄园的 CO 2、CH 4、N 2 O 通量及全球增温潜势（GWP）。CO 2 的独立测试 R 2 最高，为 0.2474，GWP 为 0.2404，N 2 O 几乎没有预测力。加入历史信息没有带来额外收益，且作者说明该分析不能确定 Sentinel-2 的具体贡献。",
+        "plain_tech": "提醒我们遥感加机器学习并不总能预测小尺度排放。做相关研究时，对 R 2 这类结果要保持谨慎。",
+        "places": []
+      }
+    ]
+  }
+}
