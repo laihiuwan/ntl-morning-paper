@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-28",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.1016/j.envpol.2026.129792",
+      "doi": "10.1016/j.envpol.2026.129792",
+      "url": "https://doi.org/10.1016/j.envpol.2026.129792",
+      "title": "Artificial light at night reshapes day-night transcriptomics in Dascyllus aruanus damselfish",
+      "journal": "Environmental Pollution",
+      "track": "ntl",
+      "created_date": "2026-12-27",
+      "published_date": "2026-12",
+      "authors": [
+        "Shachaf Ben-Ezra",
+        "Dana Sagi",
+        "Jasmin Lynn Mellijor",
+        "Saki Harii",
+        "Frederic Sinniger"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.scs.2026.108241",
+      "doi": "10.1016/j.scs.2026.108241",
+      "url": "https://doi.org/10.1016/j.scs.2026.108241",
+      "title": "Spatial Heterogeneity and Influencing Mechanisms of Urban Vitality and Carbon Emissions: An Explainable Machine Learning Approach",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-26",
+      "published_date": "2026-12",
+      "authors": [
+        "Shukai Zhang",
+        "Wanghui Xue",
+        "Chengzhi Yu",
+        "Shuang Liang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Energy, Environment, Economic Growth",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.scs.2026.108252",
+      "doi": "10.1016/j.scs.2026.108252",
+      "url": "https://doi.org/10.1016/j.scs.2026.108252",
+      "title": "Cooling and warming of green spaces along China’s aridity gradient",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-24",
+      "published_date": "2026-12",
+      "authors": [
+        "Cheng Wang",
+        "Jingyuan Chen",
+        "Zhiqiang Gan",
+        "Dan Li",
+        "Yunbin Zhang"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1080/17538947.2026.2783012",
+      "doi": "10.1080/17538947.2026.2783012",
+      "url": "https://doi.org/10.1080/17538947.2026.2783012",
+      "title": "An InSAR-based framework for full-range deformation monitoring and multi-scale attribution of flood-defense levees: a case study of Zhuhu Polder Levee, Poyang Lake",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-22",
+      "published_date": "2026-12-22",
+      "authors": [
+        "Hua Gao",
+        "Xianghui Mai",
+        "Simeng Peng",
+        "Mingsheng Liao",
+        "Hui Lin"
+      ],
+      "abstract": "Polder levees are critical flood-defense infrastructures, yet earth-rock levees on soft foundations are susceptible to differential settlement and deformation under complex hydrological and geotechnical conditions. Conventional geodetic monitoring provides sparse spatial coverage, and existing InSAR-based levee studies lack quantitative attribution of multi-scale deformation drivers. This study proposes an InSAR-based framework integrating full-range deformation monitoring and multi-scale attribution, applied to the Zhuhu Polder Levee at Poyang Lake. Three years of Sentinel-1A observations (December 2022–November 2025) were processed with SBAS-InSAR to retrieve continuous time-series deformation along the entire levee. By integrating UAV-derived topography, hydrological observations, and field investigations, Pearson correlation analysis and multi-scale Geographically Weighted Regression (MGWR) quantified deformation heterogeneity. Over 90% of the monitoring points exhibit stable deformation rates ranging from −10 to 10 mm/yr. Within the middle curved section with prominent subsidence, the maximum subsidence rate reaches −15.01 mm/yr. Seasonal water-level fluctuations significantly correlate with levee deformation in partial segments, especially in curved reaches. The MGWR model achieves an R2 of 0.7675, revealing spatially varying associations of curvature and elevation with deformation rate. The framework offers insights for hazard identification, targeted maintenance, and adaptive flood-risk management of similar infrastructures.",
+      "source_db": "CrossRef",
+      "topic": "Synthetic Aperture Radar (SAR) Applications and Techniques",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/17538947.2026.2783012?needAccess=true",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/15481603.2026.2780348",
+      "doi": "10.1080/15481603.2026.2780348",
+      "url": "https://doi.org/10.1080/15481603.2026.2780348",
+      "title": "Adapting global land-cover products to map fluvial sediment with incremental learning: an Amazon Basin case study",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-22",
+      "published_date": "2026-12-22",
+      "authors": [
+        "Qiuyang Chen",
+        "Simon M. Mudd",
+        "Chenyu Zhang",
+        "Mikael Attal"
+      ],
+      "abstract": "Understanding how river-corridor sediment responds to land-cover disturbance requires consistent maps of fluvial sediment and surrounding land cover. Yet large-scale automated river mapping remains dominated by water/non-water segmentation, while the available global sediment-bar product does not consistently capture smaller in-channel sediment surfaces. Land-use and land-cover (LULC) products offer an alternative: their bare-land class often captures these surfaces while retaining broader land-cover information, but must be refined to distinguish fluvial sediment from spectrally similar bare surfaces. Here, we develop and evaluate an incremental-learning workflow that first learns broad land-cover classes from LULC labels and then uses targeted annotations to split the bare-land class into fluvial sediment and other bare surfaces. We apply the workflow to Sentinel-1 and Sentinel-2 image samples distributed across the Amazon Basin, using initial labels from ESRI Land Cover, Google Dynamic World (DW) and ESA WorldCover. The method captures fluvial sediment as both naturally transported and anthropogenically disturbed material, such as from artisanal gold mining. Across U-Net, DeepLabV3+ and SegFormer-B2, the targeted incremental stage generally improved fluvial-sediment segmentation compared with direct fine-tuning, with benefits extending across model architectures and training patch sizes. The best-performing SegFormer-B2 configuration using DW initial labels achieved a pooled fluvial-sediment Intersection over Union (IoU) of 0.638 across five validation folds. In the independent test set, median sediment IoU across the three SegFormer-B2 configurations was 0.787 in fluvial scenes, 0.748 in mixed scenes containing sediment and other bare surfaces, and 0.656 overall. The workflow delineated sediment well in most sampled fluvial scenes at 2–3% reference sediment cover. Across the broader range of test settings, mapping was most consistent above 3% cover. False positives along industrial settling-pond margins and on apparently disconnected floodplain deposits show where checking channel connectivity matters before using mapped sediment extent to assess river corridor change.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "oa_url": "https://doi.org/10.1080/15481603.2026.2780348",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/tgrs.2026.3768218",
+      "doi": "10.1109/tgrs.2026.3768218",
+      "url": "https://doi.org/10.1109/tgrs.2026.3768218",
+      "title": "Spatio-Temporal Representation Enhancement for Continuous Building Change Detection from Satellite Image Time Series",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-25",
+      "published_date": "2026",
+      "authors": [
+        "Hongteng He",
+        "Tao Wang",
+        "Min Gan",
+        "George N. Papageorgiou",
+        "C. L. Philip Chen"
+      ],
+      "abstract": "Continuous building change detection from satellite image time series aims to identify temporal changes in builtup areas while maintaining accurate building representations across multiple timestamps. Existing methods have made progress through temporal feature aggregation and multi-task learning, but the shared feature space may still suffer from temporal ambiguity, semantic-spatial misalignment, weak intermediate constraints, and sensitivity to non-structural appearance variations. To address these issues, this paper develops a shared spatio-temporal representation enhancement framework, termed STRE-CD, for segmentation-aware continuous building change detection. First, consensus-difference temporal feature refinement separates temporal consensus from relative deviations to improve temporal consistency and change sensitivity. Second, deformable hierarchical cross-scale interaction aligns high-level semantic features with low-level structural cues. Third, intermediate-scale deep supervision directly calibrates building-aware intermediate representations. Finally, dual-view pixel prototype contrastive learning regularizes the shared feature distribution under appearance perturbations without increasing inference cost. Experiments were conducted on SpaceNet 7, WUSU, and TSCD. The results showed that enhancing shared representations benefited both building segmentation and change detection, with task-dependent contributions from each component.",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/tgrs.2026.3768343",
+      "doi": "10.1109/tgrs.2026.3768343",
+      "url": "https://doi.org/10.1109/tgrs.2026.3768343",
+      "title": "Physics-Guided Machine Learning: A Novel Framework for Nadir-View Land Surface Temperature Retrieval",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-25",
+      "published_date": "2026",
+      "authors": [
+        "Ruoyi Zhao",
+        "Wenping Yu",
+        "Longlong Zhang",
+        "Shuangjie Wang",
+        "Meng Liu"
+      ],
+      "abstract": "Remote sensing retrieving has become a primary approach to obtain large-scale land surface temperature (LST) data. Although numerous thermal infrared-based algorithms have been developed, LST products remain susceptible to both persisted cloud gaps and radiometric inconsistencies induced by variations in the viewing zenith angle (VZA). Compared with cloud-related issues, the impact of VZA on LST retrieval accuracy has received limited attention, particularly for sensors with large viewing angles. The FY-3D satellite, characterized by the MERSI-II and a maximum VZA of 69.08°, thus offers a representative platform for assessing the significant impact of VZA uncertainty on the consistency of retrieved LST at the pixel level. To address this issue, a novel LST retrieval framework, termed SW-RF, is proposed by coupling the traditional split-window (SW) algorithm with a random forest (RF) model constrained by physical radiative transfer simulations. This framework directly normalizes LST observations acquired under different VZAs to nadir viewing conditions, thereby improving spatial consistency and comparability between satellite-derived and ground-based measurements. Algorithm performance was evaluated using MODTRAN simulated datasets under diverse atmospheric and surface conditions. Compared with the conventional SW and RF algorithms, the SW-RF method improves overall retrieval accuracy by approximately 40% and 20%, respectively, with improvements reaching 48% and 16% for VZAs exceeding 60°. Validation using in situ measurements from the HiWATER site further confirms the effectiveness of the proposed approach, showing a notable reduction in retrieval bias under both daytime and nighttime conditions. These results demonstrate that the SW-RF algorithm effectively mitigates uncertainties induced by VZA, enhances retrieval robustness under large viewing angles, and provides a reliable methodological basis for the development of consistent FY-3D LST products.",
+      "source_db": "CrossRef",
+      "topic": "Calibration and Measurement Techniques",
+      "oa_url": "https://doi.org/10.1109/tgrs.2026.3768343",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/15481603.2026.2775693",
+      "doi": "10.1080/15481603.2026.2775693",
+      "url": "https://doi.org/10.1080/15481603.2026.2775693",
+      "title": "AE-transformer: enhancing winter wheat multi-index forecasting by modeling cross-variable dependencies in remote sensing and environmental time series",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-22",
+      "published_date": "2026-12-22",
+      "authors": [
+        "Shiyu Li",
+        "Hong Wan",
+        "Peng Guo",
+        "Yumeng Liu",
+        "Jingyao Zheng"
+      ],
+      "abstract": "Remote sensing vegetation indices provide continuous observations of crop condition, but forecasting their future trajectories remains challenging because vegetation dynamics reflect both temporal persistence and multivariate environmental variability. Conventional multivariate time-series models mainly emphasize dependencies across time steps, while cross-variable information between vegetation indices and environmental drivers is often represented only implicitly. To address this limitation, we developed the Agricultural-Environmental Transformer (AE-Transformer) for 16-day-ahead forecasting of five winter wheat vegetation indices. The model uses ten consecutive 16-day observations of five vegetation indices and five ERA5-Land environmental factors as input, applies nonlinear embedding and positional encoding, and reorients the encoded representation before self-attention to emphasize variable-oriented dependencies. The model was evaluated using more than two decades of MODIS vegetation-index and ERA5-Land data from the North China Plain. As supporting analyses, random-forest combination models quantified the joint explanatory value of environmental factors, while partial least squares structural equation modeling characterized lagged statistical associations across phenological stages. Environmental combinations consistently provided greater explanatory power than single factors, with the strongest multivariate effects occurring during the heading-to-grain-filling stage. AE-Transformer achieved the lowest macro-averaged test nRMSE (0.081) and the highest R2 (0.768) among the evaluated forecasting models, including Transformer, LSTM, iTransformer, TimeXer, and SOFTS, with particularly clear advantages during heading-to-grain-filling and maturity. Lagged associations further showed pronounced stage dependence, with the strongest antecedent environmental association during heading-to-grain-filling. These findings highlight how task-adapted integration of vegetation and environmental time series can help extend regional crop monitoring from describing current conditions to anticipating future changes.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2775693?needAccess=true",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1080/17538947.2026.2783920",
+      "doi": "10.1080/17538947.2026.2783920",
+      "url": "https://doi.org/10.1080/17538947.2026.2783920",
+      "title": "Multimodal geolocation inference for address-associated images leveraging multi-geometry spatial constraints",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-26",
+      "published_date": "2026-12-26",
+      "authors": [
+        "Zengli Wang",
+        "Sishuo Xie",
+        "Linfang Ding",
+        "Jiaxin Jin"
+      ],
+      "abstract": "Daily social media posts combining textual addresses with site photos provide vital information for societal observation, emergency response, and disaster rescue. Extracting precise geographic locations from these unstructured streams remains challenging. Traditional geocoding suffers from the ‘point-for-region’ approximation for coarse addresses, while unconstrained image localization fails due to visual ambiguity in standardized urban landscapes. To address these limitations, we propose the Image Localization and Address Text Constraints-based Multimodal Geolocation Method (ILATC). The method integrates address geocoding with image localization through a three-stage framework: First, unstructured addresses are converted into multi-geometry topological units (points, lines, polygons) acting as spatial priority masks to prune the visual search space; Second, global features are extracted using DINOv2 to retrieve Top-K candidate images within constrained domains; Third, a spatial consistency score derived from the address geometry and a visual matching score derived from the DINOv2 descriptors are adaptively fused. Experiments on a dataset constructed in a Chinese city show that ILATC outperforms both single-modality baselines under the four evaluated spatial configurations, indicating that multi-geometry masks substantially reduce visual ambiguity and improve geolocation accuracy in the tested area. These results provide a controlled baseline for future extensions to cross-city benchmarks and naturally occurring user text.",
+      "source_db": "CrossRef",
+      "topic": "Advanced Image and Video Retrieval Techniques",
+      "oa_url": "https://doi.org/10.1080/17538947.2026.2783920",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1109/mgrs.2026.3759707",
+      "doi": "10.1109/mgrs.2026.3759707",
+      "url": "https://doi.org/10.1109/mgrs.2026.3759707",
+      "title": "DisasterMM: An event-centric multiview multimodal benchmark for comprehensive disaster understanding",
+      "journal": "IEEE Geoscience and Remote Sensing Magazine",
+      "track": "top_rs",
+      "created_date": "2026-12-25",
+      "published_date": "2026",
+      "authors": [
+        "Xiaokang Zhang",
+        "Chufeng Zhou",
+        "Leyan Ou",
+        "Ruixiang Yu",
+        "Jiazhen Xu"
+      ],
+      "abstract": "Foundation models, especially multimodal large language models (MLLMs), are advancing disaster analysis from visual detection and recognition toward disaster understanding and response. However, existing benchmarks mainly focus on visual task evaluation, providing limited insights into disaster event understanding across different observation views. To address this gap, we present DisasterMM, an event-centric multiview multimodal benchmark covering 51 real-world events across eight disaster types. DisasterMM organizes images and textual annotations around individual events, associating complementary overhead, temporal-change, and onsite observations within each event. It contains largesize remote sensing imagery and on-site images collected from online sources, along with specially designed question-answer pairs, captions, and reference reports. To evaluate comprehensive disaster event understanding, we propose a novel event-level assessment system across six dimensions, covering disaster perception, on-site response, and cross-view evidence integration. We benchmark 10 representative MLLMs under this framework. The evaluation results show that current MLLMs exhibit promising cross-view integration capabilities but struggle to constrain their interpretations to the available evidence, leading to unsupported conclusions and anchoring-induced hallucinations. These results highlight the gap between multimodal perception and comprehensive event understanding and provide insights for developing disaster-specific foundation models. The benchmark will be released at DisasterMM (https://huggingface.co/CAPTAIN-RS).",
+      "source_db": "CrossRef",
+      "topic": "Multimodal Machine Learning Applications",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天最值得读的是鄱阳湖诸湖圩堤的 InSAR 监测：三年 Sentinel-1A 数据显示超过 90% 的监测点形变稳定，中段弯道最大沉降速率达 −15.01 mm/yr。另有一篇夜光相关的研究发现人工夜间光照改变了豆娘鱼的昼夜转录组，其余多为城市热环境、建筑变化检测与灾害多模态基准。",
+    "lead_index": 3,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "人工夜间光照改变豆娘鱼的昼夜转录组",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 1,
+        "title_zh": "城市活力与碳排放的空间异质性：可解释机器学习",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 2,
+        "title_zh": "沿中国干旱度梯度的绿地降温与增温效应",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 3,
+        "title_zh": "InSAR 监测鄱阳湖圩堤：超九成点位稳定，弯道段沉降最明显",
+        "zh_takeaway": "研究针对软土地基上的堤防沉降难以全线监测的问题，用 2022 年十二月至 2025 年十一月的 Sentinel-1A 数据做 SBAS-InSAR，并结合无人机地形、水文观测与实地调查，用 Pearson 相关和 MGWR 分析形变的空间异质性。超过 90% 的监测点形变速率在 −10 到 10 mm/yr 之间，中段弯道最大沉降速率为 −15.01 mm/yr。MGWR 的 R2 为 0.7675，曲率和高程与形变速率的关联随位置变化。",
+        "plain_tech": "堤防传统上靠稀疏的大地测量点，InSAR 能一次覆盖整条线。做基础设施或洪水风险研究的人可以借用“InSAR 加 MGWR”的归因思路，但这里的关联不等于因果。",
+        "places": [
+          {
+            "name": "鄱阳湖",
+            "evidence": "Poyang Lake",
+            "lat": 29.1,
+            "lon": 116.3,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title_zh": "用增量学习把全球土地覆盖产品改造成河流沉积物地图",
+        "zh_takeaway": "研究问题是现有全球沉积物产品抓不住较小的河道内沉积表面。作者先用 ESRI Land Cover、Google Dynamic World 和 ESA WorldCover 的标签学习大类，再用少量标注把裸地类拆成河流沉积物与其他裸地，应用于亚马孙流域的 Sentinel-1 和 Sentinel-2 样本。使用 DW 初始标签的 SegFormer-B2 在五折验证中的沉积物 IoU 为 0.638，独立测试中位 IoU 在河流场景为 0.787。",
+        "plain_tech": "不想从零标注的人，可以拿现成的土地覆盖产品当起点，再补少量标注细分某一类。作者也提醒，工业沉淀池边缘会出现误判，用之前要核查河道连通性。",
+        "places": [
+          {
+            "name": "亚马孙流域",
+            "evidence": "Amazon Basin",
+            "lat": -4.0,
+            "lon": -62.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "连续建筑变化检测：强化时空共享表示的 STRE-CD",
+        "zh_takeaway": "研究针对卫星影像时间序列中建筑变化检测的时间歧义、语义与空间错位等问题，提出 STRE-CD 框架，包含共识差异时序特征精炼、可变形跨尺度交互、中间尺度深监督和双视角像素原型对比学习。实验在 SpaceNet 7、WUSU 和 TSCD 上进行。结果显示增强共享表示同时有利于建筑分割和变化检测，各组件贡献因任务而异。",
+        "plain_tech": "做城市扩张研究的人关心的是逐期建筑是否一致，这类方法就是为减少相邻时相之间的“假变化”。摘要没有给出具体精度数字，需要读全文才能判断提升幅度。",
+        "places": []
+      },
+      {
+        "index": 6,
+        "title_zh": "风云三号地表温度反演：把大视角观测校正到天底视角",
+        "zh_takeaway": "热红外地表温度（LST）产品受云和视角天顶角（VZA）影响，FY-3D 的 MERSI-II 最大 VZA 为 69.08°。作者把传统分裂窗算法与受辐射传输模拟约束的随机森林耦合，提出 SW-RF，把不同 VZA 的观测归一化到天底。基于 MODTRAN 模拟，整体精度比传统 SW 和 RF 分别提升约 40% 和 20%，VZA 超过 60° 时分别为 48% 和 16%。HiWATER 站点验证显示昼夜偏差均下降。",
+        "plain_tech": "做城市热环境的人拿到边缘扫描的 LST 时，要留意视角不同带来的系统差异。这个方法主要在模拟数据上验证，实地验证只有一个站点。",
+        "places": []
+      },
+      {
+        "index": 7,
+        "title_zh": "AE-Transformer：用植被指数与环境变量预测冬小麦未来 16 天长势",
+        "zh_takeaway": "研究要提前 16 天预测冬小麦的五种植被指数，输入为十个连续的 16-day 观测和五个 ERA5-Land 环境因子，并在自注意力前重排表示以突出变量间依赖。数据为华北平原二十多年的 MODIS 和 ERA5-Land。AE-Transformer 的宏平均测试 nRMSE 为 0.081，R2 为 0.768，优于 Transformer、LSTM、iTransformer、TimeXer 和 SOFTS。",
+        "plain_tech": "对不做农业的读者，主要看点是把环境驱动因子显式放进时序预测的思路。结果是预测精度，不是对气象因素作用的因果解释。",
+        "places": [
+          {
+            "name": "华北平原",
+            "evidence": "North China Plain",
+            "lat": 36.0,
+            "lon": 116.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "地址文字加街景照片：多几何约束提升图像定位精度",
+        "zh_takeaway": "社交媒体里常有文字地址配现场照片，但传统地理编码对粗地址只给一个点，纯图像定位又容易被相似的城市景观混淆。ILATC 先把地址转成点、线、面的拓扑单元作为空间掩膜，再用 DINOv2 在限定范围内检索 Top-K 候选图，最后融合空间一致性与视觉匹配得分。在中国某城市构建的数据集上，四种空间配置下均优于两种单模态基线。",
+        "plain_tech": "做社媒数据空间化的人可借用“先用文字缩小范围，再用图像精定位”的流程。目前只在一个城市的受控数据集上测试，还不能说明跨城市表现。",
+        "places": []
+      },
+      {
+        "index": 9,
+        "title_zh": "DisasterMM：多视角多模态灾害理解基准，大模型常下“无依据结论”",
+        "zh_takeaway": "现有基准多测视觉任务，缺少跨观测视角的灾害事件理解评估。DisasterMM 覆盖 eight 种灾害类型的 51 个真实事件，把俯视、时序变化和现场图像与问答、描述和参考报告关联，并提出六个维度的事件级评估。对 10 个 MLLM 的测试显示，它们跨视角整合能力尚可，但难以把解释限制在已有证据内，出现无依据结论和锚定性幻觉。",
+        "plain_tech": "想用多模态大模型读灾害影像的人，这篇是一个提醒：模型看起来会综合信息，却容易编造证据之外的东西。使用它的输出做判断前需要人工核对。",
+        "places": []
+      }
+    ]
+  }
+}
