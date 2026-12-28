@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-29",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.1016/j.egyr.2026.110078",
+      "doi": "10.1016/j.egyr.2026.110078",
+      "url": "https://doi.org/10.1016/j.egyr.2026.110078",
+      "title": "The impact of night-time economy on the energy- economy-environment system: Evidence from Chinese cities",
+      "journal": "Energy Reports",
+      "track": "ntl",
+      "created_date": "2026-12-26",
+      "published_date": "2026-12-26",
+      "authors": [
+        "Xinyu Wang",
+        "Xuhao Hu",
+        "Xiao Liu",
+        "Zihui Feng"
+      ],
+      "abstract": "The rapid expansion of the night-time economy has become a prominent feature of urban development, extending activity hours and stimulating consumption, yet its implications for the coordinated development of the energy, economic, and environmental systems remain insufficiently understood. This study investigates the relationship between the night-time economy (NTE) and the Energy–Economy–Environment (3E) system using a balanced panel of 282 prefecture-level cities in China from 2006 to 2023. Nighttime light data measure NTE, while the 3E system is evaluated by integrating its energy, economic, and environmental subsystems. A two-way fixed-effects model examines the baseline relationship, complemented by an instrumental variable approach and multiple robustness tests, together with mediation and moderation models and a Spatial Durbin Model with alternative weight matrices. The results show that NTE is positively associated with the coordinated development of the 3E system. Subsystem decomposition indicates that NTE improves the economic and environmental subsystems, while no statistically detectable effect is found for the energy subsystem. Digital infrastructure partially mediates the relationship, representing a plausible transmission channel, while transportation infrastructure negatively and employment servitization positively moderate it. The association is stronger in non-resource-based cities, cities under stricter environmental oversight, northern cities, and cities with net population inflow. Spatial analysis reveals a positive direct effect but a negative indirect effect, consistent with resource-siphoning competition among cities, although its net magnitude is sensitive to the weight matrix. These findings underscore the importance of digital development, infrastructure planning, employment restructuring, and regional coordination in promoting the sustainable development of the night-time economy.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.ijdrr.2026.106652",
+      "doi": "10.1016/j.ijdrr.2026.106652",
+      "url": "https://doi.org/10.1016/j.ijdrr.2026.106652",
+      "title": "Satellite-observed functional recovery after heavy rainfall and flooding: A VIIRS Black Marble framework for correcting business-interruption duration",
+      "journal": "International Journal of Disaster Risk Reduction",
+      "track": "ntl",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12",
+      "authors": [
+        "Kidoo Park",
+        "Hae Kang Shin",
+        "Yuna Song",
+        "Younghun Jung"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1177/23998083261520743",
+      "doi": "10.1177/23998083261520743",
+      "url": "https://doi.org/10.1177/23998083261520743",
+      "title": "When places meet pedals: Alignment of POI-based popular times and shared micromobility patterns",
+      "journal": "Environment and Planning B: Urban Analytics and City Science (EPB)",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12-28",
+      "authors": [
+        "Dan Qiang",
+        "Grant McKenzie"
+      ],
+      "abstract": "Urban function and human mobility are two critical components that implicitly define urban regions, reveal economic shifts, and pinpoint where and when services are needed. Traditional points of interest (POI) research relies on semantic labels (e.g., “restaurant” or “museum”), which can reveal the meaning of a location but cannot reveal when the location is actually in use. More importantly, such labels do not capture how visitation varies over time. This study examines the spatial and temporal alignment between POI-based popular times (PBPT) and shared micromobility patterns (SMP) of three modes (docked bikeshare, dockless e-bikes, and e-scooters) in Washington, D.C., identifying regions where particular modes preferentially align with specific POI types. We measure temporal alignment using cosine similarity and spatial alignment using Earth Mover’s Distance (EMD). Our analysis shows that both temporal and spatial alignment vary by mode. Docked bikeshare matches PBPT peaks in central business districts during weekday mornings, whereas dockless modes correlate more with evening leisure/nightlife areas. Results also reveal mode-specific POI preferences: dockless modes align most strongly with outdoor landmarks and tourist-oriented areas near the National Mall, as well as with dining and nightlife districts in inner-core neighborhoods, whereas docked bikeshare aligns more closely with transportation hubs and business-oriented destinations in downtown areas. By integrating fine-grained urban rhythms with multimodal micromobility analytics, this study offers valuable insights for sustainable transportation planning and micromobility infrastructure optimization.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天只有两篇带摘要的新文：一项用夜间灯光衡量夜间经济的面板研究发现，夜间经济与中国城市的能源—经济—环境协调发展正相关；另一项在华盛顿特区对照 POI 热门时段与共享微出行，发现不同方式对应不同的城市节律。另有一篇用 VIIRS Black Marble 看洪涝后功能恢复的论文，暂无摘要。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "夜间经济与中国城市能源—经济—环境系统协调发展正相关",
+        "zh_takeaway": "研究问题是夜间经济（NTE）如何影响能源—经济—环境（3E）系统的协调发展。作者用 2006 到 2023 年 282 个 prefecture-level cities 的平衡面板，以 Nighttime light 数据衡量 NTE，采用 two-way fixed-effects model，并辅以工具变量、中介与调节模型和 Spatial Durbin Model。结果显示 NTE 与 3E 协调发展正相关，经济和环境子系统改善，能源子系统未检测到统计上显著的效应；数字基础设施部分中介，非资源型城市和环境监管更严的城市中关联更强。",
+        "plain_tech": "想用夜光代理夜间活动的人，可以参考它怎样把 NTE 接入城市面板回归，并用工具变量和空间模型检验。局限是作者自己也说，空间溢出的净大小对权重矩阵敏感。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "China",
+            "lat": 35.5,
+            "lon": 104.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "用 VIIRS Black Marble 校正洪涝后营业中断时长",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 2,
+        "title_zh": "共享单车与电动滑板车各自对应不同类型的城市活动热点",
+        "zh_takeaway": "研究问题是 POI 热门时段（PBPT）与共享微出行模式（SMP）在时间和空间上如何对齐。作者以 Washington, D.C. 的 docked bikeshare、dockless e-bikes 和 e-scooters 为对象，用 cosine similarity 衡量时间对齐，用 Earth Mover’s Distance（EMD）衡量空间对齐。结果显示对齐程度随方式而异：docked bikeshare 在工作日早晨与中心商务区的高峰吻合，dockless 方式则更多对应傍晚的休闲和夜生活区域。",
+        "plain_tech": "它给了一种不靠语义标签、而是靠“什么时候有人来”来刻画城市功能的办法，做活动节律或夜间经济研究的人可以直接借来比对不同数据源的时间曲线。",
+        "places": [
+          {
+            "name": "华盛顿特区",
+            "evidence": "Washington, D.C.",
+            "lat": 38.91,
+            "lon": -77.04,
+            "scope": "point"
+          }
+        ]
+      }
+    ]
+  }
+}
