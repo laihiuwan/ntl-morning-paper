@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-30",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.22440/wjae.12.2.1",
+      "doi": "10.22440/wjae.12.2.1",
+      "url": "https://doi.org/10.22440/wjae.12.2.1",
+      "title": "Monitoring Economic Activity with Nighttime Lights in Turkish Provinces Affected by the February 6, 2023 Eartquakes",
+      "journal": "World Journal of Applied Economics",
+      "track": "ntl",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12-28",
+      "authors": [
+        "Ferhat Apaydın"
+      ],
+      "abstract": "An increase in nighttime lights (NTL) after a natural disaster is often taken as evidence of economic recovery. This study, using a panel of 81 provinces from January 2019 to December 2025, tests this consideration for the February 6, 2023 earthquakes centred on the Kahramanmaraş and Hatay provinces of Turkey. The analysis combines difference-in-differences (DiD) estimation, a dose-response specification based on damage intensity, and an event study using NTL, industrial electricity consumption, firm entry and exit counts, and the stock of cash loans within a single framework. Despite a 10% higher NTL in the earthquake provinces than in control provinces, a validation model shows that the partial association between NTL and industrial electricity demand is negative both before and after the earthquakes. This finding suggests the divergence is not a temporary, disaster-specific phenomenon but a structural characteristic, consistent with the interpretation that the rise in NTL reflects illumination from reconstruction and shelter activity rather than industrial production. Because the parallel trends assumption is rejected in the pre-earthquake period and the control group is not insulated from indirect effects, the findings describe a consistent divergence across indicators rather than definitive causal effects.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3390/su0003766847",
+      "doi": "10.3390/su0003766847",
+      "url": "https://doi.org/10.3390/su0003766847",
+      "title": "Effects of Dynamic Street Lighting on Pedestrians’ Perceived Safety: Online Video and Virtual Reality Study",
+      "journal": "Sustainability",
+      "track": "ntl",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12-28",
+      "authors": [
+        "Jingyuan Shen",
+        "Ryan Sharston",
+        "Read Hayes",
+        "Hyo Kang"
+      ],
+      "abstract": "Dynamic street lighting has been proposed as a sustainable alternative to conventional static lighting, offering the potential to reduce energy consumption and nighttime light pollution by adapting illumination to pedestrian presence and contextual needs. While prior studies have explored its potential for energy efficiency, relatively little is known about whether dynamic lighting can support levels of perceived safety comparable to those of conventional static lighting. To this end, this study examined the effects of dynamic lighting transitions on perceived safety through two complementary experiments: an online video-based study (n = 52) and an immersive virtual reality (VR) study (n = 46). Static lighting conditions varied in brightness (bright vs. dim) and correlated color temperature (CCT; white vs. yellow), while dynamic conditions incorporated transitions between these states. Among four dynamic conditions, the transition from dim white to bright white lighting produced the most favorable outcomes, improving perceived safety relative to static dim white lighting and yielding similar perceived safety ratings to static bright white lighting. However, other dynamic lighting transitions did not consistently achieve levels of perceived safety comparable to those of their corresponding static endpoint conditions. For example, the transition from dim yellow to bright white lighting resulted in lower perceived safety ratings than static bright white lighting. These findings suggest that the effectiveness of dynamic lighting depends on both the initial lighting conditions and the characteristics of the transition. Although both experimental modalities yielded broadly consistent patterns regarding the effects of brightness on perceived safety, differences in effect sizes and CCT-related outcomes were observed. Overall, this study highlights the potential of carefully designed dynamic street lighting to support pedestrians’ perceived safety without continuously maintaining high illumination, providing empirical insights into the design of more sustainable urban lighting systems. The findings also underscore the importance of considering experimental modality when investigating pedestrian perceptions of lighting design.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.5281/zenodo.25718663",
+      "doi": "10.5281/zenodo.25718663",
+      "url": "https://doi.org/10.5281/zenodo.25718663",
+      "title": "Cross-Border E-Commerce Pilot Zones and Night-Time Lights in China V3",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "track": "ntl",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12-28",
+      "authors": [
+        "Yangxin Wang"
+      ],
+      "abstract": "",
+      "source_db": "OpenAlex",
+      "topic": "E-commerce and Technology Innovations",
+      "oa_url": "https://doi.org/10.5281/zenodo.25718663",
+      "has_abstract": false
+    },
+    {
+      "id": "10.4081/gh.2026.1504",
+      "doi": "10.4081/gh.2026.1504",
+      "url": "https://doi.org/10.4081/gh.2026.1504",
+      "title": "Accessibility and equity of healthcare facilities for the elderly in mountainous areas: a case study of Honghe Hani and Yi autonomous prefecture, China",
+      "journal": "Geospatial health",
+      "track": "ntl",
+      "created_date": "2026 Dec 29",
+      "published_date": "2026 Dec 29",
+      "authors": [
+        "Hu M",
+        "Bi C",
+        "Yang W"
+      ],
+      "abstract": "",
+      "source_db": "PubMed",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.cities.2026.108033",
+      "doi": "10.1016/j.cities.2026.108033",
+      "url": "https://doi.org/10.1016/j.cities.2026.108033",
+      "title": "Reading the city through digital marketplaces: Platform urbanism and socio-spatial differentiation of Tehran",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2027-02",
+      "authors": [
+        "Faraji Sabokbar",
+        "Hassanali"
+      ],
+      "abstract": "Digital marketplaces generate geographically referenced data that may provide complementary insights into the socio-spatial organization of cities, particularly where detailed neighborhood-level socioeconomic information is limited. However, such data represent selective and platform-mediated traces rather than direct measures of urban socioeconomic conditions. This study examines the spatial distribution of advertised prices on divar.ir , a major Iranian online classified-advertising platform, and evaluates their correspondence with selected dimensions of Tehran's socio-spatial structure. The analysis draws on 271,324 advertisements collected on 25–26 May 2026 across 25 product subgroups. Exploratory spatial data analysis, global and local spatial autocorrelation, Getis-Ord hotspot analysis, correlations with census-derived indicators, and sensitivity assessments using alternative spatial-weight specifications were employed. The results reveal statistically significant global spatial clustering across all 25 subgroups, although the intensity and local configuration of clustering vary considerably. Four spatial configurations were identified: bipolar (9 subgroups), multipolar (5), single-core (4), and fragmented (7). Eight of the nine bipolar subgroups exhibit a north-south orientation broadly consistent with Tehran's established socio-spatial differentiation, whereas other subgroups display more heterogeneous spatial arrangements. Correlations between advertisement-price hotspot patterns and census-derived indicators are also selective, with stronger positive associations concentrated in certain vehicle-related and electronic product subgroups. Sensitivity analysis indicates substantial spatial agreement among inverse-distance, inverse-distance-squared, and k-nearest-neighbor specifications, while fixed-distance results exhibit greater variation, particularly for cold spots. Overall, the findings demonstrate that digital marketplace data can complement conventional urban information by revealing differentiated patterns in the geography of advertised prices. Their analytical value, however, depends on product-market composition, platform-specific location structures, and the spatial methods used. These data should therefore be interpreted as selective indicators of urban market geography rather than direct measures of household income or neighborhood socioeconomic status.",
+      "source_db": "CrossRef",
+      "topic": "Human Mobility and Location-Based Analysis",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.108033",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.108019",
+      "doi": "10.1016/j.cities.2026.108019",
+      "url": "https://doi.org/10.1016/j.cities.2026.108019",
+      "title": "Green urban planning and consumer satisfaction: Evidence from Barcelona's Superblock model",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2027-02",
+      "authors": [
+        "Juan Pablo Filippini",
+        "Anil Kumar",
+        "Carles Vergara-Alert"
+      ],
+      "abstract": "This paper examines how green urban interventions affect consumer satisfaction and emotional experience. We exploit the staggered implementation of Barcelona's Superblocks—an inter-nationally recognized model of pedestrian-oriented, traffic-calmed urban design—to provide causal evidence on restaurant ratings, review sentiment, and emotion-related content. Using a difference-in-differences framework, we analyze geolocated Tripadvisor restaurant reviews inside and around Superblocks, combining ratings with sentiment and emotion scores derived from natural language processing. We find that Superblocks increase consumer satisfaction, with higher sentiment scores and more joy-related language, as well as less sadness-, disgust-, and fear-related language. These effects are particularly pronounced among Barcelona-based and Spanish-language reviewers, who are likely to be more familiar with the local urban con-text. Our findings show that green urban planning generates measurable improvements in reviewed consumer experiences in local commercial environments, offering evidence on the socio-emotional implications of pedestrian-friendly city design.",
+      "source_db": "CrossRef",
+      "topic": "Urban Green Space and Health",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.108019",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.envint.2026.110689",
+      "doi": "10.1016/j.envint.2026.110689",
+      "url": "https://doi.org/10.1016/j.envint.2026.110689",
+      "title": "Urban gradients drive microbial community structure in a Metropolitan Park",
+      "journal": "Environment International",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12",
+      "authors": [
+        "Constanza Venegas-Anticoi",
+        "Yuri Pinheriro Alves de Souza",
+        "Veronika Buchauer",
+        "Sebastian Bibinger",
+        "Daniel Gygax"
+      ],
+      "abstract": "Urban green spaces support biodiversity and ecosystem functioning, but their soils and sediments may also act as reservoirs of resistance genes. Microbial and resistance responses to urbanization gradients within cities remain poorly understood. Here, we combined Local Climate Zones (LCZs) derived from remote sensing with long-read metagenomics and genome-resolved analyses to investigate how urban gradients shape microbial community structure and resistance profiles. We collected soil and sediment in the English Garden (Munich, Germany) across four sites spanning three LCZs (compact low-rise, scattered trees, and low plants), along the River Isar, including both stream sides for soil. Beta-diversity analyses revealed strong habitat filtering, with sediment communities clustering by site, whereas soils overlapped. Richness remained stable, whereas evenness varied, with both compact low-rise sites showing similar stream-side differences in soil. We recovered 80 species-level metagenome-assembled genomes (MAGs), including site-specific ammonia-oxidizing archaea near the traffic road and cyanobacteria in residential-area sediments. Metal resistance genes (MRGs) were widespread across habitats and hosts, and some differed even between sites of the same LCZ. Antibiotic resistance genes (ARGs) were scarce and dominated by β-lactam, aminoglycoside and rifamycin genes. Most ARGs, including sul1 and an OXA-1041-like β-lactamase, occurred on unassembled reads, whereas contig-level ARGs spanned many environmental genera. ARG–MRG co-localization was limited to three contigs and one MAG without additional mobile-element genes, providing no evidence of co-selection. Thus, microbial diversity reflected LCZs, whereas resistance functions responded mainly to site. Integrating LCZs with long-read metagenomics provides a framework to link urban gradients, microbial ecology, and resistance determinants within One Health.",
+      "source_db": "CrossRef",
+      "topic": "Microbial Community Ecology and Physiology",
+      "oa_url": "https://doi.org/10.1016/j.envint.2026.110689",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.landusepol.2026.108477",
+      "doi": "10.1016/j.landusepol.2026.108477",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108477",
+      "title": "Understanding early frontier dynamics in the Paraguayan Chaco",
+      "journal": "Land Use Policy",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2027-04",
+      "authors": [
+        "Yann le Polain de Waroux",
+        "Atahualpa Ayala Gomez",
+        "Matthias Baumann",
+        "Marie-Claude Carignan",
+        "Sara Escallon"
+      ],
+      "abstract": "Around the tropics, people continue to expand the frontier of agricultural production into natural ecosystems. This frontier expansion is commonly thought of in the aggregate, and its analysis tends to center on structural dimensions, such as changes in demand, infrastructure, or commodity prices. Yet there is increasing evidence that the characteristics of the specific actors involved in such land-use frontiers matter, particularly in early stages of frontier development. In this paper, we investigate the actors responsible for the expansion of agricultural frontiers in the Paraguayan Chaco, a global hotspot of deforestation, and ask how these actors’ characteristics relate to their roles and land-use behavior in the frontier. We use a database of 589 land-use permits granted between 2000 and 2019 by a Paraguayan government agency to extract information about permit grantees and link it to the timing, location, and patterns of land clearing. Our results show that frontier development in the Chaco is carried out by a diverse set of actors, from local family farmers to domestic industry conglomerates and foreign corporations. We find that landowners with characteristics associated with greater agency and access to resources – and foreign landowners in particular – tend to position themselves as pioneers in the frontier, whereas others invest in more consolidated areas. We also find that landowners who are vertically integrated or tied to other industries clear land faster and more often clear in excess of their permits. Overall, our results demonstrate that examining actor heterogeneity is key to better understanding the development of land-use frontiers.",
+      "source_db": "CrossRef",
+      "topic": "Agriculture, Land Use, Rural Development",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264837726005612/pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.108007",
+      "doi": "10.1016/j.cities.2026.108007",
+      "url": "https://doi.org/10.1016/j.cities.2026.108007",
+      "title": "Same raingarden, three decision logics: How investor type shapes the adoption of nature-based water treatment in European cities",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2027-02",
+      "authors": [
+        "Maria Wirth",
+        "Eriona Canga",
+        "Mónica A. Altamirano",
+        "Anne Jensen",
+        "Günter Langergraber"
+      ],
+      "abstract": "Nature-based solutions for water treatment (NbSwt), such as bioswales, raingardens, green roofs, and treatment wetlands, are multifunctional and cost-efficient wastewater and stormwater solutions, increasingly supported by climate adaptation policy. Yet they remain marginal in urban water infrastructure investment. While barriers to NbS adoption have been widely documented, the decision criteria and underlying assumptions of actors choosing between green and grey remain poorly understood. This study maps the subjective decision logics of three groups of decision-makers in European cities: water and wastewater infrastructure managers, city public authorities, and real-estate developers. Through semi-structured interviews with 19 decision-makers across 10 European countries, analysed via qualitative coding and cognitive models, we find that flood prevention, rather than water treatment, is the primary service driving NbSwt adoption. Each group operates within distinct system boundaries, mandates, and planning horizons, producing fundamentally different decision architectures: City authorities frame NbSwt as instruments of strategic urban greening and climate goals, with multifunctionality as the core value proposition. Water and wastewater managers evaluate NbSwt primarily against cost-competitiveness with grey systems, constrained by a feedback loop in which lack of deployment prevents cost learning. Real-estate developers treat NbSwt as compliance measures filtered through budgets. Across all groups, hesitation reflects both genuine gaps in market infrastructure and subjective assessments of reliability and familiarity independent of available evidence. By surfacing these differentiated decision architectures, the study provides an empirical basis for tailoring NbSwt value propositions to each investor group and identifies where targeted interventions can unlock adoption by addressing each group’s decision logic.",
+      "source_db": "CrossRef",
+      "topic": "Urban Stormwater Management Solutions",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.108007",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115770",
+      "doi": "10.1016/j.buildenv.2026.115770",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115770",
+      "title": "From meteorological forcing to urban CO: Multiscale deep learning surrogates for building-resolved 3D flow and transport",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12",
+      "authors": [
+        "Changhao Dong",
+        "Linfeng Li",
+        "Jie Zheng",
+        "Fangxin Fang"
+      ],
+      "abstract": "High-resolution large eddy simulation (LES) can resolve the influence of urban morphology on CO 2 transport, but its computational cost limits its application to urban design for decarbonisation. This study develops a multiscale deep-learning framework for rapid building-resolved prediction of three-dimensional urban CO 2 fields. The framework comprises two surrogates trained on LES data: a CO 2 transport surrogate and a meteorological surrogate. The former predicts concentration changes over a single timestep using meteorological conditions, spatially resolved emissions, background CO 2 , spatiotemporal descriptors and the previous concentration field. A wider-domain context-local architecture integrates high-resolution neighbourhood-scale information with lower-resolution context from the surrounding urban domain. The meteorological surrogate predicts three-dimensional wind components and potential temperature from large-scale forcing and urban information, removing the need for LES-resolved meteorology. Evaluated in Camden, the stand-alone CO 2 surrogate achieved an RMSE of 4.29 ppm, representing a 27.9% reduction relative to zero-change persistence. The wider-domain context-local architecture consistently outperformed the local-only configuration. The coupled framework retained comparable predictive accuracy ( =0.9640, RMSE=3.1315 ppm), although some fine-scale concentration structures were less distinctly reproduced. Transfer from Camden to Richmond demonstrated promising zero-shot generalisation, with further improvements after fine-tuning. The fully coupled framework generated a 16-level CO 2 field over an 8 8 km 2 urban domain in approximately 4.5 s on a single GPU. These results demonstrate the potential of the proposed framework for efficient and transferable building-resolved urban CO 2 prediction.",
+      "source_db": "CrossRef",
+      "topic": "Wind and Air Flow Studies",
+      "oa_url": "https://doi.org/10.1016/j.buildenv.2026.115770",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.scs.2026.108238",
+      "doi": "10.1016/j.scs.2026.108238",
+      "url": "https://doi.org/10.1016/j.scs.2026.108238",
+      "title": "The cooling intensity of urban green spaces is not necessarily retained during heatwaves",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2027-01",
+      "authors": [
+        "Huixin Cheng",
+        "Mingxiao Han",
+        "Yanran Zheng",
+        "Zhen Si"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1080/17538947.2026.2776826",
+      "doi": "10.1080/17538947.2026.2776826",
+      "url": "https://doi.org/10.1080/17538947.2026.2776826",
+      "title": "Cross-city transfer risk and pooled-source training with frozen AlphaEarth Foundations embeddings for urban expansion mapping",
+      "journal": "International Journal of Digital Earth",
+      "track": "top_rs",
+      "created_date": "2026-12-29",
+      "published_date": "2026-12-28",
+      "authors": [
+        "Haoyi Shi",
+        "Xiaoqing Zuo",
+        "Yongfa Li",
+        "Yujuan Dong"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    }
+  ],
+  "synth": {
+    "headline_summary": "土耳其地震省份的夜光比对照省份高出 10%，但与工业用电呈负相关，作者认为这更像重建和安置照明而非产出恢复。另有街灯动态调光的感知安全实验，以及用二手交易平台报价读德黑兰社会空间格局的尝试。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "震后夜光变亮不等于经济恢复：土耳其省级面板证据",
+        "zh_takeaway": "研究检验震后夜光（NTL）上升是否代表经济恢复，使用 81 个省份 2019 年一月至 2025 年十二月的面板，结合 difference-in-differences（DiD）、剂量反应和事件研究，对照夜光、工业用电、企业进出和现金贷款存量。地震省份夜光比对照省份高 10%，但夜光与工业用电的偏相关在震前震后均为负。作者指出平行趋势假设在震前被拒绝，结果只是各指标一致的分歧，不是确定的因果效应。",
+        "plain_tech": "做灾后恢复研究时，夜光变亮可能只是重建和安置点的灯，别直接当产出指标，最好同时放一个用电或企业数据来交叉验证。",
+        "places": [
+          {
+            "name": "土耳其",
+            "evidence": "Turkey",
+            "lat": 39.0,
+            "lon": 35.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "动态街灯：从暗白光调到亮白光，行人安全感不输常亮",
+        "zh_takeaway": "研究问：动态街灯能否在省电的同时维持与静态照明相当的感知安全。做了在线视频实验（n = 52）和虚拟现实实验（n = 46），比较亮度与相关色温（CCT）的静态和过渡条件。四种动态条件中，暗白光到亮白光的过渡最好，相对静态暗白光提高了安全感，与静态亮白光相近；暗黄光到亮白光则低于静态亮白光。两种实验方式的效应大小和色温结果有差异。",
+        "plain_tech": "想评估减光对夜间感受的影响时，这篇给出一个可复用的实验设计；局限是样本小，且只测感知安全。",
+        "places": []
+      },
+      {
+        "index": 2,
+        "title_zh": "跨境电商试点区与中国夜间灯光（数据集 V3）",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title_zh": "红河州山区老年人医疗设施的可达性与公平性",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "红河州",
+            "evidence": "Honghe",
+            "lat": 23.37,
+            "lon": 103.4,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title_zh": "用二手平台的报价看德黑兰：南北分化明显但只是间接指标",
+        "zh_takeaway": "研究用 divar.ir 上 271,324 条广告在 25 个商品子类上的报价分布，对照德黑兰的社会空间结构，使用全局和局部空间自相关、Getis-Ord 热点分析与普查指标相关。25 个子类均有显著全局聚集，识别出 bipolar（9 个）、multipolar（5 个）、single-core（4 个）和 fragmented（7 个）四种格局，九个 bipolar 子类中有八个呈南北取向。作者强调这是平台选择性痕迹，不能直接当作家庭收入或社区社会经济地位。",
+        "plain_tech": "缺少街区级社会经济数据的城市，可以拿平台报价做补充线索；但换空间权重会改变冷点结果，使用时要做敏感性检验。",
+        "places": [
+          {
+            "name": "德黑兰",
+            "evidence": "Tehran",
+            "lat": 35.69,
+            "lon": 51.39,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "巴塞罗那超级街区让餐厅评论更积极",
+        "zh_takeaway": "研究利用 Barcelona 超级街区（Superblocks）的分阶段实施，以 difference-in-differences 分析街区内外带地理位置的 Tripadvisor 餐厅评论，结合自然语言处理得到的情感和情绪分数。结果显示超级街区提高了消费者满意度，评论中喜悦类语言更多，悲伤、厌恶和恐惧类语言更少。效应在本地和西班牙语评论者中尤其明显。",
+        "plain_tech": "这是用评论文本衡量街区改造体验的一个现成思路；但评论者不代表所有居民，结论限于被评论的商业环境。",
+        "places": [
+          {
+            "name": "巴塞罗那",
+            "evidence": "Barcelona",
+            "lat": 41.39,
+            "lon": 2.17,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title_zh": "慕尼黑英国园：遥感局地气候区对应土壤与沉积物微生物差异",
+        "zh_takeaway": "研究把遥感得到的局地气候区（LCZ）与长读长宏基因组结合，在英国园（English Garden）沿伊萨尔河（River Isar）采集四个点、三种 LCZ 的土壤和沉积物。得到 80 个物种级 MAG；微生物多样性与 LCZ 相对应，而抗性功能主要随采样点变化。抗生素抗性基因较少，金属抗性基因普遍，ARG–MRG 共定位仅见于三条 contig 和一个 MAG，没有共选择证据。",
+        "plain_tech": "示范了怎样用遥感分区给城市生态采样分层，健康与环境交叉研究可参考；采样点只有四个，推广要谨慎。",
+        "places": [
+          {
+            "name": "慕尼黑",
+            "evidence": "Munich",
+            "lat": 48.14,
+            "lon": 11.58,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "title_zh": "巴拉圭查科前沿：外资和一体化企业是开垦先锋",
+        "zh_takeaway": "研究用 2000 至 2019 年间 589 份土地利用许可，提取许可持有人信息并与毁林的时间和位置关联，考察谁在推动农业前沿扩张。有更多资源的土地所有者，尤其是外国所有者，更倾向成为前沿先锋；垂直整合或与其他产业相连的所有者开垦更快，也更常超出许可范围开垦。",
+        "plain_tech": "把土地变化放到具体行动者上看，而不只看总量；做土地与社会交叉研究的人可借鉴把许可数据与遥感毁林配对的做法。",
+        "places": [
+          {
+            "name": "巴拉圭查科",
+            "evidence": "Paraguayan Chaco",
+            "lat": -23.0,
+            "lon": -60.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "同一个雨水花园，三类投资者三种决策逻辑",
+        "zh_takeaway": "研究访谈了 10 个欧洲国家的 19 位决策者，涵盖水务管理者、城市公共部门和房地产开发商，用定性编码和认知模型梳理他们对基于自然的水处理方案的判断。推动采用的主要服务是防洪而非水处理；城市部门强调绿化和气候目标，水务管理者看重与灰色设施的成本竞争，开发商把它当作预算内的合规措施。",
+        "plain_tech": "遥感和城市研究常讨论“该建哪里”，这篇提醒落地还取决于谁来出钱、怎么算账；是访谈研究，不含空间数据。",
+        "places": []
+      },
+      {
+        "index": 9,
+        "title_zh": "深度学习替身代替大涡模拟，几秒生成街区三维 CO2 场",
+        "zh_takeaway": "研究用大涡模拟（LES）数据训练 CO2 输送和气象两个深度学习 surrogate，快速预测建筑分辨率的三维 CO2 场。在 Camden 单独的 CO2 surrogate 的 RMSE 为 4.29 ppm，比零变化基准降低 27.9%；耦合后 RMSE=3.1315 ppm。从 Camden 迁移到 Richmond 有不错的零样本泛化，微调后更好。",
+        "plain_tech": "对做城市碳排放或空气质量的人，可以省下昂贵的模拟时间；但细尺度浓度结构复现得还不够清楚。",
+        "places": []
+      },
+      {
+        "index": 10,
+        "title_zh": "城市绿地的降温强度在热浪期间未必保持",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 11,
+        "title_zh": "AlphaEarth 冻结嵌入用于城市扩张制图：跨城迁移风险与合并训练",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      }
+    ]
+  }
+}
