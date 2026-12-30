@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-31",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.1057/s41599-026-09693-5",
+      "doi": "10.1057/s41599-026-09693-5",
+      "url": "https://doi.org/10.1057/s41599-026-09693-5",
+      "title": "A double-edged sword: digitalization and nighttime activity in Chinese listed firms",
+      "journal": "Humanities and Social Sciences Communications",
+      "track": "ntl",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Weijian Du",
+        "Mengjie Li"
+      ],
+      "abstract": "Extant research on enterprise digitalization has focused predominantly on performance enhancement and technological transformation while paying relatively limited attention to its implications for overtime work. By reference to nighttime satellite light data and a sample of Chinese A-share listed companies, this study examines the impact of enterprise digitalization on nighttime firm activity and the underlying mechanisms and further investigates whether overtime work is accompanied by income compensation. The results reveal that digitalization increases nighttime firm activity through two main channels: market expansion and R&D activities. In addition, digitalization increases the total revenue and average employee wages of firms, thus suggesting the existence of an income compensation effect that is associated with overtime work. Furthermore, we reveal that more positive organizational attitudes toward digitalization can effectively mitigate the increase in nighttime firm activity associated with digitalization. These findings provide new evidence concerning the labor implications of digital transformation in the context of Chinese listed companies. This study highlights the importance of improving the operational efficiency of digitalization while simultaneously protecting employees’ rights and interests, thereby promoting sustainable synergy between organizations and their workforces during the process of digital transformation in China.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1057/s41599-026-09308-z",
+      "doi": "10.1057/s41599-026-09308-z",
+      "url": "https://doi.org/10.1057/s41599-026-09308-z",
+      "title": "Mapping the pulse of urban nighttime economy: spatial patterns and behavioral insights in Kunming, China",
+      "journal": "Humanities and Social Sciences Communications",
+      "track": "ntl",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Ruiqu Ma",
+        "Ma Yanhui",
+        "Jian Xu",
+        "Huirong Yang",
+        "Linyue Liu"
+      ],
+      "abstract": "The nighttime economy has become a crucial component of urban vitality and consumption growth, yet a comprehensive understanding of its spatial organization and consumer behavior patterns remains limited, particularly in developing cities. This study proposes a dual-perspective framework integrating spatial analysis and behavioral mechanisms to examine nighttime economy activities. Using multi-source heterogeneous data including nighttime light imagery, Points of Interest (POI), and questionnaire surveys, this research investigates the spatial differentiation characteristics of Kunming’s nighttime economy and its influencing factors through Geodetector and Geographically Weighted Regression (GWR) models. The findings reveal a distinctive “large aggregation, small dispersion, and multiple centers” spatial pattern, where commercial shopping plazas, school agglomeration areas, residential clusters, and tourism-leisure areas form interconnected economy cores. Land-use mix, public service facilities, and transportation accessibility emerge as primary drivers, with interaction effects among factors significantly amplifying their explanatory power. The dual-perspective approach uncovers important discrepancies between spatial patterns and behavioral preferences: while urban spatial quality factors show limited geographical impact, questionnaire results indicate strong consumer preferences for these elements. Behavioral analysis reveals significant demographic heterogeneity, with women prioritizing accessibility and service diversity while younger groups favor functional intensity. These findings underscore that creating vibrant nighttime economies requires balancing spatial optimization with diverse consumer preferences. The integrated framework provides empirical evidence for developing nighttime economy strategies that optimize urban spatial configurations while responding to differentiated demographic needs.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s41597-026-08402-w",
+      "doi": "10.1038/s41597-026-08402-w",
+      "url": "https://doi.org/10.1038/s41597-026-08402-w",
+      "title": "A national 30-m crop yield dataset for major staple crops in China for 2024",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Tiantian Wang",
+        "Xi Zhang",
+        "Jinwei Dong"
+      ],
+      "abstract": "High-resolution crop yield datasets are essential for agricultural monitoring, yet nationwide fine-scale yield products remain limited in China. Here, we developed a national 30-m crop yield estimation framework by integrating multi-sensor Landsat datasets, remote-sensing-based crop distribution and phenology products, and agricultural statistics. The framework combines the Vegetation Photosynthesis Model (VPM) with a crop-specific GPP-to-yield conversion approach to generate spatially explicit yield maps for rice, winter wheat, and maize across China in 2024. Landsat surface reflectance observations were used to estimate gross primary productivity (GPP) at 30-m resolution, while crop distribution and phenology information constrained crop-specific growing areas and growing-season GPP accumulation. Provincial agricultural statistics were used to calibrate crop- and variety-specific harvest index (HI) values for GPP-to-yield conversion. The resulting yield estimates showed generally reasonable agreement with county-level statistics, with relative mean absolute errors ranging from 17.1% to 22.4% across crops. This dataset provides nationwide, high-resolution yield information for three major staple crops in China and offers a scalable framework for satellite-based agricultural productivity monitoring.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s41597-026-07539-y",
+      "doi": "10.1038/s41597-026-07539-y",
+      "url": "https://doi.org/10.1038/s41597-026-07539-y",
+      "title": "A multiyear time series (2012–2022) of river plankton dynamics in a subtropical urbanizing watershed",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Nisar Ahmad",
+        "Yifan Lu",
+        "Huihuang Chen",
+        "Anqi Luo",
+        "Rehman Ali"
+      ],
+      "abstract": "Urbanization exerts profound impacts on freshwater ecosystems including rivers, triggering shifts in plankton communities, yet long-term data remain scarce. Therefore, we present an extensive 11-year dataset (2012-2022) spanning a distinct rural-to-urban gradient within the Houxi River watershed in subtropical China. Our systematic sampling characterized multiple plankton communities: phytoplankton were analyzed bi-annually (summer and winter) via microscopy, while bacterioplankton and eukaryotic plankton were investigated seasonally through amplicon sequencing of the 16S rRNA gene (V3-V4) and 18S rRNA gene (V9) regions, respectively. Concurrently collected water quality and nutrient data provide comprehensive environmental context. The BEPE (Bacterioplankton, Eukaryotic plankton, Phytoplankton and Environmental variables) dataset reveals distinct trends across space and time, enhancing our understanding of the impacts of urbanization and land use on river-reservoir ecosystems, particularly plankton communities and serves as a valuable foundation for future ecological conservation and restoration efforts.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s41597-026-08390-x",
+      "doi": "10.1038/s41597-026-08390-x",
+      "url": "https://doi.org/10.1038/s41597-026-08390-x",
+      "title": "Global Major Water Transfer Projects Dataset",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Zhenxiu Cao",
+        "jie Yuan",
+        "Quanfa Zhang"
+      ],
+      "abstract": "Water transfer projects (WTPs) profoundly alter water availability and have far-reaching effects on the environments, economies, and sustainable development in water donor and recipient regions, and along water conveyance corridors. Despite their growing importance, global assessments of WTPs remain constrained by fragmented records, inconsistent attribute definitions, and limited spatial representations of project components. By integrating multi-source WTPs reports and auxiliary geospatial data, we developed spatially explicit datasets that provied a global inventory of major water transfer projects (MWTPs). Organized within a standardized data structure, these datasets document the project characteristics, geospatial details, and functional attributes of 435 MWTPs, alongside spatial layers for water transfer routes, intake locations, and project-associated influence regions. By linking engineering attributes with point–line–polygon spatial features, the database supports a consistent comparison of major water transfer systems across regions. The dataset can provide unified information for global and regional hydrological cycle simulations, water environmental impact assessments, and sustainable water resource management practices.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s41597-026-08073-7",
+      "doi": "10.1038/s41597-026-08073-7",
+      "url": "https://doi.org/10.1038/s41597-026-08073-7",
+      "title": "A Pan-European Multimodal Dataset Linking Field Photos with Satellite Image Time Series for Agricultural Mapping",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Mehmet Furkan Çelik",
+        "Stefano Maurogiovanni",
+        "Rocco Sedona",
+        "Gabriele Cavallaro",
+        "Valerio Marsocci"
+      ],
+      "abstract": "AgroFusion is a continental-scale, multimodal, pixel-based reference dataset designed to support rigorous evaluation and reproducible research in agricultural remote sensing and geospatial Artificial Intelligence (AI). Built upon the 2018 and 2022 Land Use/Cover Area frame statistical Survey (LUCAS), the dataset integrates 211,483 field observations (107,642 in 2018 and 103,841 in 2022), each linked to field photos (four cardinal views, point centered view, and a close-up), LUCAS land-cover and land-use annotations, with monthly pixel-based Satellite Image Time Series (SITS) from Sentinel-2, Sentinel-1, and Landsat-8, agrometeorological data from ERA5-Land, topography from the Copernicus GLO-30 DEM, soil properties from AI4SoilHealth, and annual embeddings from AlphaEarth geo-foundation model. AgroFusion is the first continental-scale resource for pairing geo-tagged field photos with pixel-based SITS, semantically rich agricultural covariates, and precomputed foundation model embeddings. This combination will enable a wide range of applications, including multimodal and multiscale crop type classification and phenology retrieval, and the interpretation of satellite-derived agricultural products using ground-level visual context.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s41597-026-08531-2",
+      "doi": "10.1038/s41597-026-08531-2",
+      "url": "https://doi.org/10.1038/s41597-026-08531-2",
+      "title": "TyphoonSat: A high-resolution satellite imagery dataset for tropical cyclone detection in the Northwest Pacific (2015–2024)",
+      "journal": "Scientific Data",
+      "track": "nature",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Wenjie Zhao",
+        "Baihua Xiao",
+        "Shenming Fu"
+      ],
+      "abstract": "Tropical cyclones (TCs) in the Northwest Pacific pose significant threats to coastal regions, yet the lack of a standardized object-detection dataset hinders fair algorithm evaluation. We present TyphoonSat, a high-resolution satellite imagery dataset for TC detection spanning 2015–2024. It comprises 5390 Himawari-8/9 infrared cloud images (1601 × 1201 pixels, 5 km resolution) covering 100°E–180°E and 0°–60°N, with 7895 bounding-box annotations in YOLO format, derived from best-track records from the China Meteorological Administration (CMABST). The dataset supports coarse (all intensities regarded as one category) and fine-grained (six intensity levels) detection tasks. Benchmarks using YOLOv8 variants demonstrate strong performance for coarse detection (mAP@50 up to 0.923, CSI up to 0.791) and highlight challenges in distinguishing weak-to-moderate intensities, while SuperTY detection excels (CSI up to 0.609). This dataset provides a unified benchmark for TC detection and fosters advances in deep-learning-based meteorological remote sensing.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1177/23998083261522143",
+      "doi": "10.1177/23998083261522143",
+      "url": "https://doi.org/10.1177/23998083261522143",
+      "title": "Understanding the differences in the impact of visual environment on the daytime and nighttime perceived safety: An interpretable machine learning approach based on street view images",
+      "journal": "Environment and Planning B: Urban Analytics and City Science (EPB)",
+      "track": "urban_social",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Yiming Wang",
+        "Yingxiang Wang",
+        "Keyan Cheng",
+        "Senbao Liu",
+        "Wei Jiang"
+      ],
+      "abstract": "Perceived safety is strongly correlated with the visual environment and is unstable in spatiotemporal dimension, especially during the daytime and nighttime. Limited research has systematically examined how visual elements are associated with differences in perceived safety between daytime and nighttime across large urban areas. This study took Nanjing, China, as the study area and proposed a safety perception analysis framework based on day-night street view images (SVIs). Domain Adaptation Network (DANNet) was employed to extract visual elements from nighttime SVIs for semantic segmentation. XGBoost and Shapley Additive Explanations (SHAP) were combined to interpret the impact of visual elements. A DCNN-based XGBoost model was developed to predict perceived safety scores. Our results indicate that DANNet performed better on nighttime SVIs than other methods, with an mIoU of 70.94%; 2.56% of the SVI locations showed higher perceived safety during the nighttime; excessive proportion of walls and vegetation reduce perceived safety during the daytime, whereas at nighttime an appropriate proportion increases perceived safety; the safety prediction model achieved high accuracy in both daytime (R 2 = 0.81) and nighttime (R 2 = 0.83). Our findings provide a scientific basis and practical guidance for urban design and safety enhancement, offering insights to balance safety perceptions throughout the day.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.landusepol.2026.108493",
+      "doi": "10.1016/j.landusepol.2026.108493",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108493",
+      "title": "The influence of organized crime on urban sprawl and land cover change in Rio de Janeiro",
+      "journal": "Land Use Policy",
+      "track": "urban_social",
+      "created_date": "2026-12-30",
+      "published_date": "2027-04",
+      "authors": [
+        "Paulo Vitor dos S. Lima",
+        "Joilson de A. Cabral",
+        "Marcellus M. Caldas"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.landusepol.2026.108500",
+      "doi": "10.1016/j.landusepol.2026.108500",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108500",
+      "title": "Armed conflict and its linkage with land use in global borderlands",
+      "journal": "Land Use Policy",
+      "track": "urban_social",
+      "created_date": "2026-12-30",
+      "published_date": "2027-04",
+      "authors": [
+        "Chiwei Xiao",
+        "Zhiming Feng"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.scs.2026.108257",
+      "doi": "10.1016/j.scs.2026.108257",
+      "url": "https://doi.org/10.1016/j.scs.2026.108257",
+      "title": "Persistent activity geography and matched-window reconfiguration of metro station-area vitality during extreme heat: Evidence from Xi’an, China",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12",
+      "authors": [
+        "Xiao Dong",
+        "Haiyan Song",
+        "Di Wang",
+        "Ting Li"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "oa_url": "https://doi.org/10.2139/ssrn.7069720",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.cities.2026.108023",
+      "doi": "10.1016/j.cities.2026.108023",
+      "url": "https://doi.org/10.1016/j.cities.2026.108023",
+      "title": "Revealing urban vitality in China's resource-based cities: Spatiotemporal dynamics and growth trajectories",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-30",
+      "published_date": "2027-03",
+      "authors": [
+        "Jinghu Pan",
+        "Xianglin Gong",
+        "Mingyi Li"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.jag.2026.105749",
+      "doi": "10.1016/j.jag.2026.105749",
+      "url": "https://doi.org/10.1016/j.jag.2026.105749",
+      "title": "A cloud and cloud shadow detection algorithm designed for the FY-3 MERSI series during the arctic melt season",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-29",
+      "published_date": "2027-02",
+      "authors": [
+        "Xiaoli Chen",
+        "Chunxia Zhou",
+        "Michel Tsamados",
+        "Kexing Xu",
+        "Thomas Johnson"
+      ],
+      "abstract": "Cloud and cloud-shadow detection during the Arctic melt season is challenging because snow and ice, melt ponds, and open water can be spectrally confused with clouds and cloud shadows. At the same time, several sensors in the long-term Fengyun-3 (FY-3) Medium Resolution Spectral Imager (MERSI) series lack advantageous channels for polar cloud detection, including cirrus, mid-infrared, and part of the thermal-infrared bands, which constrains consistent cloud and cloud-shadow detection in the Arctic. To address this problem, this study proposes an Arctic Cloud and Shadow Detection (ACSD) method for the Arctic melt season. ACSD uses the six bands shared by MERSI-I/II/III—blue, green, red, near-infrared (NIR), shortwave infrared-1 (SWIR-1), and shortwave infrared-2 (SWIR-2)—and combines land masks, digital elevation model (DEM), and sun-satellite geometry. The rule-based workflow integrates spectral cloud detection, dark-target-based potential-shadow detection, and object-level cloud–shadow matching using sun–satellite geometry under multiple cloud-height assumptions. Object-level constraints are applied to suppress false shadow detections from melt ponds and other dark surfaces. Validation using FY-3D MERSI-II data from the 2019–2021 Arctic melt seasons shows that, with cloud information derived from CALIPSO Vertical Feature Mask (VFM) as the reference, ACSD achieves cloud-detection accuracy, precision, recall, F1-score, and intersection over union (IoU) values of 0.85, 0.97, 0.83, 0.90 and 0.81, respectively. Compared with the official FY-3D cloud mask (CLM) product under the benchmark configuration, ACSD achieves comparable F1-score and IoU, increases accuracy and precision by 0.03 and 0.07, respectively, and reduces recall by 0.03. Specificity (clear-sky recall) increases from 0.66 to 0.91, indicating fewer cloud false alarms. Across all four tested rules for converting CLM into a binary cloud mask, ACSD achieves higher precision, specificity, and Matthews correlation coefficient (MCC), while the difference in overall accuracy depends on the conversion rule. Image-level comparisons also show fewer false detections and cleaner spatial patterns. In an in-sample evaluation using 10 manually annotated cloud-shadow scenes acquired on 28 June 2019, the mean precision, recall, F1-score, and IoU are 0.65, 0.62, 0.63, and 0.47, respectively. The corresponding pooled metrics are 0.66, 0.63, 0.65, and 0.48. Leave-one-scene-out recalibration yields a comparable mean cloud-shadow IoU of 0.47 within the same ten-scene dataset. These results indicate that ACSD provides a physically interpretable preprocessing method designed for cross-generation application to FY-3 MERSI optical data, although upstream cloud omissions, fragmented low-contrast shadows, melt ponds, and open water remain major error sources.",
+      "source_db": "CrossRef",
+      "topic": "Atmospheric aerosols and clouds",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105749",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.rse.2026.115851",
+      "doi": "10.1016/j.rse.2026.115851",
+      "url": "https://doi.org/10.1016/j.rse.2026.115851",
+      "title": "Elevation bias in coastal marsh remote sensing: Causes, corrections, and impacts",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-29",
+      "published_date": "2027-03",
+      "authors": [
+        "Kathryn E.L. Smith"
+      ],
+      "abstract": "Coastal marshes are vital ecosystems, and precise and accurate elevation measurements within the tidal frame are needed to evaluate how elevation influences ecological function. However, remotely sensed elevation data often suffer from vertical biases caused by vegetation, hydrologic conditions, and sensor limitations, complicating these evaluations. This review synthesizes major sources of elevation error and evaluates correction methods, including vegetation-based adjustments, machine learning, and multi-sensor data fusion, demonstrating that while correction methods improve accuracy their transferability across ecosystems remains limited. Furthermore, elevation uncertainties substantially affect critical marsh ecosystem evaluations, including predictions of inundation, marsh vulnerability, wetland migration potential, and carbon sequestration. To place these uncertainties within an ecological context, this review introduces the elevation error-tidal range (EETR) ratio, a simple metric that evaluates elevation error relative to local tidal range and provides context for assessing when topographic uncertainty may influence tidal-frame-based interpretations. These findings emphasize the necessity for standardized validation frameworks and integration of emerging remote sensing technologies to enhance elevation data reliability. By improving the accuracy and consistency of elevation estimates, these advances will support the development of high-quality topographic products that are essential for robust environmental forecasting and informed decision-making in coastal wetland management amid accelerating sea-level rise and climate change.",
+      "source_db": "CrossRef",
+      "topic": "Coastal wetland ecosystem dynamics",
+      "oa_url": "https://doi.org/10.1016/j.rse.2026.115851",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.rse.2026.115841",
+      "doi": "10.1016/j.rse.2026.115841",
+      "url": "https://doi.org/10.1016/j.rse.2026.115841",
+      "title": "Growth competition-constrained weakly supervised framework for urban individual tree crown delineation from sub-meter satellite imagery",
+      "journal": "Remote Sensing of Environment",
+      "track": "top_rs",
+      "created_date": "2026-12-25",
+      "published_date": "2027-03",
+      "authors": [
+        "Zhixiong Tan",
+        "Jiahao Wu",
+        "Qingyan Meng",
+        "Linlin Zhang",
+        "Alimujiang Kasimu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Remote-Sensing Image Classification",
+      "oa_url": "https://doi.org/10.2139/ssrn.7230771",
+      "has_abstract": false
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天头版是一项用夜间灯光衡量企业“夜间活动”的研究：中国上市公司数字化越深，夜间灯光越亮，营收和员工平均工资同步上升。另有昆明夜间经济的空间格局，以及白天与夜间街景对安全感的不同影响。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "企业数字化推高夜间灯光，加班伴随工资补偿",
+        "zh_takeaway": "研究问题是企业数字化是否增加夜间经营活动。作者用夜间灯光数据和中国 A 股上市公司样本，检验数字化对 nighttime firm activity 的影响及机制。结果显示数字化通过市场扩张和研发活动两条渠道增加夜间活动，同时提高企业总营收和员工平均工资；组织对数字化态度越积极，这种增加越弱。",
+        "plain_tech": "把卫星夜光当作企业加班的代理变量，是个新颖的思路。做劳动与社科研究的人可以借此在缺少工时数据时观察企业的夜间运转，但灯光能否准确对应加班，仍需自行验证。",
+        "places": []
+      },
+      {
+        "index": 1,
+        "title_zh": "昆明夜间经济“大聚集、小分散、多中心”，问卷偏好与空间格局不一致",
+        "zh_takeaway": "研究问题是发展中城市夜间经济的空间组织与消费行为。作者结合 nighttime light、POI 和问卷，用 Geodetector 与 GWR 分析昆明。结果呈现“大聚集、小分散、多中心”格局，土地混合度、公共服务设施和交通可达性是主要驱动，因子交互作用明显增强解释力；问卷显示居民看重空间品质，但空间数据中这类因素影响有限。",
+        "plain_tech": "遥感只能看到灯亮在哪，看不到人想要什么。这篇把灯光、POI 和问卷并排对照，适合做城市活力研究的人参考怎样发现“空间数据说不出的偏好”。",
+        "places": [
+          {
+            "name": "昆明",
+            "evidence": "Kunming",
+            "lat": 25.04,
+            "lon": 102.71,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "中国 2024 年水稻、冬小麦、玉米三十米产量图",
+        "zh_takeaway": "研究问题是缺少全国精细尺度的作物产量产品。作者整合多传感器 Landsat、作物分布和物候产品，用 VPM 估算 GPP，再按作物与品种的 harvest index 转换为产量，并用省级统计校准。结果与县级统计总体吻合，相对平均绝对误差为 17.1% 到 22.4%。",
+        "plain_tech": "想把粮食产出和城市扩张、气候冲击放在一起看的人，现在有了能落到县的产量底图。误差在两成上下，做县级比较时要把它考虑进去。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "China",
+            "lat": 35.0,
+            "lon": 104.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title_zh": "城市化河流十一年浮游生物数据：从乡村到城市的梯度",
+        "zh_takeaway": "这是一份数据集论文，覆盖亚热带中国 Houxi River 流域乡村到城市的梯度。2012 到 2022 年共 11 年，浮游植物每年夏冬两次显微镜分析，细菌和真核浮游生物按季节做扩增子测序，并配有水质与营养盐数据。作者称数据揭示了空间和时间上的明显趋势。",
+        "plain_tech": "想研究城市化如何影响水生态的人，可以直接拿到一条完整的城乡梯度时间序列，不必自己采样。它是数据说明，没有给出因果结论。",
+        "places": []
+      },
+      {
+        "index": 4,
+        "title_zh": "全球四百三十五项大型调水工程的空间数据库",
+        "zh_takeaway": "研究问题是全球调水工程记录零散、属性定义不一。作者整合多源报告与辅助地理数据，建立标准化数据库，记录 435 项大型调水工程的特征，并提供调水路线、取水口和影响区空间图层。数据可用于水文模拟、环境影响评估和水资源管理。",
+        "plain_tech": "研究水资源与区域发展的人，可以用它给调水的受水区和输水沿线划范围。它是清单型数据，使用时仍要核对具体工程的信息。",
+        "places": []
+      },
+      {
+        "index": 5,
+        "title_zh": "欧洲农田照片与卫星时序配对的 AgroFusion 数据集",
+        "zh_takeaway": "AgroFusion 基于 LUCAS 调查，整合 2018 和 2022 年共 211,483 个野外观测，每个点配有实地照片、土地覆盖标注，以及 Sentinel-2、Sentinel-1、Landsat-8 月度时序、气象、地形、土壤和 AlphaEarth 嵌入。作者称它是首个把野外照片与像元级卫星时序配对的大陆尺度资源，可用于作物分类和物候反演。",
+        "plain_tech": "需要地面照片来解释卫星产品的研究者可以直接取用，不过它面向农业，城市场景要自己另找数据。",
+        "places": []
+      },
+      {
+        "index": 6,
+        "title_zh": "西北太平洋台风检测数据集 TyphoonSat",
+        "zh_takeaway": "TyphoonSat 汇集 2015 到 2024 年 5390 幅 Himawari-8/9 红外云图，附 7895 个 YOLO 格式的边界框标注，源自 CMABST 最佳路径记录。YOLOv8 基准在粗粒度检测中 mAP@50 最高达 0.923，CSI 最高达 0.791，对弱到中等强度的区分仍有困难。",
+        "plain_tech": "为灾害与沿海城市风险研究提供了统一的台风检测基准。它只做检测，不涉及台风造成的影响。",
+        "places": []
+      },
+      {
+        "index": 7,
+        "title_zh": "南京街景：白天与夜间的安全感受不同视觉元素影响",
+        "zh_takeaway": "研究问题是视觉环境对白天和夜间感知安全的影响有何差异。作者以南京为例，用 DANNet 对夜间街景做语义分割，再用 XGBoost 和 SHAP 解释各视觉元素的作用。DANNet 的 mIoU 为 70.94%；白天墙体和植被比例过高会降低安全感，夜间适中比例则提高安全感；预测模型白天 R 2 = 0.81，夜间 R 2 = 0.83。",
+        "plain_tech": "做城市设计或犯罪恐惧研究的人，能直接借用这种白天、夜间对照的街景流程，免得把白天的结论套到夜里。局限是安全感是感知分数，不等于真实治安。",
+        "places": [
+          {
+            "name": "南京",
+            "evidence": "Nanjing",
+            "lat": 32.06,
+            "lon": 118.8,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "有组织犯罪如何影响里约热内卢的城市蔓延与土地覆盖变化",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "里约热内卢",
+            "evidence": "Rio de Janeiro",
+            "lat": -22.91,
+            "lon": -43.17,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title_zh": "全球边境地带的武装冲突与土地利用关联",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 10,
+        "title_zh": "西安极端高温期间地铁站域活力的活动地理变化",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "西安",
+            "evidence": "Xi’an",
+            "lat": 34.34,
+            "lon": 108.94,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title_zh": "中国资源型城市的城市活力时空动态与增长轨迹",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 12,
+        "title_zh": "风云三号北极融冰季云与云影检测新算法",
+        "zh_takeaway": "研究问题是融冰季雪、冰、融池和水面与云、云影光谱容易混淆。作者提出 ACSD 方法，只用 MERSI 系列共有的六个波段，结合地形和太阳卫星几何做规则式检测。以 CALIPSO 为参考，云检测 accuracy 为 0.85，precision 为 0.97；相比官方云掩膜，specificity 由 0.66 升到 0.91。云影 IoU 均值为 0.47，作者指出融池等仍是主要误差来源。",
+        "plain_tech": "想用风云数据做极地长时序的人，这是一个可解释、不依赖训练样本的预处理选项。云影部分精度还有限，不宜直接当作定论。",
+        "places": []
+      },
+      {
+        "index": 13,
+        "title_zh": "滨海盐沼遥感高程偏差：成因、校正与影响",
+        "zh_takeaway": "这是一篇综述，讨论植被、水文条件和传感器限制造成的遥感高程垂直偏差。作者评估植被调整、机器学习和多传感器融合等校正方法，认为校正能提高精度，但跨生态系统的可迁移性有限。文中提出 elevation error-tidal range (EETR) ratio，用来判断高程误差相对潮差是否会影响解释。",
+        "plain_tech": "做海岸带暴露与淹没风险评估的人，可以用 EETR 这类简单指标先判断高程误差会不会改变结论。",
+        "places": []
+      },
+      {
+        "index": 14,
+        "title_zh": "亚米级卫星影像的城市单木树冠弱监督勾画框架",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      }
+    ]
+  }
+}
