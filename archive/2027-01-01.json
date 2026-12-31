@@ -1,0 +1,404 @@
+{
+  "date": "2027-01-01",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "10.21474/ijar01/24754",
+      "doi": "10.21474/ijar01/24754",
+      "url": "https://doi.org/10.21474/ijar01/24754",
+      "title": "WAVELENGTH-DEPENDENT EFFECTS OF ARTIFICIAL LIGHT AT NIGHT ON DAILY ACTIVITY AND SLEEP BEHAVIOR IN THE RED-HEADEDBUNTING (EMBERIZA BRUNICEPS)",
+      "journal": "International Journal of Advanced Research",
+      "track": "ntl",
+      "created_date": "2026-12-31",
+      "published_date": "2026-12-31",
+      "authors": [
+        "Jaseem Akram",
+        "Vaibhav Vaish",
+        "Khushboo Chaturvedi",
+        "Shalie Malik",
+        "Sangeeta Rani"
+      ],
+      "abstract": "Artificial light at night (ALAN) disrupts natural light-dark cycles and changes behavior and sleep in birds, but how varied nocturnal spectra affect 24-hour behavioral profiles in night-migratory songbirds is little understood. We subjected adult male red-headed buntings (Emberiza bruniceps; n=24,6 birds/group) to a 10L:14D photoperiod for 10 days of ~5 lux nocturnal colour light and 200 lux daytime white light intensity, with ad libitum access to water and food in four groups: dark control (No LAN), white (W LAN), blue (B LAN) and yellow (Y LAN). In several treatments, nocturnal illumination changed daily activity expenditures and reduced differences between day and night. Enhanced nocturnal mobility was the key contributor to the enhanced daily active wakefulness in Y LAN and B LAN compared with No LAN, without affecting alert wakefulness. Behavioral responses were spectrally specific: B LAN increased daily preening with fragmented day and night-time sessions, while W LAN increased daily eating with nocturnal foraging and reduced overnight drinking. Sleep postures were also altered: back sleep was almost absent at night under W LAN and Y LAN and decreased under B LAN; nocturnal drowsiness decreased under W LAN and Y LAN but remained as scattered bouts under B LAN; and front sleep decreased in all light-exposed groups without compensating for the decreased back sleep. 5 lux ALAN overall affects activity, feeding, preening and sleep-related postures in E. bruniceps, suggesting that changing light colour by itself is not sufficient to maintain natural activity-rest cycles.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s42003-026-11099-7",
+      "doi": "10.1038/s42003-026-11099-7",
+      "url": "https://doi.org/10.1038/s42003-026-11099-7",
+      "title": "Daytime illumination shapes sex differences in sleep and circadian responses to nighttime light",
+      "journal": "Communications Biology",
+      "track": "ntl",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Yumeng Wang",
+        "Caihan Tony Chen",
+        "Tom Deboer",
+        "Gene D. Block",
+        "Ketema N. Paul"
+      ],
+      "abstract": "Light is the primary environmental cue regulating circadian rhythms and sleep–wake behavior, yet daylight intensity is rarely standardized or reported. This variability may contribute to inconsistent findings on sex differences in sleep regulation. In prior work, we observed no sex differences in sleep–wake architecture under relatively bright daylight, suggesting that daytime illumination may be a critical but underappreciated determinant of sex difference in sleep regulation. Here, we tested whether daylight intensity modulates sex differences in sleep–wake architecture and vulnerability to dim light at night (DLaN). Male and female C57BL/6 J mice were exposed to acute (one night) or chronic (two weeks) DLaN (10-lux) under daytime light intensities of 50-, 100-, or 300-lux. Sleep was assessed using electroencephalographic measures of vigilance states and slow wave activity (SWA). Dim daylight (50-lux) revealed marked sex differences in dark phase that were absent under brighter daylight (300-lux). Acute DLaN reduced early-night wakefulness in both sexes under low daytime light but had little effect under bright daylight conditions. Following chronic DLaN, males showed reduced wakefulness and dampened rhythm amplitude, whereas females exhibited larger phase shifts, rhythm attenuation, and altered SWA timing under 50- and 100-lux, and bright daytime light largely prevented these effects.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1007/s10565-026-10312-x",
+      "doi": "10.1007/s10565-026-10312-x",
+      "url": "https://doi.org/10.1007/s10565-026-10312-x",
+      "title": "Effects of exposure to low-level artificial light at night and melatonin supplementation on maternal‑fetal outcomes in pregnant mice: Insights from placental and decidual pathways",
+      "journal": "Cell Biology and Toxicology",
+      "track": "ntl",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Jiali Wang",
+        "Wenli Wang",
+        "Jufeng Zhang",
+        "Ruoyan Huang",
+        "Qingwen Hu"
+      ],
+      "abstract": "Exposure to low-level artificial-light at night (L-ALAN) during pregnancy is increasingly common and disrupt melatonin (MT) synthesis. MT maintains circadian rhythm homeostasis and placental/decidual functions. This study aimed to investigate the effects of prenatal L-ALAN exposure and MT intervention on maternal–fetal outcomes and underlying mechanisms. Pregnant C57BL/6 J mice were exposed to L-ALAN (2 lx during night) with or without MT supplementation (10 mg/kg/day, intragastrically) and assessed at embryonic day 16.5 or after natural delivery. Maternal serum and placental MT levels, and related maternal–fetal outcomes were evaluated. Morphological, circadian-omics, and RT-qPCR analyses were conducted to evaluate structural and functional changes in the maternal-placenta-decidual-fetal tissues. Circadian rhythmicity of core-circadian-clock-genes was evaluated using Jonckheere-Terpstra-Kendall (JTK)-CYCLE analysis. L-ALAN reduced nocturnal maternal serum and placental MT peaks, gestational-weight-gains, P4/E2 ratio, maternal liver and spleen indices, placental and fetal weights, and offspring survival. Placental and decidual structural and functional markers were also impaired. L-ALAN disrupted core-circadian-clock-gene expression and increased inflammatory cytokines in the maternal-placenta-decidual-fetal tissues. MT supplementation partially attenuated several of these alterations, whereas maternal organ indices, fetal weights, and fetal liver inflammatory responses were not significantly restored. Gestational L-ALAN exposure suppressed circulating and placental MT secretion, induced gestational hormonal and metabolic dysfunctions and decreased placental/fetal weights. Impaired maternal–fetal interface architecture and function, secondary to circadian rhythm disturbances and inflammatory activation, underlies these detrimental effects, while MT supplementation partially attenuated selected L-ALAN-associated alterations. As the C57BL/6 J strain exhibits deficient pineal MT synthesis, these findings primarily reflect alterations in peripheral (circulating and placental) MT availability.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s43247-026-04162-y",
+      "doi": "10.1038/s43247-026-04162-y",
+      "url": "https://doi.org/10.1038/s43247-026-04162-y",
+      "title": "Dietary shifts during food stress in southern Madagascar informed by satellite remote sensing",
+      "journal": "Communications Earth & Environment",
+      "track": "nature",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Alexandria H. Berry",
+        "Christopher De Weir Golden",
+        "Joanna B. Upton",
+        "Angela J. Rigden",
+        "Peter Huybers"
+      ],
+      "abstract": "Recurrent droughts and food shortages in southern Madagascar underscore the need for real-time food security monitoring. Since 2018, a monthly survey of 602 households has tracked dietary coping strategies in response to food shocks; 547 meeting a 70% response-rate threshold are included in our analysis. Here we assess whether satellite-measured vegetation greenness can track variation in household-level food consumption. Greenness does not consistently predict the four commonly used food security indices in the survey, reaching significance in at most three of six communes for any index and none for the reduced Coping Strategies Index. It is instead significantly associated with the leading mode of dietary variability, which captures substitution between staple or aid-supported foods and lower-preference fallback foods eaten during food stress. Greenness represents it skillfully, explaining 32–58% of its variability, and 38–70% once seasonality is included. Higher-order dietary modes show no such relationship, and rotated decompositions, lagged predictors, and alternative vegetation indices do not improve performance. Satellite-measured greenness therefore captures primary dietary shifts, supporting its integration into more-detailed food security monitoring systems.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1038/s43247-026-04067-w",
+      "doi": "10.1038/s43247-026-04067-w",
+      "url": "https://doi.org/10.1038/s43247-026-04067-w",
+      "title": "Groundwater regulates the spatial pattern of photosynthesis in the contiguous United States",
+      "journal": "Communications Earth & Environment",
+      "track": "nature",
+      "created_date": "2026-12-30",
+      "published_date": "2026-12-30",
+      "authors": [
+        "Francesco Giardina",
+        "Jiangong Liu",
+        "Sonia Isabelle Seneviratne",
+        "Benjamin David Stocker",
+        "Pierre Gentine"
+      ],
+      "abstract": "Plants can access water stored in aquifers to sustain their activity, releasing moisture into the atmosphere—a critical survival mechanism during drought. Understanding the role of groundwater in regulating photosynthesis is thus key for modelling land-atmosphere interactions. However, the contribution of groundwater to spatial variation in mean annual photosynthesis remains poorly quantified, particularly relative to well-known factors like climatic aridity. Here, we use satellite observations of solar-induced fluorescence together with model estimates of water table depth and aridity to investigate the relative role of groundwater and aridity in determining the spatial pattern of photosynthesis in the contiguous United States. Using causality-guided explainable machine learning, we show that the relative importance of groundwater accounts for 48 to 101% of the effect attributed to aridity in modulating forest photosynthesis across the contiguous United States. The relative importance of groundwater compared to aridity remains substantial in savannahs and shrublands (30-58%), grasslands (22-42%), and croplands (15-32%). Our findings reflect the role of water tables in regulating the water available in the rooting zone, with an effect comparable in magnitude to climatic aridity.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.cities.2026.107994",
+      "doi": "10.1016/j.cities.2026.107994",
+      "url": "https://doi.org/10.1016/j.cities.2026.107994",
+      "title": "The impact of compact development of block space on enterprise innovation: An empirical study based on spatial continuity, accessibility, and placeness",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-30",
+      "published_date": "2027-03",
+      "authors": [
+        "Yuping Shang",
+        "Liwen Wan",
+        "Long Zheng",
+        "Delin Zhuang"
+      ],
+      "abstract": "As cities refine their governance, the allocation of space at the block scale is increasingly important for enterprise innovation. We combine high-resolution land use grids, points of interest (POIs), and geocoded enterprise data to study blocks across administrative boundaries. Based on compact city theory, it constructs three indicators for compact development of block space—continuity, accessibility, and placeness—measured by the land development rate and the densities of transportation and catering service facilities. It explores their impacts, mechanisms, and heterogeneous effects on enterprise innovation. Empirical studies show that land development rate significantly enhances enterprise innovation by reducing enterprise costs, promoting tacit knowledge spillover and population agglomeration. The densities of transportation and catering service facilities boost enterprise innovation through explicit knowledge spillover, population agglomeration, and the attraction of high-skilled labor. By comparing block-level compactness with city-level macro agglomeration, this paper verifies that micro-scale blocks exhibit more targeted and efficient agglomeration effects. Spatial heterogeneity reveals that block-scale innovation relies on high-density specialized agglomeration rather than excessive functional mixing. Positive interactions were largest within 15 km of the city center, relative to the outer ring beyond 40 km. The compact space innovation effect is more prominent in central cities, first-tier cities, inland cities and Yangtze River Delta cities.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115763",
+      "doi": "10.1016/j.buildenv.2026.115763",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115763",
+      "title": "Fast Localized Urban Microclimate Emulator: Wind and Temperatures in Unseen Urban Morphologies",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-28",
+      "published_date": "2026-12",
+      "authors": [
+        "Shaoxiang Qin",
+        "Theodore Potsis",
+        "Dongxue Zhan",
+        "Xue Liu",
+        "Ted Stathopoulos"
+      ],
+      "abstract": "Urban microclimate, encompassing wind and temperature fields shaped by building geometry, strongly affects building energy use, pedestrian wind comfort, pollutant dispersion, the urban heat island, and public health. Conventional Computational Fluid Dynamics (CFD) is computationally prohibitive for rapid assessments, while many deep learning approaches require extensive training data and struggle with generalization to unseen configurations. In this work, we present the Fast Localized Urban Microclimate Emulator (FLUME), a rapid, data-efficient, and geometry-aware framework based on a Fourier neural operator for predicting three-dimensional wind and temperature fields. FLUME assumes that, under prescribed inflow and thermal forcing, much of the spatial variation of these mean fields is controlled by surrounding building geometry. The framework introduces a Multi-Directional Distance Feature (MDDF), which captures geometry over adaptive, visibility-defined spatial scales. By decomposing simulations of only 23 urban blocks into smaller 3D patches enriched with precomputed MDDF information, FLUME enables learning from limited CFD data. The model achieves mean absolute errors of 0.2 m/s for streamwise velocity and 0.19$^{\\circ}$C for temperature on unseen urban configurations. A deep ensemble provides a practical proxy for epistemic uncertainty, and conformal prediction transforms these estimates into calibrated prediction intervals. Ensemble spread is positively related to local prediction error, with greater uncertainty in roof-level shear layers, building wakes, and vertical velocity near the ground. These results indicate FLUME's potential for rapid scenario assessment in urban design and urban climate studies.",
+      "source_db": "CrossRef",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.apgeog.2026.104296",
+      "doi": "10.1016/j.apgeog.2026.104296",
+      "url": "https://doi.org/10.1016/j.apgeog.2026.104296",
+      "title": "Reexamining the association between streetscape environment and crime based on street view imagery and spatial quantile regression: how crime rate and crime type matter",
+      "journal": "Applied Geography",
+      "track": "urban_social",
+      "created_date": "2026-12-31",
+      "published_date": "2027-02",
+      "authors": [
+        "Fubin Luo",
+        "Yunzheng Zhang",
+        "Zimeng Kong"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.landusepol.2026.108499",
+      "doi": "10.1016/j.landusepol.2026.108499",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108499",
+      "title": "Whose land, whose plan? Property rights, planning power and the legal politics of informal settlement regularization in peri-urban Tanzania",
+      "journal": "Land Use Policy",
+      "track": "urban_social",
+      "created_date": "2026-12-31",
+      "published_date": "2027-04",
+      "authors": [
+        "Mussa S. Muhoja"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115786",
+      "doi": "10.1016/j.buildenv.2026.115786",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115786",
+      "title": "Associations between urban morphology and the vertical distribution of climatic potential for natural ventilation: a case study of Guangzhou, China",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-31",
+      "published_date": "2026-12",
+      "authors": [
+        "Ying Zhang",
+        "Jiangbo Li",
+        "Yundan Liao",
+        "Chengliang Fan",
+        "Yunfei Ding"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.buildenv.2026.115766",
+      "doi": "10.1016/j.buildenv.2026.115766",
+      "url": "https://doi.org/10.1016/j.buildenv.2026.115766",
+      "title": "Assessing Urban Thermal Impacts through Spatially Explicit Land-Use Transitions: An Empirical Study Based on the Guangdong-Hong Kong-Macao Greater Bay Area",
+      "journal": "Building and Environment",
+      "track": "urban_social",
+      "created_date": "2026-12-29",
+      "published_date": "2026-12",
+      "authors": [
+        "Shengyu Guan"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "topic": "Urban Heat Island Mitigation",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1080/15481603.2026.2783857",
+      "doi": "10.1080/15481603.2026.2783857",
+      "url": "https://doi.org/10.1080/15481603.2026.2783857",
+      "title": "A dominant-response identification framework for spatial diagnosis of cultivated land fragmentation: a case study of the Yellow River Basin",
+      "journal": "GIScience & Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-29",
+      "published_date": "2026-12-29",
+      "authors": [
+        "Qifan Wu",
+        "Kexiang Qiang",
+        "Yunpeng Xu",
+        "Fuyuan Su",
+        "Qingfeng Hu"
+      ],
+      "abstract": "Cultivated land fragmentation reflects the spatial reorganization of agricultural land systems, and basin-wide trends can differ substantially from local responses. This study develops a dominant-response identification framework that combines annual Cultivated Land Fragmentation Index (CLFI) trajectories from 1990 to 2020 with CatBoost–SHAP for county-level spatial diagnosis. Within-group average-rank percentiles of group-level absolute SHAP values identified basin-relative dominant-response contexts, while signed SHAP–LOWESS characterized response direction and nonlinearity. Mean CLFI declined from 0.192 in 1990 to 0.155 in 2020, with most of the reduction occurring before the late 2000s. However, 134 counties showed increasing CLFI, and 114 of them were characterized primarily by increasing patch separation or subdivision. Ecological Land Conversion Rate (ELCR), Population Density, and New Construction Land Share (NCLS) consistently constituted the three leading SHAP attribution variables across validation designs. The classification identified 134 ecological-transition-dominant response counties, 144 natural-constraint-dominant response counties, and 169 human-activity-dominant response counties. County assignments were most sensitive to score normalization, temporal support, and attribution source, while sensitivity to model randomness was smaller. Grassland-related transitions accounted for 81.4% of the total cultivated-land transition flux in ecological-transition-dominant response counties; human-activity-dominant response counties had the highest impervious-surface transition share (31.9%); and natural-constraint-dominant response counties clustered in the western and northwestern basin, where the classification reflected the joint attribution of terrain and climate variables. These contrasts show that the basin-wide decline masks differentiated county-level response contexts. The framework therefore provides a spatial basis for prioritizing county-level assessment of restoration-related land conversion, natural constraints, and development pressure.",
+      "source_db": "CrossRef",
+      "topic": "Land Use and Ecosystem Services",
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2783857?needAccess=true",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.srs.2026.100577",
+      "doi": "10.1016/j.srs.2026.100577",
+      "url": "https://doi.org/10.1016/j.srs.2026.100577",
+      "title": "Spatial associations between natural and anthropogenic factors and land subsidence in the Beijing Plain using a data-driven method combining weight of evidence with information value",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-30",
+      "published_date": "2027-06",
+      "authors": [
+        "Liyuan Shi",
+        "Bowen Cai",
+        "Huili Gong",
+        "Zhenfeng Shao"
+      ],
+      "abstract": "Land subsidence is a significant geological issue in the Beijing Plain. Excessive groundwater exploitation has made the Beijing Plain one of the most heavily subsiding areas globally. The external water sources from the South-to-North Water Diversion Project (SWDP) have improved the water-use structure and brought subsidence into a new dynamic balance phase. This study combines the weight of evidence with information value to analyze multi-source data, assess the associations between various natural and anthropogenic factors and land subsidence, with particular emphasis on building function, building weight, and land use change. After SWDP, large-area subsidence shows positive spatial associations with compressible deposits more than 130 meters thick and with water-level changes in the second and third confined aquifers, particularly where water levels have declined. Meanwhile, land subsidence in some areas is also related to roads, transportation stations, and airport facilities. Although building weight exhibits limited explanatory power at the plain scale, heavier buildings are associated with land subsidence at the local scale, as observed in Tongzhou, Changping, and Shunyi. Furthermore, the results reveal that building weight and building age exert different effects on subsidence rates. These findings contribute to the control and repair of land subsidence.",
+      "source_db": "CrossRef",
+      "topic": "Synthetic Aperture Radar (SAR) Applications and Techniques",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2666017226002154/pdf",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天最值得读的是马达加斯加南部的研究：卫星绿度抓不住各项粮食安全指数，却能解释 32–58% 的饮食主变化。夜光方面有三项动物实验，说明夜间灯光无论什么颜色，都会扰乱鸟类行为和小鼠睡眠；另有黄河流域耕地破碎化的县级拆解。",
+    "lead_index": 3,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "不同颜色的夜间灯光都会扰乱红头鹀的活动、进食和睡姿",
+        "zh_takeaway": "研究问题是夜间光谱如何影响夜迁徙鸣禽的 24 小时行为。二十四只雄性红头鹀分为黑暗对照、白光、蓝光和黄光四组，约 5 lux 夜间光照持续十天。黄光和蓝光增加夜间活动；蓝光增加梳羽，白光增加进食，几种光下背部睡姿几乎消失。",
+        "plain_tech": "想做灯光管理的人要注意：只换灯光颜色并不能保住自然的活动与休息节律。这是小样本的笼养实验。",
+        "places": []
+      },
+      {
+        "index": 1,
+        "title_zh": "白天光线较暗时，小鼠睡眠的性别差异显著，夜间微光的影响也更大",
+        "zh_takeaway": "研究问题是白天光照强度能否改变睡眠和昼夜节律的性别差异，以及对夜间微光（DLaN）的敏感性。雄性和雌性 C57BL/6 J 小鼠在 50、100、300 lux 白天光下暴露于 10 lux 的一晚或两周夜间光。50 lux 下夜间出现明显性别差异，300 lux 下消失；慢性暴露后雄鼠清醒减少，雌鼠相位位移更大。",
+        "plain_tech": "做光污染健康研究的人可以注意：白天光照没有统一报告，可能让不同研究的结论对不上。这是小鼠实验，不能直接外推到人。",
+        "places": []
+      },
+      {
+        "index": 2,
+        "title_zh": "怀孕小鼠夜间微光抑制褪黑素并影响胎盘与胎儿，补充褪黑素只能部分缓解",
+        "zh_takeaway": "研究问题是孕期低强度夜间光（L-ALAN）及褪黑素干预对母胎结局的影响。怀孕 C57BL/6 J 小鼠夜间暴露于 2 lx，部分补充 10 mg/kg/day 褪黑素。L-ALAN 降低夜间血清和胎盘褪黑素峰值，降低胎盘与胎儿重量及子代存活，并扰乱核心生物钟基因、增加炎症因子；补充只部分缓解。",
+        "plain_tech": "研究夜光与出生结局的人，可以看到一个可能的生物学路径。小鼠品系本身褪黑素合成不足，结果不宜直接对应人群。",
+        "places": []
+      },
+      {
+        "index": 3,
+        "title_zh": "卫星绿度只能抓住马达加斯加南部饮食变化的主要模式，抓不住各项粮食安全指数",
+        "zh_takeaway": "研究问题是卫星植被绿度能否追踪粮食冲击下的家庭饮食。数据是自二〇一八年起每月对 602 户家庭的调查（547 户纳入分析），与卫星绿度对照。绿度在六个 communes 中至多三个与任一粮食安全指数显著相关，对 reduced Coping Strategies Index 则完全无关；但它能解释饮食变异主模式的 32–58%，加入季节性后为 38–70%。",
+        "plain_tech": "做粮食安全或健康研究的人不必指望一个绿度指数替代入户调查，但它可以作为饮食“主要变化方向”的低成本预警。局限也很清楚：更高阶的饮食模式它抓不到。",
+        "places": [
+          {
+            "name": "马达加斯加南部",
+            "evidence": "southern Madagascar",
+            "lat": -24.5,
+            "lon": 45.5,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "title_zh": "美国本土森林光合作用的空间格局：地下水的作用相当于干旱度的 48% 到 101%",
+        "zh_takeaway": "研究问题是地下水相对气候干旱度对光合作用空间格局的贡献。数据是 solar-induced fluorescence 卫星观测加水位深度模型估计，用 causality-guided explainable machine learning 分析。森林中地下水的相对重要性相当于干旱度的 48 到 101%，草地为 22-42%，农田为 15-32%。",
+        "plain_tech": "做区域生态或水资源研究的人，从中可以看到只用气候变量会漏掉地下水这一项。结果是模型重要性，不等于直接的实测效应。",
+        "places": []
+      },
+      {
+        "index": 5,
+        "title_zh": "街区越紧凑企业越创新，高密度专业化集聚比功能混合更有效",
+        "zh_takeaway": "研究问题是街区尺度的紧凑发展如何影响企业创新。数据为高分辨率 land use 栅格、POI 和地理编码的企业数据，用土地开发率、交通与餐饮设施密度度量连续性、可达性和场所感。土地开发率显著提升企业创新，机制包括降低成本、隐性知识溢出和人口集聚；正向交互在距市中心 15 km 内最大，外圈 40 km 以外较小。",
+        "plain_tech": "想把土地利用栅格和 POI 用到经济产出研究的人，可以参考这套街区级指标的构造方式。结论目前是实证关联为主，机制判断需要自己再核对。",
+        "places": []
+      },
+      {
+        "index": 6,
+        "title_zh": "FLUME：只用 23 个街区的模拟，就能快速预测未见过街区的风与温度",
+        "zh_takeaway": "研究问题是如何在训练数据很少时，快速预测城市三维风场和温度场。方法是基于 Fourier neural operator，并引入 Multi-Directional Distance Feature（MDDF）描述周围建筑几何。在未见街区上，流向风速平均绝对误差 0.2 m/s，温度 0.19°C；deep ensemble 与 conformal prediction 给出校准的预测区间。",
+        "plain_tech": "城市设计人员可以用它快速比较不同方案的微气候，不用每次都跑昂贵的 CFD。它仍依赖设定好的入流和热力条件。",
+        "places": []
+      },
+      {
+        "index": 7,
+        "title_zh": "重新检验街景环境与犯罪的关系：犯罪率和犯罪类型都有影响",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 8,
+        "title_zh": "谁的土地、谁的规划：坦桑尼亚城郊非正规住区合法化中的产权与规划权力",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "坦桑尼亚",
+            "evidence": "Tanzania",
+            "lat": -6.3,
+            "lon": 34.8,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "title_zh": "城市形态与自然通风潜力垂直分布的关系：广州案例",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "广州",
+            "evidence": "Guangzhou",
+            "lat": 23.13,
+            "lon": 113.26,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "title_zh": "用土地利用转变评估粤港澳大湾区的城市热影响",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "粤港澳大湾区",
+            "evidence": "Guangdong-Hong Kong-Macao Greater Bay Area",
+            "lat": 22.6,
+            "lon": 113.7,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "title_zh": "黄河流域耕地破碎化整体下降，但 134 个县反而在加剧",
+        "zh_takeaway": "研究问题是流域整体趋势是否掩盖县级差异。方法是把一九九〇至二〇二〇年逐年 Cultivated Land Fragmentation Index（CLFI）轨迹与 CatBoost–SHAP 结合做县级诊断。平均 CLFI 由 0.192 降到 0.155，但 134 个县上升；县被分为生态转型主导 134 个、自然约束主导 144 个、人类活动主导 169 个。",
+        "plain_tech": "把“流域平均下降”拆到县一级，才看得到政策真正该盯的地方；这套 SHAP 分类思路可以搬到别的区域差异分析里。分类对分数标准化和归因来源较敏感。",
+        "places": [
+          {
+            "name": "黄河流域",
+            "evidence": "Yellow River Basin",
+            "lat": 36.0,
+            "lon": 108.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "title_zh": "北京平原地面沉降与厚压缩层、深层水位下降相关，重建筑只在局部有关",
+        "zh_takeaway": "研究问题是南水北调后北京平原沉降与哪些自然和人为因素有关。方法是 weight of evidence 结合 information value，分析多源数据。大面积沉降与厚度超过 130 米的可压缩沉积层、第二第三承压含水层水位下降呈正向空间关联；建筑重量在平原尺度解释力有限，但在通州、昌平、顺义局部与沉降相关。",
+        "plain_tech": "做城市建成环境与沉降关系的人，可以看到建筑功能和年代怎样进入统计框架。这里是空间关联，不是因果。",
+        "places": [
+          {
+            "name": "北京",
+            "evidence": "Beijing",
+            "lat": 39.9,
+            "lon": 116.4,
+            "scope": "point"
+          }
+        ]
+      }
+    ]
+  }
+}
