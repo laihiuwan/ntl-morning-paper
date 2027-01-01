@@ -1,0 +1,301 @@
+{
+  "date": "2027-01-02",
+  "editor": "Claude",
+  "papers": [
+    {
+      "id": "arxiv:2612.50277",
+      "doi": "",
+      "url": "http://arxiv.org/abs/2612.50277v1",
+      "title": "Delineating Metropolitan Areas from Nighttime Light Imagery via Temporally Persistent Activity Segmentation",
+      "journal": "arXiv Preprint",
+      "track": "ntl",
+      "created_date": "2026-12-31",
+      "published_date": "2026-12-31",
+      "authors": [
+        "Longhua Zou",
+        "Yunxi Qiu"
+      ],
+      "abstract": "Delineating metropolitan areas is a central task in urban economics because labor markets often extend beyond administrative boundaries. Where commuting data are scarce, monthly nighttime light imagery helps trace economic activity. The challenge is to distinguish persistent spatial patterns from fluctuations in brightness. We introduce Temporally Persistent Activity Segmentation (TPAS), a self-supervised method that couples cross-month prediction with spatial consensus. By predicting brightness in unseen months, TPAS learns recurring patterns of activity. Aligning features across complementary sets of months helps preserve urban edges. We compare TPAS with alternative methods across multiple years in mainland China, using classical urban economic theories to evaluate the resulting metropolitan boundaries and centers. Tests on geographically held-out imagery evaluate the learned features, while ablations isolate the contribution of each mechanism. We show how the resulting maps can help local governments coordinate transit across cities, allocate healthcare resources, and choose locations for emergency supply centers.",
+      "source_db": "arXiv",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1111/cobi.70443",
+      "doi": "10.1111/cobi.70443",
+      "url": "https://doi.org/10.1111/cobi.70443",
+      "title": "Phenological shifts beyond thermal expectations in amphibians, birds, and insects in China",
+      "journal": "Conservation Biology",
+      "track": "ntl",
+      "created_date": "2026-12-31",
+      "published_date": "2026-12-31",
+      "authors": [
+        "Jing Liao",
+        "Yuwen Cheng",
+        "Wenwen Yan",
+        "Jianghong Ran",
+        "Yuhang Li"
+      ],
+      "abstract": "Global phenological events have shifted markedly in recent decades, yet how local anthropogenic stressors interact with temperature to reshape seasonal timing remains poorly understood. We combined nationwide phenological monitoring from China (1992–2009), spanning Amphibia, Aves, and Insecta, with theory‐specified, year‐adjusted piecewise structural equation models; spatially cross‐validated machine learning; and site‐level tracking‐lag analyses. Animal phenology shifted toward earlier spring appearance and later autumn disappearance (mixed‐model temporal trends, p < 0.001 and p < 0.01). Temperature was the strongest and most consistent correlate of timing (standardized β = −0.59 for appearance and +0.17 for disappearance, both p < 0.001), but nonclimatic factors were also associated with phenological changes: greater forest aggregation with earlier appearance (β = −0.07), cropland with later appearance (β = +0.06), impervious surface with earlier disappearance (β = −0.17), and artificial light at night with later disappearance (β = +0.10). Site‐level shifts departed from thermal expectations, advancing faster than local spring warming required (overshooting) and delaying beyond autumn thermal expectations (overdelaying); these lags were strongest in Aves (median = −0.20 and +0.21 days/year, both p < 0.001). Taxa differed in environmental sensitivity, with Insecta being more sensitive than Aves to air pollution (mean difference = 0.23, p = 0.031). Once site‐level leakage was removed, machine‐learning models generalized poorly across space (held‐out R 2 = 0.32 for Aves appearance and near zero or negative elsewhere), so we treated them as exploratory, although temperature remained the most validation‐consistent predictor. Phenological change was not reducible to thermal forcing alone and involved contributions from local anthropogenic stressors, potentially increasing mismatch risk and complicating temperature‐only forecasts. Conservation forecasts should account for local stressors associated with altered seasonal timing.",
+      "source_db": "OpenAlex",
+      "has_abstract": true
+    },
+    {
+      "id": "10.3389/fpls.2026.1977098",
+      "doi": "10.3389/fpls.2026.1977098",
+      "url": "https://doi.org/10.3389/fpls.2026.1977098",
+      "title": "Multidimensional cropland degradation in a hilly red-soil region of Southern China: spatial patterns, dominant degradation types, and nonlinear associations",
+      "journal": "Frontiers in plant science",
+      "track": "ntl",
+      "created_date": "2026 Dec 17",
+      "published_date": "2026 Dec 17",
+      "authors": [
+        "Kuang L",
+        "Zhao X",
+        "Ye Y"
+      ],
+      "abstract": "Introduction Cultivated-land degradation involves multiple biophysical processes that may coexist spatially, yet assessments based on individual indicators or a single composite index often fail to identify their dimensionality and dominant types. A comprehensive diagnosis is therefore needed to support differentiated management. Methods This study developed a multidimensional framework to assess relative cultivated-land degradation in the Gannan hilly region of southern China. Stable cultivated land (classified as cropland in both 2010 and 2023) was analyzed using 250 × 250 m grid cells. Four dimensions—vegetation cover, soil organic carbon (SOC), soil acidification, and soil erosion—were assessed to characterize degradation intensity, dimensionality, and dominant types. Multiple linear regression, gradient boosting regression, permutation importance, and accumulated local effects analysis were used to examine associated factors and nonlinear responses. Results Overall, 65.25% of stable cultivated land experienced deterioration in at least one dimension, although integrated degradation was predominantly slight. Soil acidification affected the largest area (37.52%), followed by SOC degradation (30.39%), vegetation-cover degradation (18.76%), and soil erosion (9.37%). Two or more degradation dimensions occurred in 39.53% of degraded cultivated land. Soil acidification and SOC degradation were the leading dominant processes and the most frequent co-dominant pairing. Predictor associations differed among dimensions: nighttime-light change accounted for 95.5% of relative predictor importance for vegetation-cover degradation, elevation was the strongest predictor of SOC degradation (43.2%), and slope dominated soil erosion (68.0%). Soil acidification showed distributed associations with topographic, climatic, and agricultural factors. Discussion Based on these findings, spatially differentiated management strategies are recommended, including coordinated acidity amelioration and carbon restoration in areas where acidification and SOC degradation co-occur, balanced nutrient management in acidification-prone areas, and targeted soil and water conservation in erosion-prone hilly areas. These priorities can help address multiple degradation constraints and support sustainable cultivated-land management.",
+      "source_db": "PubMed",
+      "topic": "Soil erosion and sediment transport",
+      "oa_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1977098/pdf",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.scs.2026.108283",
+      "doi": "10.1016/j.scs.2026.108283",
+      "url": "https://doi.org/10.1016/j.scs.2026.108283",
+      "title": "Complementing demographics missed: Nighttime light data enrich evaluation for human–land relationship dynamics",
+      "journal": "Sustainable Cities and Society",
+      "track": "ntl",
+      "created_date": "2027-01-01",
+      "published_date": "2027-01",
+      "authors": [
+        "Hanghua Chen",
+        "Zuoqi Chen",
+        "Congxiao Wang",
+        "Rui Lei",
+        "Yating Qiu"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.cities.2026.108031",
+      "doi": "10.1016/j.cities.2026.108031",
+      "url": "https://doi.org/10.1016/j.cities.2026.108031",
+      "title": "When mobility amplifies rather than averages: Phase-coupled PM2.5 exposure inequality in the neighborhood effect averaging problem",
+      "journal": "Cities",
+      "track": "urban_social",
+      "created_date": "2026-12-31",
+      "published_date": "2027-03",
+      "authors": [
+        "Yuhan Cui",
+        "Mei-Po Kwan"
+      ],
+      "abstract": "The neighborhood effect averaging problem (NEAP) examines how human mobility reshapes environmental justice. Yet, prior literature interpreted mobility as merely a spatial averaging process, neglecting the temporal phase sampling of dynamic environmental fields like PM 2.5 , an understudied dimension of environmental injustice. Using mobile and regulatory monitoring data in Hong Kong (June 2023–March 2025), we reconstructed ambient PM 2.5 fields (100 m/15 min) for weekdays and weekends and integrated them with GPS trajectories and activity diaries from 724 residents. We conceptualize an innovative exposure-phase NEAP framework - supported by circular statistics and the generalized structural equation model - to examine how individual time-use autonomy, phase transition group status, and environmental justice interact in the NEAP. The results reveal that persistent synchronous exposure phases trap vulnerable populations in disadvantaged NEAP groups with two- to five-fold higher relative risks and increasing daily time-weighted cumulative exposure by 0.3–0.4 μg / m 3 , disproportionately burdening non-working individuals on weekends. Greater time-use autonomy fails to enable phase transitions, while between-group differences in phase-category distributions were smaller for mobility-based than residence-based exposures, indicating a novel temporal phase averaging effect. Spatial contexts further override temporal flexibility in determining NEAP status, particularly for low-income households. These findings demonstrate that spatial structures and social synchrony may jointly influence time-based environmental equity, calling for micro-targeted spatial interventions at activity locations and real-time behavioral early-warning systems beyond mere time-flexibility policies.",
+      "source_db": "CrossRef",
+      "topic": "Environmental Justice and Health Disparities",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.108031",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.scs.2026.108280",
+      "doi": "10.1016/j.scs.2026.108280",
+      "url": "https://doi.org/10.1016/j.scs.2026.108280",
+      "title": "From Static to Dynamic: Urban Heat Island Cascade Effects in the Yangtze River Delta and Health Equity for the Elderly",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2027-01-01",
+      "published_date": "2027-01",
+      "authors": [
+        "Jiyao Liu",
+        "Jun Yang",
+        "Yuyu Zhou",
+        "Xiangming Xiao",
+        "Cui Jin"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.scs.2026.108284",
+      "doi": "10.1016/j.scs.2026.108284",
+      "url": "https://doi.org/10.1016/j.scs.2026.108284",
+      "title": "How are different dimensions of urbanization associated with surface urban heat island intensity? Evidence from major Chinese cities",
+      "journal": "Sustainable Cities and Society",
+      "track": "urban_social",
+      "created_date": "2027-01-01",
+      "published_date": "2027-01",
+      "authors": [
+        "Yu Bai",
+        "Liyin Shen",
+        "Zeyu Cao",
+        "Yiheng Wang",
+        "Haijun Bao"
+      ],
+      "abstract": "",
+      "source_db": "CrossRef",
+      "has_abstract": false
+    },
+    {
+      "id": "10.1016/j.jag.2026.105740",
+      "doi": "10.1016/j.jag.2026.105740",
+      "url": "https://doi.org/10.1016/j.jag.2026.105740",
+      "title": "Multi-source earth observations reveal distinct winter wheat response trajectories to drought-led and heat-led cascading events",
+      "journal": "Int. J. Applied Earth Observation and Geoinformation (JAG)",
+      "track": "top_rs",
+      "created_date": "2026-12-31",
+      "published_date": "2027-02",
+      "authors": [
+        "Rui Yang",
+        "Litao Zhou",
+        "Hao Yuan",
+        "Shichen Gao",
+        "Pengzhou Chen"
+      ],
+      "abstract": "The sequence of heat and drought may alter crop conditions before the second stressor occurs, yet winter wheat responses to different cascading pathways and event characteristics remain unclear. Here, we identified drought-led (DL) and heat-led (HL) cascading drought–heat events (CADHEs) for winter wheat in the Huang-Huai-Hai Plain (HHHP) using extreme-growing-degree days (EDD) and root-zone soil moisture. A physiology-oriented solar-induced chlorophyll fluorescence metric (SIFphy), SIF normalized by photosynthetically active radiation (SIF/PAR), normalized difference vegetation index (NDVI), and leaf area index (LAI) characterized photosynthetic function, canopy greenness, and structure. Linear mixed-effects models quantified the effects of event characteristics on vegetation responses. The results showed that CADHEs affected 91.91% of the winter wheat planting area. DL events were more widespread, more frequent, lasted longer, and began earlier, whereas HL events had slightly higher intensity and more negative vegetation correlations. For negative correlations, SIF-based indicators showed earlier response-lag peaks than NDVI and LAI, with peaks near 2 and 6 d under DL events and near 1 and 2–3 d under HL events, respectively. Extra active duration was most closely associated with vegetation correlation strength, whereas mean daily intensity more clearly differentiated photosynthetic response timing between DL and HL events. Similar DL–HL response patterns across irrigated and rainfed croplands suggest the applicability of the crop-oriented drought and heat indicators across contrasting water-management backgrounds. These findings highlight the importance of hazard sequence, event characteristics, and crop phenology when assessing compound drought–heat risks to winter wheat.",
+      "source_db": "CrossRef",
+      "topic": "Remote Sensing in Agriculture",
+      "oa_url": "https://doi.org/10.1016/j.jag.2026.105740",
+      "has_abstract": true
+    },
+    {
+      "id": "10.1016/j.srs.2026.100576",
+      "doi": "10.1016/j.srs.2026.100576",
+      "url": "https://doi.org/10.1016/j.srs.2026.100576",
+      "title": "Gaussian Process Embedded Feature Selection based on Automatic Relevance Determination for Remote Sensing Estimation of Chlorophyll-a in Coastal Waters",
+      "journal": "Science of Remote Sensing",
+      "track": "top_rs",
+      "created_date": "2026-12-31",
+      "published_date": "2026-12",
+      "authors": [
+        "Masoud Moradi",
+        "Behnaz Arabi",
+        "Meng Lu"
+      ],
+      "abstract": "Accurate retrieval of chlorophyll- a concentration (Chl a ) from ocean-color remote sensing remains challenging in coastal waters because of complex optical conditions and strong nonlinear relationships between spectral reflectance and phytoplankton biomass. This study proposes a Gaussian Process (GP) embedded feature selection framework based on Automatic Relevance Determination (ARD) and a Derivative Decomposition Ratio (DDR) metric for Chl a estimation across diverse optical water types (OWTs). The DDR method quantifies normalized, sample-wise feature contributions by decomposing total derivatives into partial derivatives, enabling systematic and physically interpretable selection of optimal spectral subsets. The framework was developed using a globally representative in-situ remote sensing reflectance ( R rs (λ), sr -1 ) dataset of 6,015 quality-controlled coastal samples spanning more than three orders of magnitude in Chl a (0.03–53.0 mg m -3 ) across five OWTs, and applied to four popular ocean color sensors. The proposed DDR framework consistently selected compact feature subsets comprising only 4–6 variables, substantially reducing feature dimensionality while preserving predictive information. The selected features were dominated by blue-to-red and blue-to-red-edge band ratios, reflecting known chlorophyll- a absorption and fluorescence mechanisms and exhibiting strong physical consistency across sensors and OWTs. The DDR-based Gaussian Process Regression (GPR) models achieved high predictive skill, with median cross-validation R 2 values generally exceeding 0.90 and independent test R 2 values exceeding 0.85 for most sensor–OWT combinations. Under a common DDR-selected spectral feature representation, the GPR models generally outperformed the mainstream machine learning models across the investigated sensors and optical water types. Robustness analysis demonstrated high generalization capability and minimal overfitting across all sensor–OWT combinations. The framework was applied independently to four ocean-color sensors using sensor-specific spectral configurations and separately trained models. Independent satellite matchup evaluation demonstrated its applicability to actual satellite-derived reflectance, although predictive performance was lower than that obtained using in-situ reflectance, highlighting the additional uncertainties associated with satellite observations. The results demonstrate that the proposed DDR framework effectively balances model simplicity, interpretability, and predictive performance by identifying physically meaningful and transferable spectral predictors for coastal Chl a retrieval. The methodology provides a robust and operationally applicable feature selection strategy for machine-learning-based ocean-color algorithms and offers a promising framework for multi-sensor water-quality applications.",
+      "source_db": "CrossRef",
+      "topic": "Marine Plankton and Biogeochemistry",
+      "oa_url": "https://doi.org/10.1016/j.srs.2026.100576",
+      "has_abstract": true
+    }
+  ],
+  "synth": {
+    "headline_summary": "今天头版是一篇用夜光划定都市区边界的自监督新方法：它不靠通勤数据，只看月度夜光的“持续性”，在中国大陆多年数据上检验。此外，赣南耕地退化研究发现夜光变化对植被退化的相对重要性达 95.5%，香港 PM2.5 研究则显示出行并不总是“抹平”暴露差异。",
+    "lead_index": 0,
+    "items": [
+      {
+        "index": 0,
+        "title_zh": "用月度夜光的持续活动模式划定都市区边界",
+        "zh_takeaway": "研究问题是通勤数据缺乏时如何划定都市区，因为劳动力市场常超出行政边界。作者提出 TPAS：用月度夜光做跨月预测，并让不同月份组的特征保持空间一致，以区分持续的活动格局与亮度波动。方法在中国大陆多年数据上与其他方法比较，并用经典城市经济学理论和地理上留出的影像评估边界与中心。",
+        "plain_tech": "没有通勤大数据的地区，可以用夜光的“稳定部分”粗略画出经济上的都市区，再用于交通协调、医疗资源和应急物资选址等规划讨论。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "mainland China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title_zh": "中国动物物候变化超出气温解释，夜间灯光与晚退场相关",
+        "zh_takeaway": "研究问题是局地人为压力与气温如何共同改变物候。作者用中国 1992–2009 年两栖类、鸟类和昆虫的全国监测数据，结合分段结构方程模型和空间交叉验证机器学习。气温与出现时间的标准化 β = −0.59，夜间灯光与消失时间为 +0.10，不透水面与消失时间为 −0.17；去除站点泄漏后，机器学习模型的空间泛化很差，作者仅视为探索性结果。",
+        "plain_tech": "想把夜间灯光放进生态或健康模型的人，可以看它怎样与气温、土地利用并列作为协变量，也要注意相关不等于因果，且模型跨地点预测能力有限。",
+        "places": [
+          {
+            "name": "中国",
+            "evidence": "China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "scope": "country"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title_zh": "赣南红壤丘陵耕地退化：酸化面积最大，夜光变化与植被退化相关",
+        "zh_takeaway": "研究问题是如何多维度诊断耕地退化。作者在赣南以 250 × 250 m 格网分析 2010 与 2023 年均为耕地的区域，评估植被覆盖、SOC、土壤酸化和侵蚀，并用梯度提升回归与 ALE 分析关联因子。65.25% 的稳定耕地至少一个维度变差，酸化影响 37.52%；夜光变化占植被退化预测因子相对重要性的 95.5%。",
+        "plain_tech": "说明夜光变化可以作为人类活动强度的代理变量进入土地退化分析，不过这里只是统计关联，不能直接当作成因。",
+        "places": [
+          {
+            "name": "赣南",
+            "evidence": "Gannan",
+            "lat": 25.8,
+            "lon": 114.9,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title_zh": "夜光数据补充人口统计遗漏的人地关系动态",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 4,
+        "title_zh": "香港研究：出行未必平均化 PM2.5 暴露，弱势群体可能被困在高暴露节律里",
+        "zh_takeaway": "研究问题是邻里效应平均化（NEAP）是否忽略了暴露的时间相位。作者在香港整合 100 m/15 min 的 PM2.5 场、724 位居民的 GPS 轨迹和活动日志，用圆形统计和广义结构方程模型建立暴露相位框架。持续同步的暴露相位使弱势人群的相对风险高出两到五倍，每日时间加权累积暴露增加 0.3–0.4 μg / m 3。",
+        "plain_tech": "做环境公平或健康暴露研究的人可以借用“时间相位”这个维度，不只看人到过哪里，还看何时在那里。",
+        "places": [
+          {
+            "name": "香港",
+            "evidence": "Hong Kong",
+            "lat": 22.32,
+            "lon": 114.17,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "title_zh": "长三角城市热岛的动态级联效应与老年人健康公平",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": [
+          {
+            "name": "长三角",
+            "evidence": "Yangtze River Delta",
+            "lat": 31.2,
+            "lon": 120.2,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "title_zh": "中国主要城市不同城市化维度与地表热岛强度的关联",
+        "zh_takeaway": "",
+        "plain_tech": "",
+        "places": []
+      },
+      {
+        "index": 7,
+        "title_zh": "黄淮海冬小麦：先旱后热与先热后旱的响应节奏不同",
+        "zh_takeaway": "研究问题是干旱与高温先后发生时，冬小麦如何响应。作者在黄淮海平原用 EDD 和根区土壤水分识别两类复合事件，并以 SIF、NDVI 和 LAI 构建线性混合效应模型。复合事件影响了 91.91% 的冬小麦种植区，SIF 指标的响应滞后峰值早于 NDVI 和 LAI。",
+        "plain_tech": "想监测作物胁迫的人可以看到，SIF 比绿度指数更早反映响应；结论限于这一区域与所选指标。",
+        "places": [
+          {
+            "name": "黄淮海平原",
+            "evidence": "Huang-Huai-Hai Plain",
+            "lat": 35.0,
+            "lon": 116.0,
+            "scope": "point"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "title_zh": "用高斯过程挑出 4–6 个光谱特征估算近岸叶绿素 a",
+        "zh_takeaway": "研究问题是近岸复杂水体的叶绿素 a 反演。作者提出基于 ARD 的高斯过程嵌入式特征选择与 DDR 指标，用 6,015 个全球实测样本、四种海色传感器检验。方法稳定选出 4–6 个以蓝红及蓝红边波段比为主的特征，交叉验证 R 2 中位数大体超过 0.90；卫星匹配检验的表现低于实测反射率。",
+        "plain_tech": "这是偏方法的工作，对做水质遥感的人有用：能说明模型为何选这些波段；城市研究者可视为特征筛选的参考。",
+        "places": []
+      }
+    ]
+  }
+}
